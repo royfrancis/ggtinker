@@ -1,0 +1,65 @@
+---
+pagetitle: "ggtinker"
+page-layout: full
+title-block-style: none
+toc: false
+---
+
+::: {.gt-hero}
+
+# ggtinker
+
+::: {.gt-tagline}
+Learn ggplot2 by tinkering: change any argument and watch the plot and the code respond.
+:::
+
+<p class="gt-badges"><span class="gt-badge">ggplot2 4.0.3</span><span class="gt-badge">R 4.6.0 via webR 0.6.0</span></p>
+
+:::
+
+::: {.gt-wrap}
+
+::: {.gt-notice}
+<i class="bi bi-info-circle-fill"></i>
+R runs in your browser through webR. The first lesson takes a moment to load, then lessons share the running session.
+:::
+
+::: {.gt-cards}
+```{=html}
+<a class="gt-card" href="ggplot2.qmd">
+<h3>ggplot2</h3>
+<p>Layers, scales, guides, coordinates, facets, annotations and themes: the core package, argument by argument.</p>
+</a>
+```
+
+```{=html}
+<a class="gt-card" href="package-ggrepel.qmd">
+<h3>ggrepel</h3>
+<p>Text and labels that push each other apart instead of overlapping.</p>
+</a>
+```
+
+```{=html}
+<a class="gt-card" href="package-ggforce.qmd">
+<h3>ggforce</h3>
+<p>Marks, shapes, smooth paths and zoomed facets.</p>
+</a>
+```
+
+```{=html}
+<a class="gt-card" href="package-ggiraph.qmd">
+<h3>ggiraph</h3>
+<p>Interactive plots: hover, tooltips and selection, rendered right here.</p>
+</a>
+```
+
+```{=html}
+<a class="gt-card" href="package-patchwork.qmd">
+<h3>patchwork</h3>
+<p>Combine several plots into one figure.</p>
+</a>
+```
+
+:::
+
+:::

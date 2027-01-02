@@ -1,0 +1,1789 @@
+{
+  "id": "theme",
+  "title": "Theme",
+  "functions": [
+    {
+      "name": "theme",
+      "optional": true,
+      "layout": "multiline",
+      "args": [
+        {
+          "name": "line",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "line",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "rect",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "text",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "text",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "title",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "point",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "point",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "polygon",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "polygon",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "geom",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "geom",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "spacing",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "margins",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "margin",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "aspect.ratio",
+          "group": "Base elements",
+          "subgroup": "",
+          "kind": "number",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "axis.title",
+          "group": "Axis",
+          "subgroup": "Titles",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "title"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.title.x",
+          "group": "Axis",
+          "subgroup": "Titles",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.title"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.title.x.top",
+          "group": "Axis",
+          "subgroup": "Titles",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.title.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.title.x.bottom",
+          "group": "Axis",
+          "subgroup": "Titles",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.title.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.title.y",
+          "group": "Axis",
+          "subgroup": "Titles",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.title"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.title.y.left",
+          "group": "Axis",
+          "subgroup": "Titles",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.title.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.title.y.right",
+          "group": "Axis",
+          "subgroup": "Titles",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.title.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.text",
+          "group": "Axis",
+          "subgroup": "Text",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.text.x",
+          "group": "Axis",
+          "subgroup": "Text",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.text.x.top",
+          "group": "Axis",
+          "subgroup": "Text",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.text.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.text.x.bottom",
+          "group": "Axis",
+          "subgroup": "Text",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.text.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.text.y",
+          "group": "Axis",
+          "subgroup": "Text",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.text.y.left",
+          "group": "Axis",
+          "subgroup": "Text",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.text.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.text.y.right",
+          "group": "Axis",
+          "subgroup": "Text",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.text.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.text.theta",
+          "group": "Axis",
+          "subgroup": "Text",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.text.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.text.r",
+          "group": "Axis",
+          "subgroup": "Text",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "axis.text.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks",
+          "group": "Axis",
+          "subgroup": "Ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "line"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks.x",
+          "group": "Axis",
+          "subgroup": "Ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks.x.top",
+          "group": "Axis",
+          "subgroup": "Ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks.x.bottom",
+          "group": "Axis",
+          "subgroup": "Ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks.y",
+          "group": "Axis",
+          "subgroup": "Ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks.y.left",
+          "group": "Axis",
+          "subgroup": "Ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks.y.right",
+          "group": "Axis",
+          "subgroup": "Ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks.theta",
+          "group": "Axis",
+          "subgroup": "Ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks.r",
+          "group": "Axis",
+          "subgroup": "Ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.minor.ticks.x.top",
+          "group": "Axis",
+          "subgroup": "Minor ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.x.top"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.minor.ticks.x.bottom",
+          "group": "Axis",
+          "subgroup": "Minor ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.x.bottom"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.minor.ticks.y.left",
+          "group": "Axis",
+          "subgroup": "Minor ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.y.left"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.minor.ticks.y.right",
+          "group": "Axis",
+          "subgroup": "Minor ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.y.right"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.minor.ticks.theta",
+          "group": "Axis",
+          "subgroup": "Minor ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.theta"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.minor.ticks.r",
+          "group": "Axis",
+          "subgroup": "Minor ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.r"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.ticks.length",
+          "group": "Axis",
+          "subgroup": "Tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.ticks.length.x",
+          "group": "Axis",
+          "subgroup": "Tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.length"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.ticks.length.x.top",
+          "group": "Axis",
+          "subgroup": "Tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.length.x"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.ticks.length.x.bottom",
+          "group": "Axis",
+          "subgroup": "Tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.length.x"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.ticks.length.y",
+          "group": "Axis",
+          "subgroup": "Tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.length"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.ticks.length.y.left",
+          "group": "Axis",
+          "subgroup": "Tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.length.y"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.ticks.length.y.right",
+          "group": "Axis",
+          "subgroup": "Tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.length.y"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.ticks.length.theta",
+          "group": "Axis",
+          "subgroup": "Tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.length.x"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.ticks.length.r",
+          "group": "Axis",
+          "subgroup": "Tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.ticks.length.y"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.minor.ticks.length",
+          "group": "Axis",
+          "subgroup": "Minor tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [],
+          "rel": true
+        },
+        {
+          "name": "axis.minor.ticks.length.x",
+          "group": "Axis",
+          "subgroup": "Minor tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.minor.ticks.length"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.minor.ticks.length.x.top",
+          "group": "Axis",
+          "subgroup": "Minor tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.minor.ticks.length.x",
+            "axis.ticks.length.x.top"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.minor.ticks.length.x.bottom",
+          "group": "Axis",
+          "subgroup": "Minor tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.minor.ticks.length.x",
+            "axis.ticks.length.x.bottom"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.minor.ticks.length.y",
+          "group": "Axis",
+          "subgroup": "Minor tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.minor.ticks.length"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.minor.ticks.length.y.left",
+          "group": "Axis",
+          "subgroup": "Minor tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.minor.ticks.length.y",
+            "axis.ticks.length.y.left"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.minor.ticks.length.y.right",
+          "group": "Axis",
+          "subgroup": "Minor tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.minor.ticks.length.y",
+            "axis.ticks.length.y.right"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.minor.ticks.length.theta",
+          "group": "Axis",
+          "subgroup": "Minor tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.minor.ticks.length.x",
+            "axis.ticks.length.theta"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.minor.ticks.length.r",
+          "group": "Axis",
+          "subgroup": "Minor tick lengths",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "axis.minor.ticks.length.y",
+            "axis.ticks.length.r"
+          ],
+          "rel": true
+        },
+        {
+          "name": "axis.line",
+          "group": "Axis",
+          "subgroup": "Lines",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "line"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.line.x",
+          "group": "Axis",
+          "subgroup": "Lines",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.line"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.line.x.top",
+          "group": "Axis",
+          "subgroup": "Lines",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.line.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.line.x.bottom",
+          "group": "Axis",
+          "subgroup": "Lines",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.line.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.line.y",
+          "group": "Axis",
+          "subgroup": "Lines",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.line"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.line.y.left",
+          "group": "Axis",
+          "subgroup": "Lines",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.line.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.line.y.right",
+          "group": "Axis",
+          "subgroup": "Lines",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.line.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.line.theta",
+          "group": "Axis",
+          "subgroup": "Lines",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.line.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "axis.line.r",
+          "group": "Axis",
+          "subgroup": "Lines",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "axis.line.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "legend.background",
+          "group": "Legend",
+          "subgroup": "Background, frame, ticks",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "rect"
+          ],
+          "rel": false
+        },
+        {
+          "name": "legend.margin",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "margin",
+          "desc": "",
+          "inherits": [
+            "margins"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.spacing",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.spacing.x",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "legend.spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.spacing.y",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "legend.spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.key",
+          "group": "Legend",
+          "subgroup": "Keys",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "panel.background"
+          ],
+          "rel": false
+        },
+        {
+          "name": "legend.key.size",
+          "group": "Legend",
+          "subgroup": "Keys",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.key.height",
+          "group": "Legend",
+          "subgroup": "Keys",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "legend.key.size"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.key.width",
+          "group": "Legend",
+          "subgroup": "Keys",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "legend.key.size"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.key.spacing",
+          "group": "Legend",
+          "subgroup": "Keys",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.key.spacing.x",
+          "group": "Legend",
+          "subgroup": "Keys",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "legend.key.spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.key.spacing.y",
+          "group": "Legend",
+          "subgroup": "Keys",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "legend.key.spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.key.justification",
+          "group": "Legend",
+          "subgroup": "Keys",
+          "kind": "justification",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "center",
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        },
+        {
+          "name": "legend.frame",
+          "group": "Legend",
+          "subgroup": "Background, frame, ticks",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "rect"
+          ],
+          "rel": false
+        },
+        {
+          "name": "legend.ticks",
+          "group": "Legend",
+          "subgroup": "Background, frame, ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "legend.axis.line"
+          ],
+          "rel": false
+        },
+        {
+          "name": "legend.ticks.length",
+          "group": "Legend",
+          "subgroup": "Background, frame, ticks",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "legend.key.size"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.axis.line",
+          "group": "Legend",
+          "subgroup": "Background, frame, ticks",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "line"
+          ],
+          "rel": false
+        },
+        {
+          "name": "legend.text",
+          "group": "Legend",
+          "subgroup": "Text and title",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "legend.text.position",
+          "group": "Legend",
+          "subgroup": "Text and title",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "top",
+            "bottom",
+            "left",
+            "right"
+          ]
+        },
+        {
+          "name": "legend.title",
+          "group": "Legend",
+          "subgroup": "Text and title",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "title"
+          ],
+          "rel": false
+        },
+        {
+          "name": "legend.title.position",
+          "group": "Legend",
+          "subgroup": "Text and title",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "top",
+            "bottom",
+            "left",
+            "right"
+          ]
+        },
+        {
+          "name": "legend.position",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "right",
+            "left",
+            "top",
+            "bottom",
+            "inside",
+            "none"
+          ]
+        },
+        {
+          "name": "legend.position.inside",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "pair",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "legend.direction",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "horizontal",
+            "vertical"
+          ]
+        },
+        {
+          "name": "legend.byrow",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "logical",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "legend.justification",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "justification",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "center",
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        },
+        {
+          "name": "legend.justification.top",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "justification",
+          "desc": "",
+          "inherits": [
+            "legend.justification"
+          ],
+          "rel": false,
+          "choices": [
+            "center",
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        },
+        {
+          "name": "legend.justification.bottom",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "justification",
+          "desc": "",
+          "inherits": [
+            "legend.justification"
+          ],
+          "rel": false,
+          "choices": [
+            "center",
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        },
+        {
+          "name": "legend.justification.left",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "justification",
+          "desc": "",
+          "inherits": [
+            "legend.justification"
+          ],
+          "rel": false,
+          "choices": [
+            "center",
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        },
+        {
+          "name": "legend.justification.right",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "justification",
+          "desc": "",
+          "inherits": [
+            "legend.justification"
+          ],
+          "rel": false,
+          "choices": [
+            "center",
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        },
+        {
+          "name": "legend.justification.inside",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "justification",
+          "desc": "",
+          "inherits": [
+            "legend.justification"
+          ],
+          "rel": false,
+          "choices": [
+            "center",
+            "left",
+            "right",
+            "top",
+            "bottom"
+          ]
+        },
+        {
+          "name": "legend.location",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "panel",
+            "plot"
+          ]
+        },
+        {
+          "name": "legend.box",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "horizontal",
+            "vertical"
+          ]
+        },
+        {
+          "name": "legend.box.just",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "top",
+            "bottom",
+            "left",
+            "right",
+            "center"
+          ]
+        },
+        {
+          "name": "legend.box.margin",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "margin",
+          "desc": "",
+          "inherits": [
+            "margins"
+          ],
+          "rel": true
+        },
+        {
+          "name": "legend.box.background",
+          "group": "Legend",
+          "subgroup": "Background, frame, ticks",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "rect"
+          ],
+          "rel": false
+        },
+        {
+          "name": "legend.box.spacing",
+          "group": "Legend",
+          "subgroup": "Layout",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "panel.background",
+          "group": "Panel",
+          "subgroup": "Background and border",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "rect"
+          ],
+          "rel": false
+        },
+        {
+          "name": "panel.border",
+          "group": "Panel",
+          "subgroup": "Background and border",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "rect"
+          ],
+          "rel": false
+        },
+        {
+          "name": "panel.spacing",
+          "group": "Panel",
+          "subgroup": "Spacing and size",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "panel.spacing.x",
+          "group": "Panel",
+          "subgroup": "Spacing and size",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "panel.spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "panel.spacing.y",
+          "group": "Panel",
+          "subgroup": "Spacing and size",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "panel.spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "panel.grid",
+          "group": "Panel",
+          "subgroup": "Grid",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "line"
+          ],
+          "rel": false
+        },
+        {
+          "name": "panel.grid.major",
+          "group": "Panel",
+          "subgroup": "Grid",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "panel.grid"
+          ],
+          "rel": false
+        },
+        {
+          "name": "panel.grid.minor",
+          "group": "Panel",
+          "subgroup": "Grid",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "panel.grid"
+          ],
+          "rel": false
+        },
+        {
+          "name": "panel.grid.major.x",
+          "group": "Panel",
+          "subgroup": "Grid",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "panel.grid.major"
+          ],
+          "rel": false
+        },
+        {
+          "name": "panel.grid.major.y",
+          "group": "Panel",
+          "subgroup": "Grid",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "panel.grid.major"
+          ],
+          "rel": false
+        },
+        {
+          "name": "panel.grid.minor.x",
+          "group": "Panel",
+          "subgroup": "Grid",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "panel.grid.minor"
+          ],
+          "rel": false
+        },
+        {
+          "name": "panel.grid.minor.y",
+          "group": "Panel",
+          "subgroup": "Grid",
+          "kind": "line",
+          "desc": "",
+          "inherits": [
+            "panel.grid.minor"
+          ],
+          "rel": false
+        },
+        {
+          "name": "panel.ontop",
+          "group": "Panel",
+          "subgroup": "Spacing and size",
+          "kind": "logical",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "panel.widths",
+          "group": "Panel",
+          "subgroup": "Spacing and size",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "panel.heights",
+          "group": "Panel",
+          "subgroup": "Spacing and size",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "plot.background",
+          "group": "Plot",
+          "subgroup": "Background and margin",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "rect"
+          ],
+          "rel": false
+        },
+        {
+          "name": "plot.title",
+          "group": "Plot",
+          "subgroup": "Title, subtitle, caption, tag",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "title"
+          ],
+          "rel": false
+        },
+        {
+          "name": "plot.title.position",
+          "group": "Plot",
+          "subgroup": "Title, subtitle, caption, tag",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "panel",
+            "plot"
+          ]
+        },
+        {
+          "name": "plot.subtitle",
+          "group": "Plot",
+          "subgroup": "Title, subtitle, caption, tag",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "plot.caption",
+          "group": "Plot",
+          "subgroup": "Title, subtitle, caption, tag",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "plot.caption.position",
+          "group": "Plot",
+          "subgroup": "Title, subtitle, caption, tag",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "panel",
+            "plot"
+          ]
+        },
+        {
+          "name": "plot.tag",
+          "group": "Plot",
+          "subgroup": "Title, subtitle, caption, tag",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "plot.tag.position",
+          "group": "Plot",
+          "subgroup": "Title, subtitle, caption, tag",
+          "kind": "justification",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "topleft",
+            "top",
+            "topright",
+            "left",
+            "right",
+            "bottomleft",
+            "bottom",
+            "bottomright"
+          ]
+        },
+        {
+          "name": "plot.tag.location",
+          "group": "Plot",
+          "subgroup": "Title, subtitle, caption, tag",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "margin",
+            "plot",
+            "panel"
+          ]
+        },
+        {
+          "name": "plot.margin",
+          "group": "Plot",
+          "subgroup": "Background and margin",
+          "kind": "margin",
+          "desc": "",
+          "inherits": [
+            "margins"
+          ],
+          "rel": true
+        },
+        {
+          "name": "strip.background",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "rect"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.background.x",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "strip.background"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.background.y",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "rect",
+          "desc": "",
+          "inherits": [
+            "strip.background"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.clip",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "on",
+            "off",
+            "inherit"
+          ]
+        },
+        {
+          "name": "strip.placement",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "choice",
+          "desc": "",
+          "inherits": [],
+          "rel": false,
+          "choices": [
+            "inside",
+            "outside"
+          ]
+        },
+        {
+          "name": "strip.text",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.text.x",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "strip.text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.text.x.bottom",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "strip.text.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.text.x.top",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "strip.text.x"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.text.y",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "strip.text"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.text.y.left",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "strip.text.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.text.y.right",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "text",
+          "desc": "",
+          "inherits": [
+            "strip.text.y"
+          ],
+          "rel": false
+        },
+        {
+          "name": "strip.switch.pad.grid",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "spacing"
+          ],
+          "rel": true
+        },
+        {
+          "name": "strip.switch.pad.wrap",
+          "group": "Strip",
+          "subgroup": "",
+          "kind": "unit",
+          "desc": "",
+          "inherits": [
+            "spacing"
+          ],
+          "rel": true
+        }
+      ]
+    }
+  ],
+  "setup": [
+    {
+      "id": "base",
+      "kind": "select",
+      "label": "base theme",
+      "default": "theme_grey",
+      "options": [
+        "theme_grey",
+        "theme_bw",
+        "theme_linedraw",
+        "theme_light",
+        "theme_dark",
+        "theme_minimal",
+        "theme_classic",
+        "theme_void",
+        "theme_test"
+      ]
+    },
+    {
+      "id": "base_size",
+      "kind": "number",
+      "label": "base_size",
+      "default": 11,
+      "as": "base_size = {v}"
+    },
+    {
+      "heading": "what the demo plot shows"
+    },
+    {
+      "id": "facet",
+      "kind": "check",
+      "label": "facets (shows strip.*)"
+    },
+    {
+      "id": "secaxis",
+      "kind": "check",
+      "label": "secondary axes (shows .top / .right)"
+    },
+    {
+      "id": "minor",
+      "kind": "check",
+      "label": "minor axis ticks"
+    },
+    {
+      "id": "radial",
+      "kind": "check",
+      "label": "radial coordinates (theta / r)",
+      "disables": "secaxis"
+    },
+    {
+      "hint": "Extra plot features cost render time; leave them off unless you are tuning the matching arguments."
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy, colour = class))",
+    "geom_point()",
+    {
+      "code": [
+        "labs(",
+        "    title = \"Fuel economy by engine size\",",
+        "    subtitle = \"Highway mpg against displacement\",",
+        "    caption = \"Data: ggplot2::mpg\", tag = \"A\",",
+        "    x = \"Displacement (L)\", y = \"Highway (mpg)\", colour = \"Class\"",
+        "  )"
+      ]
+    },
+    {
+      "code": "facet_grid(drv ~ cyl)",
+      "when": [
+        "facet"
+      ]
+    },
+    {
+      "code": "coord_radial()",
+      "when": [
+        "radial"
+      ]
+    },
+    {
+      "code": "scale_x_continuous(sec.axis = dup_axis())",
+      "when": [
+        "secaxis"
+      ],
+      "unless": [
+        "radial"
+      ]
+    },
+    {
+      "code": "scale_y_continuous(sec.axis = dup_axis())",
+      "when": [
+        "secaxis"
+      ],
+      "unless": [
+        "radial"
+      ]
+    },
+    {
+      "code": "guides(theta = guide_axis_theta(minor.ticks = TRUE), r = guide_axis(minor.ticks = TRUE))",
+      "when": [
+        "minor",
+        "radial"
+      ]
+    },
+    {
+      "code": "guides(x = guide_axis(minor.ticks = TRUE), y = guide_axis(minor.ticks = TRUE), x.sec = guide_axis(minor.ticks = TRUE), y.sec = guide_axis(minor.ticks = TRUE))",
+      "when": [
+        "minor",
+        "secaxis"
+      ],
+      "unless": [
+        "radial"
+      ]
+    },
+    {
+      "code": "guides(x = guide_axis(minor.ticks = TRUE), y = guide_axis(minor.ticks = TRUE))",
+      "when": [
+        "minor"
+      ],
+      "unless": [
+        "radial",
+        "secaxis"
+      ]
+    },
+    "{base}({base_size})",
+    "$fn"
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "id": "elements",
+  "title": "Theme elements",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "functions": [
+    {
+      "name": "element_text",
+      "optional": false,
+      "args": [
+        {
+          "kind": "choice",
+          "choices": [
+            "sans",
+            "serif",
+            "mono"
+          ],
+          "name": "family",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "plain",
+            "bold",
+            "italic",
+            "bold.italic"
+          ],
+          "name": "face",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "colour",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "size",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "hjust",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "vjust",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "angle",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "lineheight",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "margin(t = 5, r = 5, b = 5, l = 5)",
+            "margin(t = 15)",
+            "margin(b = 15)",
+            "margin(l = 15)"
+          ],
+          "name": "margin",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "inherit.blank",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ]
+    },
+    {
+      "name": "element_line",
+      "optional": false,
+      "args": [
+        {
+          "kind": "colour",
+          "name": "colour",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "linewidth",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "linetype",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "butt",
+            "round",
+            "square"
+          ],
+          "name": "lineend",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "round",
+            "mitre",
+            "bevel"
+          ],
+          "name": "linejoin",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "arrow()",
+            "arrow(length = unit(0.3, \"cm\"))",
+            "arrow(type = \"closed\")"
+          ],
+          "name": "arrow",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "arrow.fill",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "inherit.blank",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ]
+    },
+    {
+      "name": "element_rect",
+      "optional": false,
+      "args": [
+        {
+          "kind": "colour",
+          "name": "fill",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "colour",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "linewidth",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "linetype",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "round",
+            "mitre",
+            "bevel"
+          ],
+          "name": "linejoin",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "inherit.blank",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ]
+    }
+  ],
+  "setup": [
+    {
+      "id": "textTarget",
+      "kind": "select",
+      "label": "apply to",
+      "fn": [
+        "element_text"
+      ],
+      "default": "axis.text",
+      "options": [
+        "axis.text",
+        "axis.title",
+        "plot.title",
+        "plot.subtitle",
+        "legend.text",
+        "legend.title",
+        "strip.text",
+        "title"
+      ]
+    },
+    {
+      "id": "lineTarget",
+      "kind": "select",
+      "label": "apply to",
+      "fn": [
+        "element_line"
+      ],
+      "default": "panel.grid.major",
+      "options": [
+        "panel.grid.major",
+        "panel.grid.minor",
+        "panel.grid",
+        "axis.line",
+        "axis.ticks"
+      ]
+    },
+    {
+      "id": "rectTarget",
+      "kind": "select",
+      "label": "apply to",
+      "fn": [
+        "element_rect"
+      ],
+      "default": "panel.background",
+      "options": [
+        "panel.background",
+        "plot.background",
+        "legend.key",
+        "panel.border",
+        "strip.background"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy, colour = class))",
+    "geom_point()",
+    "facet_wrap(vars(drv))",
+    "labs(title = \"Fuel economy\", subtitle = \"By drive train\")",
+    "theme_bw()",
+    {
+      "code": "theme({textTarget} = $fn)",
+      "fn": [
+        "element_text"
+      ]
+    },
+    {
+      "code": "theme({lineTarget} = $fn)",
+      "fn": [
+        "element_line"
+      ]
+    },
+    {
+      "code": "theme({rectTarget} = $fn)",
+      "fn": [
+        "element_rect"
+      ]
+    }
+  ]
+}

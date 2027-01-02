@@ -1,0 +1,1645 @@
+{
+  "builder": "auto",
+  "id": "scales",
+  "title": "Scales",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mpg",
+  "categoryFilter": "All scales",
+  "functions": [
+    {
+      "name": "scale_x_continuous",
+      "kinds": {
+        "name": {
+          "kind": "string"
+        },
+        "n.breaks": "number",
+        "limits": "pair"
+      },
+      "samples": {
+        "name": ["Axis title"],
+        "n.breaks": ["5"],
+        "limits": ["2,7"]
+      },
+      "choices": {
+        "transform": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"],
+        "guide": ["axis", "none"],
+        "position": ["bottom", "top"]
+      },
+      "exprchoices": {
+        "breaks": ["seq(2, 7, 1)", "c(2, 4, 6)", "NULL"],
+        "minor_breaks": ["NULL", "waiver()"],
+        "labels": [
+          "scales::label_comma()",
+          "scales::label_number(accuracy = 0.1)",
+          "scales::label_percent()",
+          "scales::label_dollar()",
+          "scales::label_scientific()",
+          "function(x) paste0(x, \" units\")"
+        ],
+        "expand": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"],
+        "oob": ["scales::censor", "scales::squish", "scales::oob_keep"],
+        "na.value": ["NA", "0"],
+        "sec.axis": ["dup_axis()", "sec_axis(~ . * 2)", "sec_axis(~ . * 1.6, name = \"km/l\")"]
+      },
+      "groups": {
+        "Name and labels": ["name", "labels"],
+        "Breaks": ["breaks", "minor_breaks", "n.breaks"],
+        "Limits and expansion": ["limits", "expand", "oob", "na.value"],
+        "Transform": ["transform"],
+        "Axis": ["guide", "position", "sec.axis"]
+      },
+      "category": "Position scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        {
+          "code": "geom_point(aes(colour = class))",
+          "unless": ["plain_points"]
+        },
+        {
+          "code": "geom_point()",
+          "when": ["plain_points"]
+        },
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_y_continuous",
+      "kinds": {
+        "name": {
+          "kind": "string"
+        },
+        "n.breaks": "number",
+        "limits": "pair"
+      },
+      "samples": {
+        "name": ["Axis title"],
+        "n.breaks": ["5"],
+        "limits": ["10,50"]
+      },
+      "choices": {
+        "transform": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"],
+        "guide": ["axis", "none"],
+        "position": ["left", "right"]
+      },
+      "exprchoices": {
+        "breaks": ["seq(10, 45, 5)", "c(15, 25, 35)", "NULL"],
+        "minor_breaks": ["NULL", "waiver()"],
+        "labels": [
+          "scales::label_comma()",
+          "scales::label_number(accuracy = 0.1)",
+          "scales::label_percent()",
+          "scales::label_dollar()",
+          "scales::label_scientific()",
+          "function(x) paste0(x, \" units\")"
+        ],
+        "expand": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"],
+        "oob": ["scales::censor", "scales::squish", "scales::oob_keep"],
+        "na.value": ["NA", "0"],
+        "sec.axis": ["dup_axis()", "sec_axis(~ . * 2)", "sec_axis(~ . * 1.6, name = \"km/l\")"]
+      },
+      "groups": {
+        "Name and labels": ["name", "labels"],
+        "Breaks": ["breaks", "minor_breaks", "n.breaks"],
+        "Limits and expansion": ["limits", "expand", "oob", "na.value"],
+        "Transform": ["transform"],
+        "Axis": ["guide", "position", "sec.axis"]
+      },
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_log10",
+      "extra": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Axis title"]
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["NULL", "waiver()"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["2,7"]
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"]
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": ["scales::censor", "scales::squish", "scales::oob_keep"]
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": ["dup_axis()", "sec_axis(~ . * 2)", "sec_axis(~ . * 1.6, name = \"km/l\")"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["axis", "none"]
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": ["bottom", "top"]
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_y_log10",
+      "extra": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Axis title"]
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["NULL", "waiver()"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["10,50"]
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"]
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": ["scales::censor", "scales::squish", "scales::oob_keep"]
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": ["dup_axis()", "sec_axis(~ . * 2)", "sec_axis(~ . * 1.6, name = \"km/l\")"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["axis", "none"]
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": ["left", "right"]
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_sqrt",
+      "extra": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Axis title"]
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["NULL", "waiver()"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["2,7"]
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"]
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": ["scales::censor", "scales::squish", "scales::oob_keep"]
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": ["dup_axis()", "sec_axis(~ . * 2)", "sec_axis(~ . * 1.6, name = \"km/l\")"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["axis", "none"]
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": ["bottom", "top"]
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_y_sqrt",
+      "extra": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Axis title"]
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["NULL", "waiver()"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["10,50"]
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"]
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": ["scales::censor", "scales::squish", "scales::oob_keep"]
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": ["dup_axis()", "sec_axis(~ . * 2)", "sec_axis(~ . * 1.6, name = \"km/l\")"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["axis", "none"]
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": ["left", "right"]
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_reverse",
+      "extra": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Axis title"]
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["NULL", "waiver()"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["2,7"]
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"]
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": ["scales::censor", "scales::squish", "scales::oob_keep"]
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": ["dup_axis()", "sec_axis(~ . * 2)", "sec_axis(~ . * 1.6, name = \"km/l\")"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["axis", "none"]
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": ["bottom", "top"]
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_y_reverse",
+      "extra": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Axis title"]
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["NULL", "waiver()"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["10,50"]
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"]
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": ["scales::censor", "scales::squish", "scales::oob_keep"]
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": ["dup_axis()", "sec_axis(~ . * 2)", "sec_axis(~ . * 1.6, name = \"km/l\")"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["axis", "none"]
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": ["left", "right"]
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_date",
+      "kinds": {
+        "name": "string"
+      },
+      "samples": {
+        "name": ["Date"]
+      },
+      "choices": {
+        "date_breaks": ["1 year", "5 years", "10 years"],
+        "date_labels": ["%Y", "%b %Y", "'%y"],
+        "date_minor_breaks": ["1 year", "6 months"],
+        "guide": ["axis", "none"],
+        "position": ["bottom", "top"]
+      },
+      "exprchoices": {
+        "breaks": ["waiver()", "NULL"],
+        "labels": ["waiver()", "NULL"],
+        "minor_breaks": ["NULL", "waiver()"],
+        "expand": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"],
+        "oob": ["scales::censor", "scales::squish", "scales::oob_keep"],
+        "sec.axis": ["waiver()", "dup_axis()"],
+        "limits": ["as.Date(c(\"1970-01-01\", \"2000-01-01\"))", "as.Date(c(\"1990-01-01\", \"2015-01-01\"))"]
+      },
+      "plot": ["ggplot(economics, aes(date, unemploy))", "geom_line()", "$fn", "theme_bw()"],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_binned",
+      "kinds": {
+        "name": "string",
+        "limits": "pair"
+      },
+      "samples": {
+        "name": ["Axis title"],
+        "n.breaks": ["5"],
+        "limits": ["2,7"]
+      },
+      "choices": {
+        "transform": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"],
+        "guide": ["axis", "none"],
+        "position": ["bottom", "top"]
+      },
+      "exprchoices": {
+        "breaks": ["waiver()", "c(2, 4, 6)"],
+        "labels": [
+          "scales::label_comma()",
+          "scales::label_number(accuracy = 0.1)",
+          "scales::label_percent()",
+          "scales::label_dollar()",
+          "scales::label_scientific()",
+          "function(x) paste0(x, \" units\")"
+        ],
+        "expand": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"],
+        "oob": ["scales::censor", "scales::squish", "scales::oob_keep"],
+        "na.value": ["NA", "0"]
+      },
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_discrete",
+      "exclude": ["palette"],
+      "kinds": {
+        "name": "string",
+        "continuous.limits": "pair"
+      },
+      "samples": {
+        "name": ["Class"]
+      },
+      "choices": {
+        "guide": ["axis", "none"],
+        "position": ["bottom", "top"]
+      },
+      "exprchoices": {
+        "expand": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"],
+        "sec.axis": ["waiver()", "dup_axis()"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "c(\"compact\", \"suv\")", "NULL"]
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"2seater\", \"compact\", \"midsize\", \"minivan\", \"pickup\", \"subcompact\", \"suv\")",
+            "c(\"suv\", \"pickup\", \"minivan\")",
+            "rev(sort(unique(mpg$class)))"
+          ]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) substr(x, 1, 3)", "c(suv = \"SUV\", compact = \"Compact\")"]
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical"
+        }
+      ],
+      "plot": ["ggplot(mpg, aes(class, hwy))", "geom_boxplot()", "$fn", "theme_bw()"],
+      "category": "Discrete position scales"
+    },
+    {
+      "name": "scale_y_discrete",
+      "plot": ["ggplot(mpg, aes(hwy, class))", "geom_boxplot()", "$fn", "theme_bw()"],
+      "exclude": ["palette"],
+      "kinds": {
+        "name": "string",
+        "continuous.limits": "pair"
+      },
+      "samples": {
+        "name": ["Class"]
+      },
+      "choices": {
+        "guide": ["axis", "none"],
+        "position": ["left", "right"]
+      },
+      "exprchoices": {
+        "expand": ["expansion(mult = 0.05)", "expansion(mult = 0.2)", "expansion(add = 1)", "expansion(mult = c(0, 0.1))", "c(0, 0)"],
+        "sec.axis": ["waiver()", "dup_axis()"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "c(\"compact\", \"suv\")", "NULL"]
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"2seater\", \"compact\", \"midsize\", \"minivan\", \"pickup\", \"subcompact\", \"suv\")",
+            "c(\"suv\", \"pickup\", \"minivan\")",
+            "rev(sort(unique(mpg$class)))"
+          ]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) substr(x, 1, 3)", "c(suv = \"SUV\", compact = \"Compact\")"]
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical"
+        }
+      ],
+      "category": "Discrete position scales"
+    },
+    {
+      "name": "scale_colour_gradient",
+      "kinds": {
+        "name": "string",
+        "low": "colour",
+        "high": "colour"
+      },
+      "samples": {
+        "name": ["Legend title"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["8,40"]
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": ["5"]
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"]
+        }
+      ],
+      "exclude": ["aesthetics", "space"],
+      "exprchoices": {
+        "na.value": ["\"grey50\"", "\"red\"", "NA"]
+      },
+      "choices": {
+        "guide": ["colourbar", "legend", "coloursteps", "none"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = cty))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: continuous"
+    },
+    {
+      "name": "scale_colour_gradient2",
+      "kinds": {
+        "name": "string",
+        "low": "colour",
+        "mid": "colour",
+        "high": "colour",
+        "midpoint": "number"
+      },
+      "samples": {
+        "name": ["Legend title"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["8,40"]
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": ["5"]
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"]
+        }
+      ],
+      "exclude": ["aesthetics", "space"],
+      "exprchoices": {
+        "na.value": ["\"grey50\"", "\"red\"", "NA"]
+      },
+      "choices": {
+        "guide": ["colourbar", "legend", "coloursteps", "none"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = cty))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: continuous"
+    },
+    {
+      "name": "scale_colour_gradientn",
+      "kinds": {
+        "name": "string"
+      },
+      "samples": {
+        "name": ["Legend title"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["8,40"]
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": ["5"]
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"]
+        }
+      ],
+      "exclude": ["aesthetics", "space"],
+      "exprchoices": {
+        "na.value": ["\"grey50\"", "\"red\"", "NA"],
+        "colours": [
+          "c(\"navy\", \"white\", \"firebrick\")",
+          "c(\"#440154\", \"#21908C\", \"#FDE725\")",
+          "terrain.colors(7)",
+          "heat.colors(7)"
+        ],
+        "values": ["NULL", "c(0, 0.3, 1)"]
+      },
+      "choices": {
+        "guide": ["colourbar", "legend", "coloursteps", "none"]
+      },
+      "initial": {
+        "colours": {
+          "value": "c(\"navy\", \"white\", \"firebrick\")"
+        }
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = cty))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: continuous"
+    },
+    {
+      "name": "scale_colour_viridis_c",
+      "kinds": {
+        "name": "string"
+      },
+      "samples": {
+        "name": ["Legend title"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["8,40"]
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": ["5"]
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"]
+        }
+      ],
+      "exclude": ["aesthetics", "space"],
+      "exprchoices": {
+        "na.value": ["\"grey50\"", "\"red\"", "NA"],
+        "direction": ["1", "-1"],
+        "values": ["NULL", "c(0, 0.3, 1)"]
+      },
+      "choices": {
+        "guide": ["colourbar", "legend", "coloursteps", "none"],
+        "option": ["magma", "inferno", "plasma", "viridis", "cividis", "rocket", "mako", "turbo"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = cty))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: continuous"
+    },
+    {
+      "name": "scale_colour_distiller",
+      "kinds": {
+        "name": "string"
+      },
+      "samples": {
+        "name": ["Legend title"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["8,40"]
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": ["5"]
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"]
+        }
+      ],
+      "exclude": ["aesthetics", "space"],
+      "exprchoices": {
+        "na.value": ["\"grey50\"", "\"red\"", "NA"],
+        "palette": ["1", "2", "3", "\"Blues\"", "\"Greens\"", "\"RdBu\"", "\"Spectral\"", "\"YlGnBu\""],
+        "direction": ["-1", "1"],
+        "values": ["NULL", "c(0, 0.3, 1)"]
+      },
+      "choices": {
+        "guide": ["colourbar", "legend", "coloursteps", "none"],
+        "type": ["seq", "div", "qual"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = cty))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: continuous"
+    },
+    {
+      "name": "scale_colour_steps",
+      "kinds": {
+        "name": "string",
+        "low": "colour",
+        "high": "colour"
+      },
+      "samples": {
+        "name": ["Legend title"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["8,40"]
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": ["5"]
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"]
+        }
+      ],
+      "exclude": ["aesthetics", "space"],
+      "exprchoices": {
+        "na.value": ["\"grey50\"", "\"red\"", "NA"]
+      },
+      "choices": {
+        "guide": ["coloursteps", "legend", "none"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = cty))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: continuous"
+    },
+    {
+      "name": "scale_colour_binned",
+      "kinds": {},
+      "samples": {},
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["8,40"]
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": ["5"]
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"]
+        },
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Legend title"]
+        }
+      ],
+      "exclude": ["aesthetics", "palette", "type", "space"],
+      "exprchoices": {
+        "na.value": ["\"grey50\"", "\"red\"", "NA"]
+      },
+      "choices": {
+        "guide": ["coloursteps", "legend", "none"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = cty))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: continuous"
+    },
+    {
+      "name": "scale_colour_fermenter",
+      "kinds": {
+        "name": "string"
+      },
+      "samples": {
+        "name": ["Legend title"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": ["8,40"]
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": ["5"]
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"]
+        }
+      ],
+      "exclude": ["aesthetics", "space"],
+      "exprchoices": {
+        "na.value": ["\"grey50\"", "\"red\"", "NA"],
+        "palette": ["1", "2", "3", "\"Blues\"", "\"Greens\"", "\"RdBu\"", "\"Spectral\"", "\"YlGnBu\""],
+        "direction": ["-1", "1"]
+      },
+      "choices": {
+        "guide": ["coloursteps", "legend", "none"],
+        "type": ["seq", "div", "qual"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = cty))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: continuous"
+    },
+    {
+      "name": "scale_colour_brewer",
+      "kinds": {
+        "name": "string"
+      },
+      "samples": {
+        "name": ["Class"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "c(\"suv\", \"compact\")", "NULL"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) substr(x, 1, 3)", "waiver()"]
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": ["c(\"2seater\", \"compact\", \"suv\")", "NULL"]
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical"
+        },
+        {
+          "name": "drop",
+          "kind": "logical"
+        }
+      ],
+      "exclude": ["aesthetics"],
+      "choices": {
+        "type": ["seq", "div", "qual"]
+      },
+      "exprchoices": {
+        "palette": ["1", "2", "3", "\"Set1\"", "\"Set2\"", "\"Dark2\"", "\"Paired\"", "\"Spectral\""],
+        "direction": ["1", "-1"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: discrete"
+    },
+    {
+      "name": "scale_colour_viridis_d",
+      "kinds": {
+        "name": "string"
+      },
+      "samples": {
+        "name": ["Class"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "c(\"suv\", \"compact\")", "NULL"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) substr(x, 1, 3)", "waiver()"]
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": ["c(\"2seater\", \"compact\", \"suv\")", "NULL"]
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical"
+        },
+        {
+          "name": "drop",
+          "kind": "logical"
+        }
+      ],
+      "exclude": ["aesthetics"],
+      "choices": {
+        "option": ["magma", "inferno", "plasma", "viridis", "cividis", "rocket", "mako", "turbo"]
+      },
+      "exprchoices": {
+        "direction": ["1", "-1"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: discrete"
+    },
+    {
+      "name": "scale_colour_hue",
+      "kinds": {
+        "name": "string",
+        "h": "pair",
+        "c": "number",
+        "l": "number",
+        "h.start": "number"
+      },
+      "samples": {
+        "name": ["Class"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "c(\"suv\", \"compact\")", "NULL"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) substr(x, 1, 3)", "waiver()"]
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": ["c(\"2seater\", \"compact\", \"suv\")", "NULL"]
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical"
+        },
+        {
+          "name": "drop",
+          "kind": "logical"
+        }
+      ],
+      "exclude": ["aesthetics"],
+      "choices": {},
+      "exprchoices": {
+        "direction": ["1", "-1"],
+        "na.value": ["\"grey50\"", "\"red\"", "NA"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: discrete"
+    },
+    {
+      "name": "scale_colour_grey",
+      "kinds": {
+        "name": "string"
+      },
+      "samples": {
+        "name": ["Class"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "c(\"suv\", \"compact\")", "NULL"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) substr(x, 1, 3)", "waiver()"]
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": ["c(\"2seater\", \"compact\", \"suv\")", "NULL"]
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical"
+        },
+        {
+          "name": "drop",
+          "kind": "logical"
+        }
+      ],
+      "exclude": ["aesthetics"],
+      "choices": {},
+      "exprchoices": {
+        "na.value": ["\"grey50\"", "\"red\"", "NA"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: discrete"
+    },
+    {
+      "name": "scale_colour_manual",
+      "kinds": {
+        "name": "string"
+      },
+      "samples": {
+        "name": ["Class"]
+      },
+      "extra": [
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) substr(x, 1, 3)", "waiver()"]
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": ["c(\"2seater\", \"compact\", \"suv\")", "NULL"]
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical"
+        },
+        {
+          "name": "drop",
+          "kind": "logical"
+        },
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Class"]
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "c(\"suv\", \"compact\")", "NULL"]
+        }
+      ],
+      "exclude": ["aesthetics", "breaks"],
+      "choices": {},
+      "exprchoices": {
+        "values": [
+          "c(\"#1b9e77\", \"#d95f02\", \"#7570b3\", \"#e7298a\", \"#66a61e\", \"#e6ab02\", \"#a6761d\")",
+          "c(\"red\", \"blue\", \"darkgreen\", \"orange\", \"purple\", \"brown\", \"grey40\")",
+          "scales::hue_pal()(7)"
+        ],
+        "na.value": ["\"grey50\"", "\"red\"", "NA"]
+      },
+      "initial": {
+        "values": {
+          "value": "c(\"#1b9e77\", \"#d95f02\", \"#7570b3\", \"#e7298a\", \"#66a61e\", \"#e6ab02\", \"#a6761d\")"
+        }
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point(size = 2.5)", "$fn", "theme_bw()"],
+      "category": "Colour scales: discrete"
+    },
+    {
+      "name": "scale_size",
+      "plot": ["ggplot(mpg, aes(displ, hwy, size = cty))", "geom_point(alpha = 0.6)", "$fn", "theme_bw()"],
+      "exclude": ["aesthetics"],
+      "choices": {
+        "transform": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"],
+        "guide": ["legend", "none", "bins"]
+      },
+      "kinds": {
+        "name": "string",
+        "range": "pair",
+        "limits": "pair"
+      },
+      "exprchoices": {
+        "breaks": ["waiver()", "NULL", "c(10, 20, 30)"],
+        "labels": [
+          "scales::label_comma()",
+          "scales::label_number(accuracy = 0.1)",
+          "scales::label_percent()",
+          "scales::label_dollar()",
+          "scales::label_scientific()",
+          "function(x) paste0(x, \" units\")"
+        ]
+      },
+      "samples": {
+        "name": ["City mpg"],
+        "limits": ["8,40"],
+        "range": ["2,8"]
+      },
+      "category": "Size, alpha, shape and line scales"
+    },
+    {
+      "name": "scale_size_area",
+      "plot": ["ggplot(mpg, aes(displ, hwy, size = cty))", "geom_point(alpha = 0.6)", "$fn", "theme_bw()"],
+      "exclude": ["aesthetics"],
+      "choices": {},
+      "kinds": {
+        "max_size": "number",
+        "name": "string"
+      },
+      "exprchoices": {},
+      "samples": {
+        "name": ["City mpg"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["legend", "none"]
+        }
+      ],
+      "category": "Size, alpha, shape and line scales"
+    },
+    {
+      "name": "scale_radius",
+      "plot": ["ggplot(mpg, aes(displ, hwy, size = cty))", "geom_point(alpha = 0.6)", "$fn", "theme_bw()"],
+      "exclude": ["aesthetics"],
+      "choices": {
+        "transform": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"],
+        "guide": ["legend", "none", "bins"]
+      },
+      "kinds": {
+        "name": "string",
+        "range": "pair",
+        "limits": "pair"
+      },
+      "exprchoices": {
+        "breaks": ["waiver()", "NULL", "c(10, 20, 30)"],
+        "labels": [
+          "scales::label_comma()",
+          "scales::label_number(accuracy = 0.1)",
+          "scales::label_percent()",
+          "scales::label_dollar()",
+          "scales::label_scientific()",
+          "function(x) paste0(x, \" units\")"
+        ]
+      },
+      "samples": {
+        "name": ["City mpg"],
+        "limits": ["8,40"],
+        "range": ["2,8"]
+      },
+      "category": "Size, alpha, shape and line scales"
+    },
+    {
+      "name": "scale_size_binned",
+      "plot": ["ggplot(mpg, aes(displ, hwy, size = cty))", "geom_point(alpha = 0.6)", "$fn", "theme_bw()"],
+      "exclude": ["aesthetics"],
+      "choices": {
+        "transform": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"],
+        "guide": ["bins", "legend", "none"]
+      },
+      "kinds": {
+        "name": "string",
+        "range": "pair",
+        "limits": "pair",
+        "n.breaks": "number"
+      },
+      "exprchoices": {
+        "breaks": ["waiver()", "NULL", "c(10, 20, 30)"],
+        "labels": [
+          "scales::label_comma()",
+          "scales::label_number(accuracy = 0.1)",
+          "scales::label_percent()",
+          "scales::label_dollar()",
+          "scales::label_scientific()",
+          "function(x) paste0(x, \" units\")"
+        ]
+      },
+      "samples": {
+        "name": ["City mpg"],
+        "limits": ["8,40"],
+        "range": ["2,8"],
+        "n.breaks": ["5"]
+      },
+      "category": "Size, alpha, shape and line scales"
+    },
+    {
+      "name": "scale_alpha",
+      "plot": ["ggplot(mpg, aes(displ, hwy, alpha = cty))", "geom_point(size = 3)", "$fn", "theme_bw()"],
+      "exclude": ["aesthetics"],
+      "choices": {},
+      "kinds": {
+        "name": "string",
+        "range": "pair"
+      },
+      "exprchoices": {},
+      "samples": {
+        "name": ["City mpg"],
+        "range": ["0.2,1"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(10, 20, 30)"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["legend", "none"]
+        }
+      ],
+      "category": "Size, alpha, shape and line scales"
+    },
+    {
+      "name": "scale_shape",
+      "plot": ["ggplot(mpg, aes(displ, hwy, shape = drv))", "geom_point(size = 3)", "$fn", "theme_bw()"],
+      "exclude": ["aesthetics"],
+      "choices": {},
+      "kinds": {
+        "name": "string",
+        "solid": "logical"
+      },
+      "exprchoices": {},
+      "samples": {
+        "name": ["Drive"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(\"f\", \"r\")"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) paste0(\"drive \", x)"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["legend", "none"]
+        }
+      ],
+      "category": "Size, alpha, shape and line scales"
+    },
+    {
+      "name": "scale_shape_manual",
+      "plot": ["ggplot(mpg, aes(displ, hwy, shape = drv))", "geom_point(size = 3)", "$fn", "theme_bw()"],
+      "exclude": ["aesthetics"],
+      "choices": {},
+      "kinds": {},
+      "exprchoices": {
+        "values": ["c(16, 17, 15)", "c(1, 2, 3)", "c(21, 22, 24)"],
+        "breaks": ["waiver()", "c(\"f\", \"r\")"],
+        "na.value": ["NA", "4"]
+      },
+      "initial": {
+        "values": {
+          "value": "c(16, 17, 15)"
+        }
+      },
+      "extra": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Drive"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) paste0(\"drive \", x)"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["legend", "none"]
+        }
+      ],
+      "category": "Size, alpha, shape and line scales"
+    },
+    {
+      "name": "scale_linetype",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, linetype = drv))",
+        "geom_smooth(method = \"lm\", se = FALSE, colour = \"black\")",
+        "$fn",
+        "theme_bw()"
+      ],
+      "exclude": ["aesthetics"],
+      "choices": {},
+      "kinds": {
+        "name": "string"
+      },
+      "exprchoices": {},
+      "samples": {
+        "name": ["Drive"]
+      },
+      "extra": [
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["waiver()", "NULL", "c(\"f\", \"r\")"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) paste0(\"drive \", x)"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["legend", "none"]
+        }
+      ],
+      "category": "Size, alpha, shape and line scales"
+    },
+    {
+      "name": "scale_linetype_manual",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, linetype = drv))",
+        "geom_smooth(method = \"lm\", se = FALSE, colour = \"black\")",
+        "$fn",
+        "theme_bw()"
+      ],
+      "exclude": ["aesthetics"],
+      "choices": {},
+      "kinds": {},
+      "exprchoices": {
+        "values": ["c(\"solid\", \"dashed\", \"dotted\")", "c(\"longdash\", \"dotdash\", \"twodash\")"],
+        "breaks": ["waiver()", "c(\"f\", \"r\")"],
+        "na.value": ["\"solid\"", "\"dotted\""]
+      },
+      "initial": {
+        "values": {
+          "value": "c(\"solid\", \"dashed\", \"dotted\")"
+        }
+      },
+      "extra": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": ["Drive"]
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": ["toupper", "function(x) paste0(\"drive \", x)"]
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": ["legend", "none"]
+        }
+      ],
+      "category": "Size, alpha, shape and line scales"
+    },
+    {
+      "name": "scale_linewidth",
+      "plot": ["ggplot(economics, aes(date, unemploy, linewidth = uempmed))", "geom_line()", "$fn", "theme_bw()"],
+      "exclude": ["aesthetics"],
+      "choices": {
+        "transform": ["identity", "log10", "sqrt", "reverse", "log2", "exp", "reciprocal", "log"],
+        "guide": ["legend", "none"]
+      },
+      "kinds": {
+        "name": "string",
+        "range": "pair",
+        "limits": "pair"
+      },
+      "exprchoices": {
+        "breaks": ["waiver()", "NULL"],
+        "labels": [
+          "scales::label_comma()",
+          "scales::label_number(accuracy = 0.1)",
+          "scales::label_percent()",
+          "scales::label_dollar()",
+          "scales::label_scientific()",
+          "function(x) paste0(x, \" units\")"
+        ]
+      },
+      "samples": {
+        "name": ["Median duration"],
+        "limits": ["2,30"],
+        "range": ["0.5,3"]
+      },
+      "category": "Size, alpha, shape and line scales"
+    }
+  ],
+  "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point(aes(colour = class))", "$fn", "theme_bw()"],
+  "setup": [
+    {
+      "id": "plain_points",
+      "kind": "check",
+      "label": "use uncoloured points",
+      "fn": ["scale_x_continuous"]
+    }
+  ]
+}

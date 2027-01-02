@@ -1,0 +1,2476 @@
+{
+  "id": "ggforce",
+  "title": "Marks, shapes and zoom (ggforce)",
+  "package": "ggforce",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "webr": [
+    "ggforce"
+  ],
+  "preamble": [
+    "library(ggforce)"
+  ],
+  "functions": [
+    {
+      "name": "geom_mark_ellipse",
+      "optional": false,
+      "args": [
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Sepal.Length",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "suggest": "Species",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "Species",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Sepal.Length",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "description",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "Sepal.Length",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(5, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(10, \"mm\")"
+          ],
+          "name": "expand",
+          "desc": "default: unit(5, \"mm\")",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(5, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(10, \"mm\")"
+          ],
+          "name": "radius",
+          "desc": "default: expand",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n",
+          "desc": "default: 100",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "tol",
+          "desc": "default: 0.01",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "margin(2, 2, 2, 2, \"mm\")",
+            "margin(0, 0, 0, 0, \"mm\")",
+            "margin(6, 6, 6, 6, \"mm\")"
+          ],
+          "name": "label.margin",
+          "desc": "default: margin(2, 2, 2, 2, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(40, \"mm\")",
+            "unit(25, \"mm\")"
+          ],
+          "name": "label.width",
+          "desc": "default: NULL",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(40, \"mm\")",
+            "unit(60, \"mm\")"
+          ],
+          "name": "label.minwidth",
+          "desc": "default: unit(50, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.hjust",
+          "desc": "default: 0",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.fontsize",
+          "desc": "default: 12",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "label.family",
+          "desc": "default: \"\"",
+          "group": "Label",
+          "samples": [
+            "serif"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.lineheight",
+          "desc": "default: 1",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "plain",
+            "bold",
+            "italic",
+            "bold.italic"
+          ],
+          "name": "label.fontface",
+          "desc": "default: c(\"bold\", \"plain\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "label.fill",
+          "desc": "default: \"white\"",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "label.colour",
+          "desc": "default: \"black\"",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(10, \"mm\")",
+            "unit(2, \"mm\")",
+            "unit(20, \"mm\")"
+          ],
+          "name": "label.buffer",
+          "desc": "default: unit(10, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "con.colour",
+          "desc": "default: \"black\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "con.size",
+          "desc": "default: 0.5",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "elbow",
+            "straight",
+            "none"
+          ],
+          "name": "con.type",
+          "desc": "default: \"elbow\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "con.linetype",
+          "desc": "default: 1",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "one",
+            "none",
+            "all"
+          ],
+          "name": "con.border",
+          "desc": "default: \"one\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(3, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(8, \"mm\")"
+          ],
+          "name": "con.cap",
+          "desc": "default: unit(3, \"mm\")",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "arrow(length = unit(2, \"mm\"))",
+            "arrow(length = unit(3, \"mm\"), type = \"closed\")"
+          ],
+          "name": "con.arrow",
+          "desc": "default: NULL",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, fill = Species, label = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "geom_mark_circle",
+      "optional": false,
+      "args": [
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Sepal.Length",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "suggest": "Species",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "Species",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Sepal.Length",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "description",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "Sepal.Length",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(5, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(10, \"mm\")"
+          ],
+          "name": "expand",
+          "desc": "default: unit(5, \"mm\")",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(5, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(10, \"mm\")"
+          ],
+          "name": "radius",
+          "desc": "default: expand",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n",
+          "desc": "default: 100",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "margin(2, 2, 2, 2, \"mm\")",
+            "margin(0, 0, 0, 0, \"mm\")",
+            "margin(6, 6, 6, 6, \"mm\")"
+          ],
+          "name": "label.margin",
+          "desc": "default: margin(2, 2, 2, 2, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(40, \"mm\")",
+            "unit(25, \"mm\")"
+          ],
+          "name": "label.width",
+          "desc": "default: NULL",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(40, \"mm\")",
+            "unit(60, \"mm\")"
+          ],
+          "name": "label.minwidth",
+          "desc": "default: unit(50, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.hjust",
+          "desc": "default: 0",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.fontsize",
+          "desc": "default: 12",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "label.family",
+          "desc": "default: \"\"",
+          "group": "Label",
+          "samples": [
+            "serif"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.lineheight",
+          "desc": "default: 1",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "plain",
+            "bold",
+            "italic",
+            "bold.italic"
+          ],
+          "name": "label.fontface",
+          "desc": "default: c(\"bold\", \"plain\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "label.fill",
+          "desc": "default: \"white\"",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "label.colour",
+          "desc": "default: \"black\"",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(10, \"mm\")",
+            "unit(2, \"mm\")",
+            "unit(20, \"mm\")"
+          ],
+          "name": "label.buffer",
+          "desc": "default: unit(10, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "con.colour",
+          "desc": "default: \"black\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "con.size",
+          "desc": "default: 0.5",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "elbow",
+            "straight",
+            "none"
+          ],
+          "name": "con.type",
+          "desc": "default: \"elbow\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "con.linetype",
+          "desc": "default: 1",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "one",
+            "none",
+            "all"
+          ],
+          "name": "con.border",
+          "desc": "default: \"one\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(3, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(8, \"mm\")"
+          ],
+          "name": "con.cap",
+          "desc": "default: unit(3, \"mm\")",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "arrow(length = unit(2, \"mm\"))",
+            "arrow(length = unit(3, \"mm\"), type = \"closed\")"
+          ],
+          "name": "con.arrow",
+          "desc": "default: NULL",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, fill = Species, label = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "geom_mark_hull",
+      "optional": false,
+      "args": [
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Sepal.Length",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "suggest": "Species",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "Species",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Sepal.Length",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "description",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "Sepal.Length",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(5, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(10, \"mm\")"
+          ],
+          "name": "expand",
+          "desc": "default: unit(5, \"mm\")",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(5, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(2, \"mm\")"
+          ],
+          "name": "radius",
+          "desc": "default: unit(2.5, \"mm\")",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "concavity",
+          "desc": "default: 2",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "margin(2, 2, 2, 2, \"mm\")",
+            "margin(0, 0, 0, 0, \"mm\")",
+            "margin(6, 6, 6, 6, \"mm\")"
+          ],
+          "name": "label.margin",
+          "desc": "default: margin(2, 2, 2, 2, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(40, \"mm\")",
+            "unit(25, \"mm\")"
+          ],
+          "name": "label.width",
+          "desc": "default: NULL",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(40, \"mm\")",
+            "unit(60, \"mm\")"
+          ],
+          "name": "label.minwidth",
+          "desc": "default: unit(50, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.hjust",
+          "desc": "default: 0",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.fontsize",
+          "desc": "default: 12",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "label.family",
+          "desc": "default: \"\"",
+          "group": "Label",
+          "samples": [
+            "serif"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.lineheight",
+          "desc": "default: 1",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "plain",
+            "bold",
+            "italic",
+            "bold.italic"
+          ],
+          "name": "label.fontface",
+          "desc": "default: c(\"bold\", \"plain\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "label.fill",
+          "desc": "default: \"white\"",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "label.colour",
+          "desc": "default: \"black\"",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(10, \"mm\")",
+            "unit(2, \"mm\")",
+            "unit(20, \"mm\")"
+          ],
+          "name": "label.buffer",
+          "desc": "default: unit(10, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "con.colour",
+          "desc": "default: \"black\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "con.size",
+          "desc": "default: 0.5",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "elbow",
+            "straight",
+            "none"
+          ],
+          "name": "con.type",
+          "desc": "default: \"elbow\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "con.linetype",
+          "desc": "default: 1",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "one",
+            "none",
+            "all"
+          ],
+          "name": "con.border",
+          "desc": "default: \"one\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(3, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(8, \"mm\")"
+          ],
+          "name": "con.cap",
+          "desc": "default: unit(3, \"mm\")",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "arrow(length = unit(2, \"mm\"))",
+            "arrow(length = unit(3, \"mm\"), type = \"closed\")"
+          ],
+          "name": "con.arrow",
+          "desc": "default: NULL",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, fill = Species, label = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "geom_mark_rect",
+      "optional": false,
+      "args": [
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Sepal.Length",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "suggest": "Species",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "Species",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Sepal.Length",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "description",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "Sepal.Length",
+            "Sepal.Width",
+            "Petal.Length",
+            "Petal.Width",
+            "Species"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "Sepal.Length",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(5, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(10, \"mm\")"
+          ],
+          "name": "expand",
+          "desc": "default: unit(5, \"mm\")",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(5, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(10, \"mm\")"
+          ],
+          "name": "radius",
+          "desc": "default: unit(2.5, \"mm\")",
+          "group": "Shape",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "margin(2, 2, 2, 2, \"mm\")",
+            "margin(0, 0, 0, 0, \"mm\")",
+            "margin(6, 6, 6, 6, \"mm\")"
+          ],
+          "name": "label.margin",
+          "desc": "default: margin(2, 2, 2, 2, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(40, \"mm\")",
+            "unit(25, \"mm\")"
+          ],
+          "name": "label.width",
+          "desc": "default: NULL",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(40, \"mm\")",
+            "unit(60, \"mm\")"
+          ],
+          "name": "label.minwidth",
+          "desc": "default: unit(50, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.hjust",
+          "desc": "default: 0",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.fontsize",
+          "desc": "default: 12",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "label.family",
+          "desc": "default: \"\"",
+          "group": "Label",
+          "samples": [
+            "serif"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.lineheight",
+          "desc": "default: 1",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "plain",
+            "bold",
+            "italic",
+            "bold.italic"
+          ],
+          "name": "label.fontface",
+          "desc": "default: c(\"bold\", \"plain\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "label.fill",
+          "desc": "default: \"white\"",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "label.colour",
+          "desc": "default: \"black\"",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(10, \"mm\")",
+            "unit(2, \"mm\")",
+            "unit(20, \"mm\")"
+          ],
+          "name": "label.buffer",
+          "desc": "default: unit(10, \"mm\")",
+          "group": "Label",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "con.colour",
+          "desc": "default: \"black\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "con.size",
+          "desc": "default: 0.5",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "elbow",
+            "straight",
+            "none"
+          ],
+          "name": "con.type",
+          "desc": "default: \"elbow\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "con.linetype",
+          "desc": "default: 1",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "one",
+            "none",
+            "all"
+          ],
+          "name": "con.border",
+          "desc": "default: \"one\"",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(3, \"mm\")",
+            "unit(0, \"mm\")",
+            "unit(8, \"mm\")"
+          ],
+          "name": "con.cap",
+          "desc": "default: unit(3, \"mm\")",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "arrow(length = unit(2, \"mm\"))",
+            "arrow(length = unit(3, \"mm\"), type = \"closed\")"
+          ],
+          "name": "con.arrow",
+          "desc": "default: NULL",
+          "group": "Connector",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, fill = Species, label = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "geom_circle",
+      "optional": false,
+      "args": [
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "r",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "r",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "r",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "subgroup",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "r",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "r",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n",
+          "desc": "default: 360",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(2, \"mm\")",
+            "unit(0, \"mm\")"
+          ],
+          "name": "expand",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(2, \"mm\")",
+            "unit(0, \"mm\")"
+          ],
+          "name": "radius",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(circles, aes(x0 = x0, y0 = y0, r = r, fill = group))",
+        "$fn",
+        "coord_fixed()",
+        "theme_bw()"
+      ],
+      "preamble": [
+        "library(ggforce)",
+        "",
+        "circles <- data.frame(",
+        "  x0 = c(0, 1.5, 3), y0 = c(0, 0.5, 0), r = c(1, 0.8, 1.2),",
+        "  group = c(\"a\", \"b\", \"c\")",
+        ")"
+      ]
+    },
+    {
+      "name": "geom_arc_bar",
+      "optional": false,
+      "args": [
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "start",
+            "end",
+            "part"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "start",
+            "end",
+            "part"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "start",
+            "end",
+            "part"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "subgroup",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "start",
+            "end",
+            "part"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "start",
+            "end",
+            "part"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n",
+          "desc": "default: 360",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(2, \"mm\")",
+            "unit(0, \"mm\")"
+          ],
+          "name": "expand",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "unit(2, \"mm\")",
+            "unit(0, \"mm\")"
+          ],
+          "name": "radius",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(slices, aes(x0 = 0, y0 = 0, r0 = 0.5, r = 1, start = start, end = end, fill = part))",
+        "$fn",
+        "coord_fixed()",
+        "theme_bw()"
+      ],
+      "preamble": [
+        "library(ggforce)",
+        "",
+        "slices <- data.frame(",
+        "  start = c(0, 1.2, 2.9, 4.4), end = c(1.2, 2.9, 4.4, 2 * pi),",
+        "  part = c(\"a\", \"b\", \"c\", \"d\")",
+        ")"
+      ]
+    },
+    {
+      "name": "geom_bspline",
+      "optional": false,
+      "args": [
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x",
+            "y"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x",
+            "y"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x",
+            "y"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x",
+            "y"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "arrow(length = unit(0.3, \"cm\"))",
+            "arrow(type = \"closed\")"
+          ],
+          "name": "arrow",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n",
+          "desc": "default: 100",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "clamped",
+            "open",
+            "closed"
+          ],
+          "name": "type",
+          "desc": "default: \"clamped\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "butt",
+            "round",
+            "square"
+          ],
+          "name": "lineend",
+          "desc": "default: \"butt\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(pts, aes(x, y))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ],
+      "preamble": [
+        "library(ggforce)",
+        "",
+        "pts <- data.frame(x = 1:6, y = c(1, 3, 1, 3, 1, 3))"
+      ]
+    },
+    {
+      "name": "geom_ellipse",
+      "optional": false,
+      "args": [
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "a",
+            "b",
+            "angle",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "a",
+            "b",
+            "angle",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "a",
+            "b",
+            "angle",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "subgroup",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "a",
+            "b",
+            "angle",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "x0",
+            "y0",
+            "a",
+            "b",
+            "angle",
+            "group"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n",
+          "desc": "default: 360",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(ellipses, aes(x0 = x0, y0 = y0, a = a, b = b, angle = angle, fill = group))",
+        "$fn",
+        "coord_fixed()",
+        "theme_bw()"
+      ],
+      "preamble": [
+        "library(ggforce)",
+        "",
+        "ellipses <- data.frame(",
+        "  x0 = c(0, 2.5), y0 = c(0, 0.5), a = c(2, 1), b = c(1, 1.5),",
+        "  angle = c(0, pi / 4), group = c(\"a\", \"b\")",
+        ")"
+      ]
+    },
+    {
+      "name": "geom_sina",
+      "optional": false,
+      "args": [
+        {
+          "name": "shape",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "drv",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "drv",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fill",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "drv",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "size",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "stroke",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "scale",
+          "kind": "choice",
+          "choices": [
+            "area",
+            "count",
+            "width"
+          ],
+          "group": "Spread",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "method",
+          "kind": "choice",
+          "choices": [
+            "density",
+            "counts"
+          ],
+          "group": "Spread",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "maxwidth",
+          "kind": "number",
+          "group": "Spread",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "adjust",
+          "kind": "number",
+          "group": "Spread",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "bin_limit",
+          "kind": "number",
+          "group": "Spread",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "seed",
+          "kind": "number",
+          "group": "Spread",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "jitter_y",
+          "kind": "logical",
+          "group": "Spread",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "x",
+            "y"
+          ],
+          "name": "orientation",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, hwy))",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "facet_zoom",
+      "optional": false,
+      "args": [
+        {
+          "kind": "expr",
+          "name": "x",
+          "desc": "required",
+          "group": "Arguments",
+          "samples": [
+            "Species == \"setosa\""
+          ],
+          "initial": {
+            "value": "Species == \"versicolor\""
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "expr",
+          "name": "y",
+          "desc": "required",
+          "group": "Arguments",
+          "samples": [
+            "Petal.Width > 1"
+          ],
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "expr",
+          "name": "xy",
+          "desc": "required",
+          "group": "Arguments",
+          "samples": [
+            "Species != \"virginica\""
+          ],
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "expr",
+          "name": "zoom.data",
+          "desc": "required",
+          "group": "Arguments",
+          "samples": [
+            "ifelse(Species == \"setosa\", NA, FALSE)"
+          ],
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "xlim",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "ylim",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "split",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "horizontal",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "zoom.size",
+          "desc": "default: 2",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.area",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "shrink",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, colour = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(iris, aes(Petal.Length, Petal.Width))",
+    "geom_point()",
+    "theme_bw()"
+  ]
+}

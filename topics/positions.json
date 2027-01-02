@@ -1,0 +1,301 @@
+{
+  "id": "positions",
+  "title": "Positions",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "functions": [
+    {
+      "name": "position_dodge",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "width",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "total",
+            "single"
+          ],
+          "name": "preserve",
+          "desc": "default: \"total\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "x",
+            "y"
+          ],
+          "name": "orientation",
+          "desc": "default: \"x\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reverse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_dodge2",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "width",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "total",
+            "single"
+          ],
+          "name": "preserve",
+          "desc": "default: \"total\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "padding",
+          "desc": "default: 0.1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reverse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_stack",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "vjust",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reverse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_fill",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "vjust",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reverse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_jitter",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "width",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "height",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "seed",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_jitterdodge",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "jitter.width",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "jitter.height",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "dodge.width",
+          "desc": "default: 0.75",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reverse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "seed",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(drv, hwy, colour = factor(year)))",
+        "geom_point(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_nudge",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "x",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "y",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(head(mpg, 15), aes(displ, hwy, label = model))",
+        "geom_point()",
+        "geom_text(position = $fn)",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(class, fill = drv))",
+    "geom_bar(position = $fn)",
+    "theme_bw()"
+  ]
+}

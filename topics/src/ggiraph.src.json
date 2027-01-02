@@ -1,0 +1,406 @@
+{
+  "builder": "auto",
+  "id": "ggiraph",
+  "title": "Interactive plots (ggiraph)",
+  "site": {
+    "section": "ggiraph",
+    "sectionBlurb": "Interactive plots: hover, tooltips and selection, rendered right here.",
+    "blurb": "Interactive geoms, girafe() and the opts_*() helpers, with a live interactive plot.",
+    "url": "https://davidgohel.github.io/ggiraph/",
+    "order": 3
+  },
+  "package": "ggiraph",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "webr": [
+    "ggiraph",
+    "htmlwidgets"
+  ],
+  "preamble": [
+    "library(ggiraph)"
+  ],
+  "functions": [
+    {
+      "name": "geom_point_interactive",
+      "formals_from": "geom_point",
+      "dataset": "mpg",
+      "aes_exclude": [
+        "hover_nearest"
+      ],
+      "initial": {
+        "tooltip": {
+          "mode": "map",
+          "col": "model"
+        },
+        "data_id": {
+          "mode": "map",
+          "col": "model"
+        }
+      },
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p)"
+      ],
+      "no_map": [
+        "hover_css",
+        "selected_css"
+      ]
+    },
+    {
+      "name": "geom_col_interactive",
+      "formals_from": "geom_col",
+      "dataset": "data.frame(table(class = mpg$class))",
+      "aes_exclude": [
+        "hover_nearest"
+      ],
+      "initial": {
+        "tooltip": {
+          "mode": "map",
+          "col": "class"
+        },
+        "data_id": {
+          "mode": "map",
+          "col": "class"
+        }
+      },
+      "preamble": [
+        "library(ggiraph)",
+        "",
+        "counts <- data.frame(table(class = mpg$class))"
+      ],
+      "choices": {
+        "position": [
+          "stack",
+          "dodge",
+          "identity",
+          "fill"
+        ]
+      },
+      "plot": [
+        "ggplot(counts, aes(class, Freq))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p)"
+      ],
+      "no_map": [
+        "hover_css",
+        "selected_css"
+      ]
+    },
+    {
+      "name": "geom_boxplot_interactive",
+      "formals_from": "geom_boxplot",
+      "dataset": "mpg",
+      "aes_exclude": [
+        "weight",
+        "hover_nearest",
+        "outlier.data_id",
+        "outlier.tooltip",
+        "outlier.onclick",
+        "outlier.hover_css",
+        "outlier.selected_css",
+        "outlier.tooltip_fill",
+        "outlier.hover_nearest"
+      ],
+      "initial": {
+        "tooltip": {
+          "mode": "map",
+          "col": "class"
+        },
+        "data_id": {
+          "mode": "map",
+          "col": "class"
+        }
+      },
+      "choices": {
+        "position": [
+          "dodge2",
+          "dodge",
+          "identity"
+        ]
+      },
+      "kinds_regex": {
+        "(colour|fill)$": "colour",
+        "(^|\\.)(linewidth|size|alpha|stroke|width|coef|ratio)$": "number",
+        "linetype$": {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ]
+        }
+      },
+      "group_prefixes": {
+        "Outliers": [
+          "outlier"
+        ],
+        "Whiskers and staples": [
+          "whisker",
+          "staple"
+        ],
+        "Median line": [
+          "median"
+        ],
+        "Box": [
+          "box"
+        ]
+      },
+      "plot": [
+        "ggplot(mpg, aes(class, hwy))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p)"
+      ],
+      "no_map": [
+        "hover_css",
+        "selected_css",
+        "size",
+        "linewidth",
+        "alpha",
+        "shape",
+        "linetype",
+        "width"
+      ]
+    },
+    {
+      "name": "girafe",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "$fn"
+      ],
+      "kinds": {
+        "ggobj": "expr",
+        "pointsize": "number",
+        "width_svg": "number",
+        "height_svg": "number",
+        "check_fonts_registered": "logical",
+        "check_fonts_dependencies": "logical"
+      },
+      "exclude": [
+        "code",
+        "dependencies",
+        "font_set"
+      ],
+      "initial": {
+        "ggobj": {
+          "value": "p"
+        }
+      },
+      "samples": {
+        "ggobj": [
+          "p"
+        ],
+        "options": [
+          "list(opts_hover(css = \"fill:red;\"))"
+        ]
+      },
+      "exprchoices": {
+        "options": [
+          "list(opts_hover(css = \"fill:red;\"))",
+          "list(opts_tooltip(css = \"background:black;color:white;padding:4px;\"))",
+          "list(opts_selection(type = \"multiple\"), opts_toolbar(saveaspng = FALSE))"
+        ]
+      },
+      "all_skip": [
+        "options"
+      ]
+    },
+    {
+      "name": "opts_hover",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ],
+      "kinds": {
+        "reactive": "logical",
+        "nearest_distance": "number"
+      },
+      "exprchoices": {
+        "css": [
+          "\"fill:orange;stroke:black;\"",
+          "\"fill:red;\"",
+          "\"stroke:black;stroke-width:3px;\""
+        ]
+      },
+      "samples": {
+        "css": [
+          "fill:red;"
+        ]
+      }
+    },
+    {
+      "name": "opts_tooltip",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ],
+      "kinds": {
+        "offx": "number",
+        "offy": "number",
+        "use_cursor_pos": "logical",
+        "opacity": "number",
+        "use_fill": "logical",
+        "use_stroke": "logical",
+        "delay_mouseover": "number",
+        "delay_mouseout": "number",
+        "zindex": "number"
+      },
+      "choices": {
+        "placement": [
+          "auto",
+          "doc",
+          "container"
+        ]
+      },
+      "exprchoices": {
+        "css": [
+          "\"background:black;color:white;padding:6px;border-radius:4px;\"",
+          "\"background:white;color:black;border:1px solid grey;padding:4px;\""
+        ]
+      }
+    },
+    {
+      "name": "opts_selection",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ],
+      "kinds": {
+        "only_shiny": "logical",
+        "selected": "expr"
+      },
+      "choices": {
+        "type": [
+          "single",
+          "multiple",
+          "none"
+        ]
+      },
+      "exprchoices": {
+        "css": [
+          "\"fill:red;stroke:black;\"",
+          "\"fill:blue;\""
+        ]
+      },
+      "samples": {
+        "selected": [
+          "\"a1\"",
+          "c(\"a1\", \"a2\")"
+        ]
+      },
+      "initial": {
+        "only_shiny": {
+          "value": "FALSE"
+        }
+      }
+    },
+    {
+      "name": "opts_toolbar",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ],
+      "kinds": {
+        "saveaspng": "logical",
+        "hidden": "expr",
+        "fixed": "logical",
+        "delay_mouseover": "number",
+        "delay_mouseout": "number",
+        "pngname": "string"
+      },
+      "choices": {
+        "position": [
+          "topright",
+          "top",
+          "topleft",
+          "bottomright",
+          "bottom",
+          "bottomleft"
+        ]
+      },
+      "samples": {
+        "hidden": [
+          "\"selection\""
+        ],
+        "pngname": [
+          "diagram"
+        ]
+      },
+      "exclude": [
+        "tooltips"
+      ]
+    },
+    {
+      "name": "opts_sizing",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ],
+      "kinds": {
+        "rescale": "logical",
+        "width": "number"
+      }
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy))",
+    "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+    "theme_bw()"
+  ],
+  "assign": "p",
+  "after": [
+    "girafe(ggobj = p)"
+  ],
+  "text_aes": [
+    "tooltip",
+    "onclick",
+    "data_id",
+    "hover_css",
+    "selected_css"
+  ]
+}

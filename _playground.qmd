@@ -1,0 +1,138 @@
+<!-- Shared playground for every topic page: webR renderer, sidebar of controls, plot and code.
+     The including page defines the initial lesson and available routes in the `lessonPage` cell. -->
+```{webr}
+#| edit: false
+#| output: false
+#| define:
+#|   - render_code
+library(ggplot2)
+
+# An htmlwidget (ggiraph's girafe) as one self-contained HTML document: the widget's scripts and styles are
+# inlined, so the page can show it in a sandboxed iframe. The document reports its height to the page.
+widget_html <- function(w) {
+  dir <- tempfile("widget"); dir.create(dir)
+  on.exit(unlink(dir, recursive = TRUE), add = TRUE)
+  file <- file.path(dir, "widget.html")
+  htmlwidgets::saveWidget(w, file, selfcontained = FALSE, libdir = "lib")
+  html <- paste(readLines(file, warn = FALSE, encoding = "UTF-8"), collapse = "\n")
+  read <- function(path) paste(readLines(file.path(dir, utils::URLdecode(path)), warn = FALSE, encoding = "UTF-8"), collapse = "\n")
+  inline <- function(html, pattern, replace) {
+    m <- gregexpr(pattern, html, perl = TRUE)
+    hits <- regmatches(html, m)[[1]]
+    regmatches(html, m) <- list(vapply(hits, function(hit) {
+      path <- regmatches(hit, regexec(pattern, hit, perl = TRUE))[[1]][2]
+      replace(path)
+    }, ""))
+    html
+  }
+  html <- inline(html, "<script src=\"([^\"]+)\"></script>", function(path) paste0("<script>", gsub("</script", "<\\\\/script", read(path), fixed = TRUE), "</script>"))
+  html <- inline(html, "<link href=\"([^\"]+)\" rel=\"stylesheet\" ?/>", function(path) {
+    css <- inline(read(path), "url\\(\\s*['\"]?([^'\")]+)['\"]?\\s*\\)", function(url) {
+      url <- trimws(url)
+      if (grepl("^([a-zA-Z][a-zA-Z0-9+.-]*:|//|#)", url)) return(paste0("url(\"", url, "\")"))
+      resource <- file.path(dir, dirname(utils::URLdecode(path)), utils::URLdecode(url))
+      paste0("url(\"", base64enc::dataURI(file = resource, mime = mime::guess_type(resource)), "\")")
+    })
+    paste0("<style>", css, "</style>")
+  })
+  height <- paste0("<script>(function(){var send=function(){parent.postMessage({gtHeight:document.body.scrollHeight+16},'*')};",
+                   "addEventListener('load',send);if(window.ResizeObserver)new ResizeObserver(send).observe(document.body)})();</script></body>")
+  sub("</body>", height, html, fixed = TRUE)
+}
+
+# Evaluates the plot code shown on the page and returns a PNG (base64) plus timings, or an error.
+# A ggiraph widget comes back as `html` instead of `png`, and the page shows it in place of the image.
+render_code <- function(code) {
+  warns <- character()
+  tm <- function(e) {
+    t0 <- proc.time()[["elapsed"]]
+    force(e)
+    round((proc.time()[["elapsed"]] - t0) * 1000)
+  }
+  f <- tempfile(fileext = ".png")
+  device <- NULL
+  attached <- search()
+  on.exit({
+    if (!is.null(device) && device %in% dev.list()) dev.off(device)
+    unlink(f)
+    # Keep installed packages and their namespaces, but undo library() calls from the example.
+    for (pkg in setdiff(search(), attached)) detach(pkg, character.only = TRUE)
+  }, add = TRUE)
+  info <- function(ms) list(ms = ms, warnings = as.list(unique(warns)),
+    versions = list(r = paste(R.version$major, R.version$minor, sep = "."), ggplot2 = as.character(packageVersion("ggplot2"))))
+  out <- tryCatch(
+    withCallingHandlers({
+      p <- b <- gt <- img <- NULL
+      # Open the PNG device first. ggplot2 measures text while building the plot, which needs a device;
+      # with none open, R would start webR's canvas device and quarto-live would return that canvas.
+      png(f, width = 800, height = 560, res = 96)
+      device <- dev.cur()
+      t_build <- tm({
+        p <- eval(parse(text = code), envir = new.env(parent = globalenv()))
+        # a patchwork is composed from its plots when drawn, so only a single ggplot is built here
+        if (inherits(p, "ggplot") && !inherits(p, "patchwork")) b <- ggplot_build(p)
+      })
+      if (inherits(p, "htmlwidget")) {
+        t_html <- tm(html <- widget_html(p))
+        dev.off(device)
+        c(list(html = html), info(list(build = t_build, gtable = 0, draw = t_html)))
+      } else {
+        t_gtable <- tm(gt <- if (inherits(p, "patchwork")) patchwork::patchworkGrob(p) else ggplot_gtable(b))
+        t_draw <- tm({
+          grid::grid.newpage()
+          grid::grid.draw(gt)
+          dev.off(device)
+        })
+        img <- jsonlite::base64_enc(readBin(f, "raw", file.size(f)))
+        c(list(png = img), info(list(build = t_build, gtable = t_gtable, draw = t_draw)))
+      }
+    }, warning = function(w) {
+      warns <<- c(warns, conditionMessage(w))
+      invokeRestart("muffleWarning")
+    }),
+    error = function(e) list(error = conditionMessage(e))
+  )
+  # Plain character, not class "json": webR converts a classed object to a JS object, not a string.
+  as.character(jsonlite::toJSON(out, auto_unbox = TRUE))
+}
+```
+
+```{=html}
+<script src="assets/playground.js"></script>
+<div class="gt-layout">
+  <div class="gt-side"></div>
+  <div class="gt-main">
+    <div class="gt-plotwrap" hidden>
+      <img alt="Plot produced by the R code shown below" hidden>
+      <iframe hidden title="Interactive plot produced by the R code shown below" sandbox="allow-scripts allow-downloads"></iframe>
+    </div>
+    <div class="gt-render-status" role="status"></div>
+    <div class="gt-render-notes"></div>
+    <div class="gt-render-code"></div>
+  </div>
+</div>
+```
+
+```{ojs}
+//| echo: false
+playground = window.ggtinkerPlayground(lessonPage)
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+{ playground.watch(webROjs.webRPromise); }
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+// quarto-live replaces this cell when R has defined the renderer.
+render_code = null
+```
+
+```{ojs}
+//| echo: false
+//| output: false
+{ if (render_code) playground.connect(render_code); }
+```

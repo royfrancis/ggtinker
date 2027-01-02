@@ -1,0 +1,88 @@
+/*-- scss:defaults --*/
+// ggplot2's own default accent colour, so the site shares its blue
+$primary: #3366ff;
+// Epilogue is loaded from Google Fonts in the page header (see scripts/build_site.R)
+$font-family-sans-serif: "Epilogue", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+$headings-font-weight: 650;
+$border-radius: 0.5rem;
+$border-radius-lg: 0.75rem;
+$link-decoration: none;
+$navbar-bg: #0d1b4d;
+$navbar-fg: #ffffff;
+$navbar-hover-color: #cfe0ff;
+$footer-bg: transparent;
+// Quarto derives the footer text colour from the background; with a transparent one it comes out as near-invisible white
+$footer-fg: #495057;
+
+/*-- scss:rules --*/
+// Brand navy shared by the navbar and the count badges (see .gt-count in ggtinker.css)
+:root { --gt-navy: #{$navbar-bg}; }
+.navbar { box-shadow: 0 1px 0 rgba(255, 255, 255, 0.08), 0 2px 12px rgba(13, 27, 77, 0.18); }
+.navbar-brand { font-weight: 700; letter-spacing: 0.01em; }
+.navbar .dropdown-menu { border-radius: 0.6rem; box-shadow: 0 8px 24px rgba(13, 27, 77, 0.18); }
+.nav-footer { font-size: 0.82rem; border-top: 1px solid var(--bs-border-color, #dee2e6); padding: 0.45rem 1rem; }
+.nav-footer p { margin: 0; }
+
+/* Home page */
+.gt-hero {
+  margin: 0 auto 1.75rem;
+  max-width: 1100px;
+  padding: 3rem 2rem 2.5rem;
+  border-radius: 1rem;
+  color: #fff;
+  background: radial-gradient(1200px 400px at 85% -20%, rgba(255, 255, 255, 0.18), transparent 60%),
+              linear-gradient(135deg, #0d1b4d 0%, #3366ff 100%);
+}
+.gt-hero h1 { margin: 0 0 0.5rem; font-size: 2.8rem; font-weight: 750; letter-spacing: -0.02em; color: #fff; }
+.gt-tagline { margin: 0 0 1.25rem; max-width: 40rem; font-size: 1.2rem; line-height: 1.45; color: rgba(255, 255, 255, 0.92); }
+.gt-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0; }
+.gt-badge {
+  padding: 0.25rem 0.75rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.16);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+.gt-wrap { max-width: 1100px; margin: 0 auto; padding-bottom: 2rem; }
+.gt-notice {
+  margin: 0 0 1.25rem;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.85rem;
+  line-height: 1.4;
+  border-radius: 0.4rem;
+  background: rgba(51, 102, 255, 0.08);
+}
+.gt-notice p { display: flex; align-items: center; gap: 0.6rem; margin: 0; }
+.gt-notice .bi { flex: none; font-size: 1rem; color: $primary; }
+.gt-section { margin-top: 2.25rem; }
+.gt-section > h2 { margin-top: 0; padding-bottom: 0.3rem; border-bottom: 2px solid rgba(51, 102, 255, 0.25); }
+.gt-section-blurb { margin: 0.4rem 0 0.9rem; color: var(--bs-secondary-color, #6c757d); }
+.gt-cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(15.5rem, 1fr)); gap: 0.9rem; }
+.gt-card {
+  display: block;
+  position: relative;
+  padding: 0.2rem 1.1rem 0.9rem;
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: 0.75rem;
+  background: var(--bs-body-bg, #fff);
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.12s ease, box-shadow 0.12s ease, border-color 0.12s ease;
+}
+.gt-card:hover { color: inherit; transform: translateY(-2px); border-color: $primary; box-shadow: 0 6px 18px rgba(51, 102, 255, 0.16); }
+.gt-card h3 { margin: 0.85rem 0 0.3rem; font-size: 1.05rem; color: $primary; }
+.gt-card p { margin: 0 0 0.5rem; font-size: 0.9rem; color: var(--bs-secondary-color, #6c757d); }
+.gt-meta { font-size: 0.75rem; font-weight: 600; letter-spacing: 0.03em; text-transform: uppercase; color: $primary; }
+
+/* Package landing pages: the home-page banner, smaller */
+.gt-hero-sm { padding: 1.75rem 2rem 1.5rem; }
+.gt-hero-sm h1 { font-size: 2.2rem; }
+.gt-hero-sm .gt-tagline { margin-bottom: 0.9rem; }
+a.gt-badge { color: #fff; }
+a.gt-badge:hover { color: #fff; background: rgba(255, 255, 255, 0.28); }
+
+/* The ggplot2 menu has about 35 rows: scroll it instead of running off the screen */
+.navbar .dropdown-menu { max-height: calc(100vh - 5rem); overflow-y: auto; }
+.navbar .dropdown-header { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: $primary; }

@@ -1,0 +1,34 @@
+[workspace]
+name = "ggtinker"
+channels = ["conda-forge"]
+platforms = ["osx-arm64", "linux-64"]
+
+[dependencies]
+r-base = "4.6.*"
+r-ggplot2 = "4.0.*"
+r-ggrepel = "0.9.*"
+r-ggforce = "0.5.*"
+r-ggiraph = "0.9.*"
+r-patchwork = "1.3.*"
+r-jsonlite = "*"
+r-knitr = "*"
+r-rmarkdown = "*"
+r-htmlwidgets = "*"
+r-base64enc = "*"
+r-mime = "*"
+r-fontquiver = "*"
+r-mass = "*"
+r-mgcv = "*"
+quarto = "1.11.*"
+nodejs = "22.*"
+compilers = "*"
+make = "*"
+pkg-config = "*"
+
+[activation.env]
+R_LIBS = "$PIXI_PROJECT_ROOT/.pixi/r-library"
+R_LIBS_USER = "$PIXI_PROJECT_ROOT/.pixi/r-library"
+
+[tasks]
+setup = { cmd = "Rscript scripts/setup_r.R", description = "Install R package versions matching webR" }
+build = { cmd = "sh scripts/build_all.sh", depends-on = ["setup"], description = "Regenerate topics and pages, then render the website" }

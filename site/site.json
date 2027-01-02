@@ -1,0 +1,46 @@
+{
+  "title": "ggtinker",
+  "tagline": "Learn ggplot2 by tinkering: change any argument and watch the plot and the code respond.",
+  "versions": { "ggplot2": "4.0.3", "r": "4.6.0", "webr": "0.6.0" },
+  "packageBlurb": "Layers, scales, guides, coordinates, facets, annotations and themes: the core package, argument by argument.",
+  "url": "https://ggplot2.tidyverse.org",
+  "sections": [
+    { "title": "Layers", "blurb": "What gets drawn: geoms, stats and how overlapping marks are positioned.",
+      "pages": [
+        { "id": "geoms", "blurb": "Points, lines, distributions, intervals and 2D marks." },
+        { "id": "stats", "blurb": "Summaries, bins, counts, densities, ECDFs, ellipses and more." },
+        { "id": "positions", "blurb": "Dodge, stack, fill, jitter and nudge." }
+      ] },
+    { "title": "Scales", "blurb": "How data values become positions, colours, sizes and shapes.",
+      "pages": [
+        { "id": "scales", "blurb": "Position, colour, size, alpha, shape and line scales." }
+      ] },
+    { "title": "Guides", "blurb": "Legends and axes, and how they are drawn.",
+      "pages": [
+        { "id": "guides", "blurb": "Legends, colourbars and axis guides." }
+      ] },
+    { "title": "Space", "blurb": "Coordinate systems and small multiples.",
+      "pages": [
+        { "id": "coords", "blurb": "Cartesian, flipped, fixed, polar, radial and transformed coordinates." },
+        { "id": "facets", "blurb": "facet_wrap() and facet_grid() side by side." }
+      ] },
+    { "title": "Annotate", "blurb": "Words and marks that explain the plot.",
+      "pages": [
+        { "id": "annotate", "blurb": "Titles, axis labels, annotations, limits and expansion." }
+      ] },
+    { "title": "Appearance", "blurb": "Everything about how the plot looks.",
+      "pages": [
+        { "id": "complete-themes", "blurb": "theme_grey, theme_bw, theme_minimal and the rest, with their base settings." },
+        { "id": "theme", "blurb": "All 144 arguments of theme()." },
+        { "id": "elements", "blurb": "element_text(), element_line() and element_rect() applied to theme elements." }
+      ] }
+  ],
+  "aliases": {
+    "geoms": ["points", "lines", "bars", "areas", "grids", "boxplot"],
+    "scales": ["scale-position", "scale-discrete", "scale-colour-continuous", "scale-colour-discrete", "scale-other", "scale-continuous"],
+    "guides": ["guides-legend", "guides-axes"],
+    "annotate": ["labels", "annotations"],
+    "coords": ["coord-radial"],
+    "facets": ["facet-wrap", "facet-grid"]
+  }
+}

@@ -1,0 +1,1451 @@
+{
+  "id": "ggrepel",
+  "title": "Repelling labels (ggrepel)",
+  "package": "ggrepel",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "webr": [
+    "ggrepel"
+  ],
+  "preamble": [
+    "library(ggrepel)"
+  ],
+  "functions": [
+    {
+      "name": "geom_text_repel",
+      "optional": false,
+      "args": [
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "size",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "angle",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "family",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "sans",
+            "serif",
+            "mono"
+          ],
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fontface",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "plain",
+            "bold",
+            "italic",
+            "bold.italic"
+          ],
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "lineheight",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "hjust",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "vjust",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "point.size",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.size",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.curvature",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.angle",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.ncp",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "bg.colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "bg.r",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "dodge",
+            "dodge2",
+            "fill",
+            "stack",
+            "jitter",
+            "jitterdodge",
+            "nudge"
+          ],
+          "name": "position",
+          "desc": "default: \"identity\"",
+          "group": "Placement",
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "nudge_x",
+          "desc": "default: 0",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "nudge_y",
+          "desc": "default: 0",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(NA, 4)",
+            "c(2, NA)",
+            "c(2, 4)"
+          ],
+          "name": "xlim",
+          "desc": "default: c(NA, NA)",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(NA, 25)",
+            "c(15, NA)",
+            "c(15, 25)"
+          ],
+          "name": "ylim",
+          "desc": "default: c(NA, NA)",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "both",
+            "x",
+            "y"
+          ],
+          "name": "direction",
+          "desc": "default: c(\"both\", \"y\", \"x\")",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "seed",
+          "desc": "default: NA",
+          "group": "Placement",
+          "samples": [
+            "1",
+            "7"
+          ],
+          "initial": {
+            "value": "42"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "box.padding",
+          "desc": "default: 0.25",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "point.padding",
+          "desc": "default: 1e-06",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "force",
+          "desc": "default: 1",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "force_pull",
+          "desc": "default: 1",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "max.time",
+          "desc": "default: 0.5",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "max.iter",
+          "desc": "default: 10000",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "max.overlaps",
+          "desc": "default: getOption(\"ggrepel.max.overlaps\", default = 10)",
+          "group": "Repulsion",
+          "samples": [
+            "5",
+            "50"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "min.segment.length",
+          "desc": "default: 0.5",
+          "group": "Segments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "arrow(length = unit(0.015, \"npc\"))",
+            "arrow(length = unit(0.02, \"npc\"), type = \"closed\", ends = \"first\")"
+          ],
+          "name": "arrow",
+          "desc": "default: NULL",
+          "group": "Segments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "parse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "skipValues": [
+            "TRUE"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "verbose",
+          "desc": "default: getOption(\"verbose\", default = FALSE)",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mtcars, aes(wt, mpg, label = rownames(mtcars)))",
+        "geom_point(colour = \"red\")",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "geom_label_repel",
+      "optional": false,
+      "args": [
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fill",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "size",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "angle",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "family",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "sans",
+            "serif",
+            "mono"
+          ],
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fontface",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "plain",
+            "bold",
+            "italic",
+            "bold.italic"
+          ],
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "lineheight",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "hjust",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "vjust",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "point.size",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.size",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.curvature",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.angle",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "segment.ncp",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "mpg",
+            "cyl",
+            "disp",
+            "hp",
+            "drat",
+            "wt",
+            "qsec",
+            "vs",
+            "am",
+            "gear",
+            "carb"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "mpg",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "dodge",
+            "dodge2",
+            "fill",
+            "stack",
+            "jitter",
+            "jitterdodge",
+            "nudge"
+          ],
+          "name": "position",
+          "desc": "default: \"identity\"",
+          "group": "Placement",
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "nudge_x",
+          "desc": "default: 0",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "nudge_y",
+          "desc": "default: 0",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(NA, 4)",
+            "c(2, NA)",
+            "c(2, 4)"
+          ],
+          "name": "xlim",
+          "desc": "default: c(NA, NA)",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(NA, 25)",
+            "c(15, NA)",
+            "c(15, 25)"
+          ],
+          "name": "ylim",
+          "desc": "default: c(NA, NA)",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "both",
+            "x",
+            "y"
+          ],
+          "name": "direction",
+          "desc": "default: c(\"both\", \"y\", \"x\")",
+          "group": "Placement",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "seed",
+          "desc": "default: NA",
+          "group": "Placement",
+          "samples": [
+            "1",
+            "7"
+          ],
+          "initial": {
+            "value": "42"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "box.padding",
+          "desc": "default: 0.25",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.padding",
+          "desc": "default: 0.25",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "point.padding",
+          "desc": "default: 1e-06",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "force",
+          "desc": "default: 1",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "force_pull",
+          "desc": "default: 1",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "max.time",
+          "desc": "default: 0.5",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "max.iter",
+          "desc": "default: 10000",
+          "group": "Repulsion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "max.overlaps",
+          "desc": "default: getOption(\"ggrepel.max.overlaps\", default = 10)",
+          "group": "Repulsion",
+          "samples": [
+            "5",
+            "50"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.r",
+          "desc": "default: 0.15",
+          "group": "Label box",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "label.size",
+          "desc": "default: 0.25",
+          "group": "Label box",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "min.segment.length",
+          "desc": "default: 0.5",
+          "group": "Segments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "arrow(length = unit(0.015, \"npc\"))",
+            "arrow(length = unit(0.02, \"npc\"), type = \"closed\", ends = \"first\")"
+          ],
+          "name": "arrow",
+          "desc": "default: NULL",
+          "group": "Segments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "parse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "skipValues": [
+            "TRUE"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "verbose",
+          "desc": "default: getOption(\"verbose\", default = FALSE)",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mtcars, aes(wt, mpg, label = rownames(mtcars)))",
+        "geom_point(colour = \"red\")",
+        "$fn",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mtcars, aes(wt, mpg, label = rownames(mtcars)))",
+    "geom_point(colour = \"red\")",
+    "$fn",
+    "theme_bw()"
+  ]
+}

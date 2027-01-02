@@ -1,0 +1,534 @@
+{
+  "id": "coords",
+  "title": "Coordinate systems",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "functions": [
+    {
+      "name": "coord_cartesian",
+      "optional": false,
+      "args": [
+        {
+          "kind": "pair",
+          "name": "xlim",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "ylim",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "expand",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "default",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "on",
+            "off"
+          ],
+          "name": "clip",
+          "desc": "default: \"on\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "none",
+            "x",
+            "y",
+            "xy"
+          ],
+          "name": "reverse",
+          "desc": "default: \"none\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "ratio",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = class))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "coord_flip",
+      "optional": false,
+      "args": [
+        {
+          "kind": "pair",
+          "name": "xlim",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "ylim",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "expand",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "on",
+            "off"
+          ],
+          "name": "clip",
+          "desc": "default: \"on\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "coord_fixed",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "ratio",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "xlim",
+          "kind": "pair",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "ylim",
+          "kind": "pair",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "expand",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "clip",
+          "kind": "choice",
+          "choices": [
+            "on",
+            "off"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = class))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "coord_polar",
+      "optional": false,
+      "args": [
+        {
+          "kind": "choice",
+          "choices": [
+            "x",
+            "y"
+          ],
+          "name": "theta",
+          "desc": "default: \"x\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "start",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "direction",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "on",
+            "off"
+          ],
+          "name": "clip",
+          "desc": "default: \"on\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "coord_radial",
+      "optional": false,
+      "args": [
+        {
+          "kind": "choice",
+          "choices": [
+            "x",
+            "y"
+          ],
+          "name": "theta",
+          "desc": "default: \"x\"",
+          "group": "Angle",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "start",
+          "desc": "default: 0",
+          "group": "Angle",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "end",
+          "desc": "default: NULL",
+          "group": "Angle",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "thetalim",
+          "desc": "default: NULL",
+          "group": "Angle",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "rlim",
+          "desc": "default: NULL",
+          "group": "Radius",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "expand",
+          "desc": "default: TRUE",
+          "group": "Radius",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "inner.radius",
+          "desc": "default: 0",
+          "group": "Radius",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "on",
+            "off"
+          ],
+          "name": "clip",
+          "desc": "default: \"off\"",
+          "group": "Axes and clipping",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "r.axis.inside",
+          "desc": "default: NULL",
+          "group": "Axes and clipping",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "rotate.angle",
+          "desc": "default: FALSE",
+          "group": "Axes and clipping",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "none",
+            "theta",
+            "r",
+            "thetar"
+          ],
+          "name": "reverse",
+          "desc": "default: \"none\"",
+          "group": "Axes and clipping",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        {
+          "code": "ggplot(mpg, aes(class, fill = drv))",
+          "unless": [
+            "radial_points"
+          ]
+        },
+        {
+          "code": "geom_bar()",
+          "unless": [
+            "radial_points"
+          ]
+        },
+        {
+          "code": "ggplot(mpg, aes(displ, hwy, colour = class))",
+          "when": [
+            "radial_points"
+          ]
+        },
+        {
+          "code": "geom_point()",
+          "when": [
+            "radial_points"
+          ]
+        },
+        "$fn",
+        {
+          "code": "guides(theta = guide_axis_theta(minor.ticks = TRUE))",
+          "when": [
+            "minor"
+          ]
+        },
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "coord_transform",
+      "optional": false,
+      "args": [
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2"
+          ],
+          "name": "x",
+          "desc": "default: \"identity\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2"
+          ],
+          "name": "y",
+          "desc": "default: \"identity\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "xlim",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "ylim",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "on",
+            "off"
+          ],
+          "name": "clip",
+          "desc": "default: \"on\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "expand",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "none",
+            "x",
+            "y",
+            "xy"
+          ],
+          "name": "reverse",
+          "desc": "default: \"none\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = class))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy, colour = class))",
+    "geom_point()",
+    "$fn",
+    "theme_bw()"
+  ],
+  "setup": [
+    {
+      "id": "radial_points",
+      "kind": "check",
+      "label": "show points instead of bars",
+      "fn": [
+        "coord_radial"
+      ]
+    },
+    {
+      "id": "minor",
+      "kind": "check",
+      "label": "minor ticks on the angle axis",
+      "fn": [
+        "coord_radial"
+      ]
+    }
+  ]
+}

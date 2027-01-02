@@ -1,0 +1,153 @@
+{
+  "builder": "auto",
+  "id": "elements",
+  "title": "Theme elements",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mpg",
+  "functions": [
+    {
+      "name": "element_text",
+      "kinds": {
+        "hjust": "number",
+        "vjust": "number",
+        "angle": "number",
+        "lineheight": "number",
+        "size": "number"
+      },
+      "exclude": [
+        "debug"
+      ],
+      "choices": {
+        "family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "face": [
+          "plain",
+          "bold",
+          "italic",
+          "bold.italic"
+        ]
+      },
+      "exprchoices": {
+        "margin": [
+          "margin(t = 5, r = 5, b = 5, l = 5)",
+          "margin(t = 15)",
+          "margin(b = 15)",
+          "margin(l = 15)"
+        ]
+      }
+    },
+    {
+      "name": "element_line",
+      "choices": {
+        "lineend": [
+          "butt",
+          "round",
+          "square"
+        ],
+        "linejoin": [
+          "round",
+          "mitre",
+          "bevel"
+        ]
+      },
+      "kinds": {
+        "linewidth": "number"
+      }
+    },
+    {
+      "name": "element_rect",
+      "choices": {
+        "linejoin": [
+          "round",
+          "mitre",
+          "bevel"
+        ]
+      },
+      "kinds": {
+        "linewidth": "number"
+      }
+    }
+  ],
+  "setup": [
+    {
+      "id": "textTarget",
+      "kind": "select",
+      "label": "apply to",
+      "fn": [
+        "element_text"
+      ],
+      "default": "axis.text",
+      "options": [
+        "axis.text",
+        "axis.title",
+        "plot.title",
+        "plot.subtitle",
+        "legend.text",
+        "legend.title",
+        "strip.text",
+        "title"
+      ]
+    },
+    {
+      "id": "lineTarget",
+      "kind": "select",
+      "label": "apply to",
+      "fn": [
+        "element_line"
+      ],
+      "default": "panel.grid.major",
+      "options": [
+        "panel.grid.major",
+        "panel.grid.minor",
+        "panel.grid",
+        "axis.line",
+        "axis.ticks"
+      ]
+    },
+    {
+      "id": "rectTarget",
+      "kind": "select",
+      "label": "apply to",
+      "fn": [
+        "element_rect"
+      ],
+      "default": "panel.background",
+      "options": [
+        "panel.background",
+        "plot.background",
+        "legend.key",
+        "panel.border",
+        "strip.background"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy, colour = class))",
+    "geom_point()",
+    "facet_wrap(vars(drv))",
+    "labs(title = \"Fuel economy\", subtitle = \"By drive train\")",
+    "theme_bw()",
+    {
+      "code": "theme({textTarget} = $fn)",
+      "fn": [
+        "element_text"
+      ]
+    },
+    {
+      "code": "theme({lineTarget} = $fn)",
+      "fn": [
+        "element_line"
+      ]
+    },
+    {
+      "code": "theme({rectTarget} = $fn)",
+      "fn": [
+        "element_rect"
+      ]
+    }
+  ]
+}

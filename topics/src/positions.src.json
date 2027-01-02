@@ -1,0 +1,116 @@
+{
+  "builder": "auto",
+  "id": "positions",
+  "title": "Positions",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mpg",
+  "functions": [
+    {
+      "name": "position_dodge",
+      "choices": {
+        "preserve": [
+          "total",
+          "single"
+        ],
+        "orientation": [
+          "x",
+          "y"
+        ]
+      },
+      "kinds": {
+        "width": "number"
+      },
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_dodge2",
+      "choices": {
+        "preserve": [
+          "total",
+          "single"
+        ]
+      },
+      "kinds": {
+        "width": "number",
+        "padding": "number"
+      },
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_stack",
+      "kinds": {
+        "vjust": "number"
+      },
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_fill",
+      "kinds": {
+        "vjust": "number"
+      },
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_jitter",
+      "kinds": {
+        "width": "number",
+        "height": "number",
+        "seed": "number"
+      },
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_jitterdodge",
+      "kinds": {
+        "jitter.width": "number",
+        "jitter.height": "number",
+        "dodge.width": "number",
+        "seed": "number"
+      },
+      "plot": [
+        "ggplot(mpg, aes(drv, hwy, colour = factor(year)))",
+        "geom_point(position = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "position_nudge",
+      "kinds": {
+        "x": "number",
+        "y": "number"
+      },
+      "plot": [
+        "ggplot(head(mpg, 15), aes(displ, hwy, label = model))",
+        "geom_point()",
+        "geom_text(position = $fn)",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(class, fill = drv))",
+    "geom_bar(position = $fn)",
+    "theme_bw()"
+  ]
+}

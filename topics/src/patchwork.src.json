@@ -1,0 +1,318 @@
+{
+  "builder": "auto",
+  "id": "patchwork",
+  "title": "Combining plots (patchwork)",
+  "site": {
+    "section": "patchwork",
+    "sectionBlurb": "Combine several plots into one figure.",
+    "blurb": "plot_layout(), plot_annotation(), wrap_plots() and inset_element().",
+    "url": "https://patchwork.data-imaginist.com",
+    "order": 4
+  },
+  "package": "patchwork",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "webr": [
+    "patchwork"
+  ],
+  "preamble": [
+    "library(patchwork)",
+    "",
+    "p1 <- ggplot(mpg, aes(displ, hwy, colour = class)) + geom_point() + theme_bw()",
+    "p2 <- ggplot(mpg, aes(hwy, class, fill = class)) + geom_boxplot() + theme_bw()",
+    "p3 <- ggplot(mpg, aes(hwy)) + geom_histogram(bins = 20) + theme_bw()",
+    "p4 <- ggplot(mpg, aes(displ, cty)) + geom_smooth(method = \"loess\", formula = y ~ x) + theme_bw()"
+  ],
+  "functions": [
+    {
+      "name": "plot_layout",
+      "kinds": {
+        "ncol": "number",
+        "nrow": "number",
+        "byrow": "logical"
+      },
+      "choices": {
+        "guides": [
+          "collect",
+          "keep",
+          "auto"
+        ],
+        "tag_level": [
+          "keep",
+          "new"
+        ],
+        "axes": [
+          "keep",
+          "collect",
+          "collect_x",
+          "collect_y"
+        ],
+        "axis_titles": [
+          "keep",
+          "collect",
+          "collect_x",
+          "collect_y"
+        ]
+      },
+      "exprchoices": {
+        "widths": [
+          "c(2, 1)",
+          "c(1, 2)",
+          "c(3, 1)"
+        ],
+        "heights": [
+          "c(2, 1)",
+          "c(1, 2)",
+          "c(3, 1)"
+        ],
+        "design": [
+          "\"AAB\\nCCD\"",
+          "\"AB\\nCD\"",
+          "\"ABC\\nDDD\"",
+          "\"A#B\\nCCC\\nDDD\""
+        ]
+      },
+      "samples": {
+        "ncol": [
+          "1",
+          "3"
+        ],
+        "nrow": [
+          "1",
+          "3"
+        ]
+      },
+      "all_skip": [
+        "design",
+        "ncol",
+        "nrow"
+      ],
+      "groups": {
+        "Grid": [
+          "ncol",
+          "nrow",
+          "byrow",
+          "design"
+        ],
+        "Sizes": [
+          "widths",
+          "heights"
+        ],
+        "Guides and axes": [
+          "guides",
+          "axes",
+          "axis_titles"
+        ]
+      },
+      "plot": [
+        "p1 + p2 + p3 + p4",
+        "$fn"
+      ]
+    },
+    {
+      "name": "plot_annotation",
+      "kinds": {
+        "title": "string",
+        "subtitle": "string",
+        "caption": "string",
+        "tag_prefix": "string",
+        "tag_suffix": "string",
+        "tag_sep": "string"
+      },
+      "choices": {
+        "tag_levels": [
+          "A",
+          "a",
+          "1",
+          "I",
+          "i"
+        ]
+      },
+      "exprchoices": {
+        "theme": [
+          "theme(plot.title = element_text(face = \"bold\", size = 16))",
+          "theme(plot.title = element_text(hjust = 0.5), plot.subtitle = element_text(hjust = 0.5))"
+        ]
+      },
+      "samples": {
+        "title": [
+          "Four views of mpg"
+        ],
+        "subtitle": [
+          "Fuel economy by car class"
+        ],
+        "caption": [
+          "Source: ggplot2::mpg"
+        ],
+        "tag_prefix": [
+          "("
+        ],
+        "tag_suffix": [
+          ")"
+        ],
+        "tag_sep": [
+          "-"
+        ]
+      },
+      "plot": [
+        "p1 + p2 + p3 + p4",
+        "$fn"
+      ]
+    },
+    {
+      "name": "wrap_plots",
+      "kinds": {
+        "ncol": "number",
+        "nrow": "number",
+        "byrow": "logical"
+      },
+      "choices": {
+        "guides": [
+          "collect",
+          "keep",
+          "auto"
+        ],
+        "tag_level": [
+          "keep",
+          "new"
+        ],
+        "axes": [
+          "keep",
+          "collect",
+          "collect_x",
+          "collect_y"
+        ],
+        "axis_titles": [
+          "keep",
+          "collect",
+          "collect_x",
+          "collect_y"
+        ]
+      },
+      "exprchoices": {
+        "widths": [
+          "c(2, 1)",
+          "c(1, 2)",
+          "c(3, 1)"
+        ],
+        "heights": [
+          "c(2, 1)",
+          "c(1, 2)",
+          "c(3, 1)"
+        ],
+        "design": [
+          "\"AAB\\nCCD\"",
+          "\"AB\\nCD\"",
+          "\"ABC\\nDDD\"",
+          "\"A#B\\nCCC\\nDDD\""
+        ]
+      },
+      "samples": {
+        "ncol": [
+          "1",
+          "3"
+        ],
+        "nrow": [
+          "1",
+          "3"
+        ]
+      },
+      "all_skip": [
+        "design",
+        "ncol",
+        "nrow"
+      ],
+      "extra": [
+        {
+          "name": "plots",
+          "kind": "expr",
+          "positional": true,
+          "group": "Plots",
+          "samples": [
+            "p1, p2, p3",
+            "p4, p3, p2, p1"
+          ]
+        }
+      ],
+      "initial": {
+        "plots": {
+          "value": "p1, p2, p3, p4"
+        }
+      },
+      "groups": {
+        "Plots": [
+          "plots"
+        ],
+        "Grid": [
+          "ncol",
+          "nrow",
+          "byrow",
+          "design"
+        ],
+        "Sizes": [
+          "widths",
+          "heights"
+        ],
+        "Guides and axes": [
+          "guides",
+          "axes",
+          "axis_titles"
+        ]
+      },
+      "plot": [
+        "$fn"
+      ]
+    },
+    {
+      "name": "inset_element",
+      "kinds": {
+        "p": "expr",
+        "left": "number",
+        "bottom": "number",
+        "right": "number",
+        "top": "number",
+        "on_top": "logical",
+        "clip": "logical",
+        "ignore_tag": "logical"
+      },
+      "choices": {
+        "align_to": [
+          "panel",
+          "plot",
+          "full"
+        ]
+      },
+      "initial": {
+        "p": {
+          "value": "p3"
+        },
+        "left": {
+          "value": "0.55"
+        },
+        "bottom": {
+          "value": "0.55"
+        },
+        "right": {
+          "value": "0.98"
+        },
+        "top": {
+          "value": "0.98"
+        }
+      },
+      "samples": {
+        "p": [
+          "p2",
+          "p4"
+        ]
+      },
+      "plot": [
+        "p1",
+        "$fn"
+      ]
+    }
+  ],
+  "plot": [
+    "p1 + p2",
+    "plot_layout()"
+  ]
+}

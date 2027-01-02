@@ -1,0 +1,561 @@
+{
+  "id": "patchwork",
+  "title": "Combining plots (patchwork)",
+  "package": "patchwork",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "webr": [
+    "patchwork"
+  ],
+  "preamble": [
+    "library(patchwork)",
+    "",
+    "p1 <- ggplot(mpg, aes(displ, hwy, colour = class)) + geom_point() + theme_bw()",
+    "p2 <- ggplot(mpg, aes(hwy, class, fill = class)) + geom_boxplot() + theme_bw()",
+    "p3 <- ggplot(mpg, aes(hwy)) + geom_histogram(bins = 20) + theme_bw()",
+    "p4 <- ggplot(mpg, aes(displ, cty)) + geom_smooth(method = \"loess\", formula = y ~ x) + theme_bw()"
+  ],
+  "functions": [
+    {
+      "name": "plot_layout",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "ncol",
+          "desc": "default: waiver()",
+          "group": "Grid",
+          "samples": [
+            "1",
+            "3"
+          ],
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "nrow",
+          "desc": "default: waiver()",
+          "group": "Grid",
+          "samples": [
+            "1",
+            "3"
+          ],
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "byrow",
+          "desc": "default: waiver()",
+          "group": "Grid",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"AAB\\nCCD\"",
+            "\"AB\\nCD\"",
+            "\"ABC\\nDDD\"",
+            "\"A#B\\nCCC\\nDDD\""
+          ],
+          "name": "design",
+          "desc": "default: waiver()",
+          "group": "Grid",
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(2, 1)",
+            "c(1, 2)",
+            "c(3, 1)"
+          ],
+          "name": "widths",
+          "desc": "default: waiver()",
+          "group": "Sizes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(2, 1)",
+            "c(1, 2)",
+            "c(3, 1)"
+          ],
+          "name": "heights",
+          "desc": "default: waiver()",
+          "group": "Sizes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "collect",
+            "keep",
+            "auto"
+          ],
+          "name": "guides",
+          "desc": "default: waiver()",
+          "group": "Guides and axes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "keep",
+            "collect",
+            "collect_x",
+            "collect_y"
+          ],
+          "name": "axes",
+          "desc": "default: waiver()",
+          "group": "Guides and axes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "keep",
+            "collect",
+            "collect_x",
+            "collect_y"
+          ],
+          "name": "axis_titles",
+          "desc": "default: axes",
+          "group": "Guides and axes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "keep",
+            "new"
+          ],
+          "name": "tag_level",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "p1 + p2 + p3 + p4",
+        "$fn"
+      ]
+    },
+    {
+      "name": "plot_annotation",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "title",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Four views of mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "subtitle",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Fuel economy by car class"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "caption",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Source: ggplot2::mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "A",
+            "a",
+            "1",
+            "I",
+            "i"
+          ],
+          "name": "tag_levels",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "tag_prefix",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "("
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "tag_suffix",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            ")"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "tag_sep",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "-"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "theme(plot.title = element_text(face = \"bold\", size = 16))",
+            "theme(plot.title = element_text(hjust = 0.5), plot.subtitle = element_text(hjust = 0.5))"
+          ],
+          "name": "theme",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "p1 + p2 + p3 + p4",
+        "$fn"
+      ]
+    },
+    {
+      "name": "wrap_plots",
+      "optional": false,
+      "args": [
+        {
+          "name": "plots",
+          "kind": "expr",
+          "positional": true,
+          "group": "Plots",
+          "samples": [
+            "p1, p2, p3",
+            "p4, p3, p2, p1"
+          ],
+          "initial": {
+            "value": "p1, p2, p3, p4"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "ncol",
+          "desc": "default: NULL",
+          "group": "Grid",
+          "samples": [
+            "1",
+            "3"
+          ],
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "nrow",
+          "desc": "default: NULL",
+          "group": "Grid",
+          "samples": [
+            "1",
+            "3"
+          ],
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "byrow",
+          "desc": "default: NULL",
+          "group": "Grid",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"AAB\\nCCD\"",
+            "\"AB\\nCD\"",
+            "\"ABC\\nDDD\"",
+            "\"A#B\\nCCC\\nDDD\""
+          ],
+          "name": "design",
+          "desc": "default: NULL",
+          "group": "Grid",
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(2, 1)",
+            "c(1, 2)",
+            "c(3, 1)"
+          ],
+          "name": "widths",
+          "desc": "default: NULL",
+          "group": "Sizes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(2, 1)",
+            "c(1, 2)",
+            "c(3, 1)"
+          ],
+          "name": "heights",
+          "desc": "default: NULL",
+          "group": "Sizes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "collect",
+            "keep",
+            "auto"
+          ],
+          "name": "guides",
+          "desc": "default: NULL",
+          "group": "Guides and axes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "keep",
+            "collect",
+            "collect_x",
+            "collect_y"
+          ],
+          "name": "axes",
+          "desc": "default: NULL",
+          "group": "Guides and axes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "keep",
+            "collect",
+            "collect_x",
+            "collect_y"
+          ],
+          "name": "axis_titles",
+          "desc": "default: axes",
+          "group": "Guides and axes",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "keep",
+            "new"
+          ],
+          "name": "tag_level",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "$fn"
+      ]
+    },
+    {
+      "name": "inset_element",
+      "optional": false,
+      "args": [
+        {
+          "kind": "expr",
+          "name": "p",
+          "desc": "required",
+          "group": "Arguments",
+          "samples": [
+            "p2",
+            "p4"
+          ],
+          "initial": {
+            "value": "p3"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "left",
+          "desc": "required",
+          "group": "Arguments",
+          "initial": {
+            "value": "0.55"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "bottom",
+          "desc": "required",
+          "group": "Arguments",
+          "initial": {
+            "value": "0.55"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "right",
+          "desc": "required",
+          "group": "Arguments",
+          "initial": {
+            "value": "0.98"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "top",
+          "desc": "required",
+          "group": "Arguments",
+          "initial": {
+            "value": "0.98"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "panel",
+            "plot",
+            "full"
+          ],
+          "name": "align_to",
+          "desc": "default: \"panel\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "on_top",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "clip",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "ignore_tag",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "p1",
+        "$fn"
+      ]
+    }
+  ],
+  "plot": [
+    "p1 + p2",
+    "plot_layout()"
+  ]
+}

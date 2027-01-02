@@ -1,0 +1,1766 @@
+{
+  "id": "ggiraph",
+  "title": "Interactive plots (ggiraph)",
+  "package": "ggiraph",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "webr": [
+    "ggiraph",
+    "htmlwidgets"
+  ],
+  "preamble": [
+    "library(ggiraph)"
+  ],
+  "functions": [
+    {
+      "name": "geom_point_interactive",
+      "optional": false,
+      "args": [
+        {
+          "name": "shape",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "drv",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "drv",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fill",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "drv",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "size",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "stroke",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "data_id",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "initial": {
+            "mode": "map",
+            "col": "model"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "tooltip",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "initial": {
+            "mode": "map",
+            "col": "model"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "onclick",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "hover_css",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "selected_css",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "tooltip_fill",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "dodge",
+            "dodge2",
+            "fill",
+            "stack",
+            "jitter",
+            "jitterdodge",
+            "nudge"
+          ],
+          "name": "position",
+          "desc": "default: \"identity\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p)"
+      ]
+    },
+    {
+      "name": "geom_col_interactive",
+      "optional": false,
+      "args": [
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fill",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Freq",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Freq",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "width",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "Freq",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "data_id",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "Freq",
+          "initial": {
+            "mode": "map",
+            "col": "class"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "tooltip",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "Freq",
+          "initial": {
+            "mode": "map",
+            "col": "class"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "onclick",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "Freq",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "hover_css",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "Freq",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "selected_css",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "Freq",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "tooltip_fill",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "class",
+            "Freq"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "Freq",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "stack",
+            "dodge",
+            "identity",
+            "fill"
+          ],
+          "name": "position",
+          "desc": "default: \"stack\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "just",
+          "desc": "default: 0.5",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "lineend",
+          "desc": "default: \"butt\"",
+          "group": "Arguments",
+          "samples": [
+            "butt"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "linejoin",
+          "desc": "default: \"mitre\"",
+          "group": "Arguments",
+          "samples": [
+            "mitre"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(counts, aes(class, Freq))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "preamble": [
+        "library(ggiraph)",
+        "",
+        "counts <- data.frame(table(class = mpg$class))"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p)"
+      ]
+    },
+    {
+      "name": "geom_boxplot_interactive",
+      "optional": false,
+      "args": [
+        {
+          "name": "colour",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "drv",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fill",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "drv",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "size",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "shape",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "drv",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linetype",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "select",
+          "options": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash",
+            "blank"
+          ],
+          "suggest": "drv",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linewidth",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "width",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "num",
+          "suggest": "displ",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "data_id",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "initial": {
+            "mode": "map",
+            "col": "class"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "tooltip",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "initial": {
+            "mode": "map",
+            "col": "class"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "onclick",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "hover_css",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "selected_css",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "text",
+          "suggest": "displ",
+          "mapOK": false,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "tooltip_fill",
+          "kind": "aes",
+          "group": "Aesthetics",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "desc": "map to a column, or set one value",
+          "valueKind": "colour",
+          "suggest": "displ",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "outliers",
+          "desc": "default: TRUE",
+          "group": "Outliers",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "outlier.colour",
+          "desc": "default: NULL",
+          "group": "Outliers",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "outlier.fill",
+          "desc": "default: NULL",
+          "group": "Outliers",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "outlier.shape",
+          "desc": "default: NULL",
+          "group": "Outliers",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "outlier.size",
+          "desc": "default: NULL",
+          "group": "Outliers",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "outlier.stroke",
+          "desc": "default: 0.5",
+          "group": "Outliers",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "outlier.alpha",
+          "desc": "default: NULL",
+          "group": "Outliers",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "whisker.colour",
+          "desc": "default: NULL",
+          "group": "Whiskers and staples",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "whisker.linetype",
+          "desc": "default: NULL",
+          "group": "Whiskers and staples",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "whisker.linewidth",
+          "desc": "default: NULL",
+          "group": "Whiskers and staples",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "staple.colour",
+          "desc": "default: NULL",
+          "group": "Whiskers and staples",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "staple.linetype",
+          "desc": "default: NULL",
+          "group": "Whiskers and staples",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "staple.linewidth",
+          "desc": "default: NULL",
+          "group": "Whiskers and staples",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "staplewidth",
+          "desc": "default: 0",
+          "group": "Whiskers and staples",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "median.colour",
+          "desc": "default: NULL",
+          "group": "Median line",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "median.linetype",
+          "desc": "default: NULL",
+          "group": "Median line",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "median.linewidth",
+          "desc": "default: NULL",
+          "group": "Median line",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "box.colour",
+          "desc": "default: NULL",
+          "group": "Box",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ],
+          "name": "box.linetype",
+          "desc": "default: NULL",
+          "group": "Box",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "box.linewidth",
+          "desc": "default: NULL",
+          "group": "Box",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "dodge2",
+            "dodge",
+            "identity"
+          ],
+          "name": "position",
+          "desc": "default: \"dodge2\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "notch",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "notchwidth",
+          "desc": "default: 0.5",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "varwidth",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "x",
+            "y"
+          ],
+          "name": "orientation",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.legend",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, hwy))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p)"
+      ]
+    },
+    {
+      "name": "girafe",
+      "optional": false,
+      "args": [
+        {
+          "kind": "expr",
+          "name": "ggobj",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "p"
+          ],
+          "initial": {
+            "value": "p"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "pointsize",
+          "desc": "default: 12",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "width_svg",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "height_svg",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "list(opts_hover(css = \"fill:red;\"))",
+            "list(opts_tooltip(css = \"background:black;color:white;padding:4px;\"))",
+            "list(opts_selection(type = \"multiple\"), opts_toolbar(saveaspng = FALSE))"
+          ],
+          "name": "options",
+          "desc": "default: list()",
+          "group": "Arguments",
+          "samples": [
+            "list(opts_hover(css = \"fill:red;\"))"
+          ],
+          "allSkip": true,
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "check_fonts_registered",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "check_fonts_dependencies",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "$fn"
+      ]
+    },
+    {
+      "name": "opts_hover",
+      "optional": false,
+      "args": [
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"fill:orange;stroke:black;\"",
+            "\"fill:red;\"",
+            "\"stroke:black;stroke-width:3px;\""
+          ],
+          "name": "css",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "fill:red;"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reactive",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "nearest_distance",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "linked",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ]
+    },
+    {
+      "name": "opts_tooltip",
+      "optional": false,
+      "args": [
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"background:black;color:white;padding:6px;border-radius:4px;\"",
+            "\"background:white;color:black;border:1px solid grey;padding:4px;\""
+          ],
+          "name": "css",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "offx",
+          "desc": "default: 10",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "offy",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "use_cursor_pos",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "opacity",
+          "desc": "default: 0.9",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "use_fill",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "use_stroke",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "delay_mouseover",
+          "desc": "default: 200",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "delay_mouseout",
+          "desc": "default: 500",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "auto",
+            "doc",
+            "container"
+          ],
+          "name": "placement",
+          "desc": "default: c(\"auto\", \"doc\", \"container\")",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "zindex",
+          "desc": "default: 9999",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ]
+    },
+    {
+      "name": "opts_selection",
+      "optional": false,
+      "args": [
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"fill:red;stroke:black;\"",
+            "\"fill:blue;\""
+          ],
+          "name": "css",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "single",
+            "multiple",
+            "none"
+          ],
+          "name": "type",
+          "desc": "default: c(\"multiple\", \"single\", \"none\")",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "only_shiny",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "initial": {
+            "value": "FALSE"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "expr",
+          "name": "selected",
+          "desc": "default: character(0)",
+          "group": "Arguments",
+          "samples": [
+            "\"a1\"",
+            "c(\"a1\", \"a2\")"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "linked",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ]
+    },
+    {
+      "name": "opts_toolbar",
+      "optional": false,
+      "args": [
+        {
+          "kind": "choice",
+          "choices": [
+            "topright",
+            "top",
+            "topleft",
+            "bottomright",
+            "bottom",
+            "bottomleft"
+          ],
+          "name": "position",
+          "desc": "default: c(\"topright\", \"top\", \"bottom\", \"topleft\", \"bottomleft\", \"bottomright\")",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "saveaspng",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "pngname",
+          "desc": "default: \"diagram\"",
+          "group": "Arguments",
+          "samples": [
+            "diagram"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "expr",
+          "name": "hidden",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "\"selection\""
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "fixed",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "delay_mouseover",
+          "desc": "default: 200",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "delay_mouseout",
+          "desc": "default: 500",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ]
+    },
+    {
+      "name": "opts_sizing",
+      "optional": false,
+      "args": [
+        {
+          "kind": "logical",
+          "name": "rescale",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "width",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+        "theme_bw()"
+      ],
+      "assign": "p",
+      "after": [
+        "girafe(ggobj = p, options = list($fn))"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy))",
+    "geom_point_interactive(aes(tooltip = model, data_id = model), size = 3)",
+    "theme_bw()"
+  ],
+  "assign": "p",
+  "after": [
+    "girafe(ggobj = p)"
+  ]
+}

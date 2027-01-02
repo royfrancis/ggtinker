@@ -1,0 +1,286 @@
+{
+  "builder": "auto",
+  "id": "stats",
+  "title": "Stats",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mpg",
+  "webr": ["MASS"],
+  "functions": [
+    {
+      "name": "stat_summary",
+      "choices": {
+        "fun.data": [
+          "mean_se",
+          "mean_sdl"
+        ],
+        "fun": [
+          "mean",
+          "median",
+          "max",
+          "min"
+        ],
+        "fun.max": [
+          "mean",
+          "median",
+          "max",
+          "min"
+        ],
+        "fun.min": [
+          "mean",
+          "median",
+          "max",
+          "min"
+        ],
+        "geom": [
+          "pointrange",
+          "errorbar",
+          "point",
+          "line",
+          "bar",
+          "crossbar",
+          "linerange"
+        ]
+      },
+      "exprchoices": {
+        "fun.args": [
+          "list(mult = 1)",
+          "list(mult = 2)"
+        ]
+      },
+      "plot": [
+        "ggplot(mpg, aes(class, hwy))",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "stat_bin",
+      "choices": {
+        "geom": [
+          "bar",
+          "point",
+          "line",
+          "step",
+          "area"
+        ]
+      },
+      "exprchoices": {
+        "breaks": [
+          "seq(10, 45, 5)",
+          "c(10, 20, 30, 45)"
+        ]
+      },
+      "kinds": {
+        "bins": "number",
+        "binwidth": "number",
+        "boundary": "number",
+        "center": "number"
+      },
+      "plot": [
+        "ggplot(mpg, aes(hwy))",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "stat_count",
+      "choices": {
+        "geom": [
+          "bar",
+          "point",
+          "text",
+          "line"
+        ]
+      },
+      "skip_values": {
+        "geom": [
+          "text"
+        ]
+      },
+      "plot": [
+        "ggplot(mpg, aes(class))",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "stat_density",
+      "choices": {
+        "geom": [
+          "area",
+          "line",
+          "point"
+        ]
+      },
+      "exprchoices": {
+        "bounds": [
+          "c(0, Inf)",
+          "c(10, 40)"
+        ]
+      },
+      "extra": [
+        {
+          "name": "bw",
+          "kind": "choice",
+          "choices": [
+            "nrd0",
+            "nrd",
+            "ucv",
+            "bcv",
+            "SJ"
+          ]
+        },
+        {
+          "name": "adjust",
+          "kind": "number"
+        },
+        {
+          "name": "kernel",
+          "kind": "choice",
+          "choices": [
+            "gaussian",
+            "epanechnikov",
+            "rectangular",
+            "triangular",
+            "biweight",
+            "cosine",
+            "optcosine"
+          ]
+        },
+        {
+          "name": "n",
+          "kind": "number"
+        },
+        {
+          "name": "trim",
+          "kind": "logical"
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(hwy))",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "stat_ecdf",
+      "exclude": [
+        "position"
+      ],
+      "choices": {
+        "geom": [
+          "step",
+          "point",
+          "line"
+        ]
+      },
+      "kinds": {
+        "n": "number"
+      },
+      "plot": [
+        "ggplot(mpg, aes(hwy))",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "stat_ellipse",
+      "choices": {
+        "geom": [
+          "path",
+          "polygon"
+        ],
+        "type": [
+          "t",
+          "norm",
+          "euclid"
+        ]
+      },
+      "kinds": {
+        "level": "number",
+        "segments": "number"
+      },
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = drv))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "stat_qq",
+      "choices": {
+        "geom": [
+          "point",
+          "line"
+        ]
+      },
+      "exprchoices": {
+        "distribution": [
+          "stats::qnorm",
+          "stats::qexp",
+          "stats::qunif"
+        ]
+      },
+      "kinds": {
+        "dparams": "expr"
+      },
+      "samples": {
+        "dparams": [
+          "list()"
+        ]
+      },
+      "plot": [
+        "ggplot(mpg, aes(sample = hwy))",
+        "$fn",
+        "geom_qq_line()",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "stat_function",
+      "dataset": "mpg",
+      "set_only": true,
+      "aes_from": "GeomFunction",
+      "choices": {
+        "geom": [
+          "function",
+          "line",
+          "point",
+          "path"
+        ]
+      },
+      "exprchoices": {
+        "fun": [
+          "dnorm",
+          "sin",
+          "function(x) x^2"
+        ],
+        "args": [
+          "list()",
+          "list(mean = 1)"
+        ]
+      },
+      "kinds": {
+        "n": "number",
+        "xlim": "pair"
+      },
+      "initial": {
+        "fun": {
+          "value": "dnorm"
+        }
+      },
+      "plot": [
+        "ggplot() + xlim(-4, 4)",
+        "$fn",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy))",
+    "$fn",
+    "theme_bw()"
+  ]
+}

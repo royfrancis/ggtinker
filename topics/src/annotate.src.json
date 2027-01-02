@@ -1,0 +1,267 @@
+{
+  "builder": "auto",
+  "id": "annotate",
+  "title": "Annotate",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mpg",
+  "functions": [
+    {
+      "name": "labs",
+      "exclude": ["dictionary"],
+      "kinds": {
+        "title": "string",
+        "subtitle": "string",
+        "caption": "string",
+        "tag": "string",
+        "alt": "string",
+        "alt_insight": "string"
+      },
+      "samples": {
+        "title": ["Fuel economy"],
+        "subtitle": ["Highway mpg"],
+        "caption": ["Source: mpg"],
+        "tag": ["A"],
+        "alt": ["Scatter plot"],
+        "alt_insight": ["Larger engines use more fuel"]
+      },
+      "extra": [
+        {
+          "name": "x",
+          "kind": "string",
+          "samples": ["Displacement (L)"]
+        },
+        {
+          "name": "y",
+          "kind": "string",
+          "samples": ["Highway (mpg)"]
+        },
+        {
+          "name": "colour",
+          "kind": "string",
+          "samples": ["Class"]
+        },
+        {
+          "name": "fill",
+          "kind": "string",
+          "samples": ["Fill"]
+        },
+        {
+          "name": "size",
+          "kind": "string",
+          "samples": ["Size"]
+        },
+        {
+          "name": "shape",
+          "kind": "string",
+          "samples": ["Shape"]
+        }
+      ]
+    },
+    {
+      "name": "ggtitle",
+      "kinds": {
+        "label": {
+          "kind": "string",
+          "positional": true
+        },
+        "subtitle": "string"
+      },
+      "samples": {
+        "label": ["A title"],
+        "subtitle": ["A subtitle"]
+      },
+      "initial": {
+        "label": {
+          "value": "A title"
+        }
+      }
+    },
+    {
+      "name": "xlab",
+      "kinds": {
+        "label": {
+          "kind": "string",
+          "positional": true
+        }
+      },
+      "samples": {
+        "label": ["x label"]
+      },
+      "initial": {
+        "label": {
+          "value": "Engine displacement (L)"
+        }
+      }
+    },
+    {
+      "name": "ylab",
+      "kinds": {
+        "label": {
+          "kind": "string",
+          "positional": true
+        }
+      },
+      "samples": {
+        "label": ["y label"]
+      },
+      "initial": {
+        "label": {
+          "value": "Highway fuel economy (mpg)"
+        }
+      }
+    },
+    {
+      "name": "annotate",
+      "kinds": {
+        "x": "number",
+        "y": "number",
+        "xmin": "number",
+        "xmax": "number",
+        "ymin": "number",
+        "ymax": "number",
+        "xend": "number",
+        "yend": "number"
+      },
+      "choices": {
+        "geom": ["text", "label", "point", "rect", "segment", "curve"]
+      },
+      "skip_values": {
+        "geom": ["rect", "segment", "curve"]
+      },
+      "extra": [
+        {
+          "name": "label",
+          "kind": "string",
+          "samples": ["Note"]
+        },
+        {
+          "name": "colour",
+          "kind": "colour"
+        },
+        {
+          "name": "fill",
+          "kind": "colour"
+        },
+        {
+          "name": "size",
+          "kind": "number"
+        },
+        {
+          "name": "alpha",
+          "kind": "number"
+        },
+        {
+          "name": "angle",
+          "kind": "number"
+        },
+        {
+          "name": "hjust",
+          "kind": "number"
+        },
+        {
+          "name": "vjust",
+          "kind": "number"
+        },
+        {
+          "name": "linewidth",
+          "kind": "number"
+        },
+        {
+          "name": "fontface",
+          "kind": "choice",
+          "choices": ["plain", "bold", "italic", "bold.italic"]
+        },
+        {
+          "name": "family",
+          "kind": "choice",
+          "choices": ["sans", "serif", "mono"]
+        }
+      ],
+      "initial": {
+        "geom": {
+          "value": "text"
+        },
+        "x": {
+          "value": "5"
+        },
+        "y": {
+          "value": "40"
+        },
+        "label": {
+          "value": "Note"
+        }
+      },
+      "groups": {
+        "Position": ["x", "y", "xmin", "xmax", "ymin", "ymax", "xend", "yend"],
+        "Appearance": ["label", "colour", "fill", "size", "alpha", "angle", "hjust", "vjust", "linewidth", "fontface", "family"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"]
+    },
+    {
+      "name": "lims",
+      "extra": [
+        {
+          "name": "x",
+          "kind": "pair",
+          "samples": ["2,7"]
+        },
+        {
+          "name": "y",
+          "kind": "pair",
+          "samples": ["10,50"]
+        }
+      ],
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"]
+    },
+    {
+      "name": "expand_limits",
+      "extra": [
+        {
+          "name": "x",
+          "kind": "number"
+        },
+        {
+          "name": "y",
+          "kind": "number"
+        }
+      ],
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"]
+    },
+    {
+      "name": "xlim",
+      "extra": [
+        {
+          "name": "limits",
+          "kind": "pair",
+          "positional": true
+        }
+      ],
+      "initial": {
+        "limits": {
+          "x": "2",
+          "y": "7"
+        }
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"]
+    },
+    {
+      "name": "ylim",
+      "extra": [
+        {
+          "name": "limits",
+          "kind": "pair",
+          "positional": true
+        }
+      ],
+      "initial": {
+        "limits": {
+          "x": "10",
+          "y": "50"
+        }
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"]
+    }
+  ],
+  "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point()", "$fn", "theme_bw()"]
+}

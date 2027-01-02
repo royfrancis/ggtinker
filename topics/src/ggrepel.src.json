@@ -1,0 +1,297 @@
+{
+  "builder": "auto",
+  "id": "ggrepel",
+  "title": "Repelling labels (ggrepel)",
+  "site": {
+    "section": "ggrepel",
+    "sectionBlurb": "Text and labels that push each other apart instead of overlapping.",
+    "blurb": "geom_text_repel() and geom_label_repel(): repulsion, segments, limits and labels.",
+    "url": "https://ggrepel.slowkow.com",
+    "order": 1
+  },
+  "package": "ggrepel",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mtcars",
+  "webr": [
+    "ggrepel"
+  ],
+  "preamble": [
+    "library(ggrepel)"
+  ],
+  "functions": [
+    {
+      "name": "geom_text_repel",
+      "aes": [
+        "colour",
+        "size",
+        "angle",
+        "alpha",
+        "family",
+        "fontface",
+        "lineheight",
+        "hjust",
+        "vjust",
+        "point.size",
+        "segment.linetype",
+        "segment.colour",
+        "segment.size",
+        "segment.alpha",
+        "segment.curvature",
+        "segment.angle",
+        "segment.ncp",
+        "bg.colour",
+        "bg.r"
+      ],
+      "no_map": [
+        "family",
+        "fontface",
+        "angle",
+        "hjust",
+        "vjust",
+        "point.size",
+        "segment.linetype",
+        "segment.colour",
+        "segment.size",
+        "segment.alpha",
+        "segment.curvature",
+        "segment.angle",
+        "segment.ncp",
+        "bg.colour",
+        "bg.r"
+      ],
+      "initial": {
+        "seed": {
+          "value": "42"
+        }
+      },
+      "kinds": {
+        "seed": "number",
+        "verbose": "logical",
+        "nudge_x": "number",
+        "nudge_y": "number",
+        "box.padding": "number",
+        "point.padding": "number",
+        "min.segment.length": "number",
+        "force": "number",
+        "force_pull": "number",
+        "max.time": "number",
+        "max.iter": "number",
+        "max.overlaps": "number"
+      },
+      "exprchoices": {
+        "xlim": [
+          "c(NA, 4)",
+          "c(2, NA)",
+          "c(2, 4)"
+        ],
+        "ylim": [
+          "c(NA, 25)",
+          "c(15, NA)",
+          "c(15, 25)"
+        ],
+        "arrow": [
+          "arrow(length = unit(0.015, \"npc\"))",
+          "arrow(length = unit(0.02, \"npc\"), type = \"closed\", ends = \"first\")"
+        ]
+      },
+      "choices": {
+        "direction": [
+          "both",
+          "x",
+          "y"
+        ]
+      },
+      "samples": {
+        "seed": [
+          "1",
+          "7"
+        ],
+        "max.overlaps": [
+          "5",
+          "50"
+        ]
+      },
+      "groups": {
+        "Placement": [
+          "direction",
+          "nudge_x",
+          "nudge_y",
+          "xlim",
+          "ylim",
+          "seed",
+          "position"
+        ],
+        "Repulsion": [
+          "force",
+          "force_pull",
+          "box.padding",
+          "point.padding",
+          "max.time",
+          "max.iter",
+          "max.overlaps"
+        ],
+        "Segments": [
+          "min.segment.length",
+          "arrow"
+        ]
+      },
+      "plot": [
+        "ggplot(mtcars, aes(wt, mpg, label = rownames(mtcars)))",
+        "geom_point(colour = \"red\")",
+        "$fn",
+        "theme_bw()"
+      ],
+      "skip_values": {
+        "parse": [
+          "TRUE"
+        ]
+      },
+      "all_skip": [
+        "position"
+      ]
+    },
+    {
+      "name": "geom_label_repel",
+      "aes": [
+        "colour",
+        "fill",
+        "size",
+        "angle",
+        "alpha",
+        "family",
+        "fontface",
+        "lineheight",
+        "hjust",
+        "vjust",
+        "point.size",
+        "segment.linetype",
+        "segment.colour",
+        "segment.size",
+        "segment.alpha",
+        "segment.curvature",
+        "segment.angle",
+        "segment.ncp"
+      ],
+      "no_map": [
+        "family",
+        "fontface",
+        "angle",
+        "hjust",
+        "vjust",
+        "point.size",
+        "segment.linetype",
+        "segment.colour",
+        "segment.size",
+        "segment.alpha",
+        "segment.curvature",
+        "segment.angle",
+        "segment.ncp"
+      ],
+      "initial": {
+        "seed": {
+          "value": "42"
+        }
+      },
+      "kinds": {
+        "seed": "number",
+        "verbose": "logical",
+        "nudge_x": "number",
+        "nudge_y": "number",
+        "box.padding": "number",
+        "label.padding": "number",
+        "point.padding": "number",
+        "label.r": "number",
+        "label.size": "number",
+        "min.segment.length": "number",
+        "force": "number",
+        "force_pull": "number",
+        "max.time": "number",
+        "max.iter": "number",
+        "max.overlaps": "number"
+      },
+      "exprchoices": {
+        "xlim": [
+          "c(NA, 4)",
+          "c(2, NA)",
+          "c(2, 4)"
+        ],
+        "ylim": [
+          "c(NA, 25)",
+          "c(15, NA)",
+          "c(15, 25)"
+        ],
+        "arrow": [
+          "arrow(length = unit(0.015, \"npc\"))",
+          "arrow(length = unit(0.02, \"npc\"), type = \"closed\", ends = \"first\")"
+        ]
+      },
+      "choices": {
+        "direction": [
+          "both",
+          "x",
+          "y"
+        ]
+      },
+      "samples": {
+        "seed": [
+          "1",
+          "7"
+        ],
+        "max.overlaps": [
+          "5",
+          "50"
+        ]
+      },
+      "groups": {
+        "Placement": [
+          "direction",
+          "nudge_x",
+          "nudge_y",
+          "xlim",
+          "ylim",
+          "seed",
+          "position"
+        ],
+        "Repulsion": [
+          "force",
+          "force_pull",
+          "box.padding",
+          "label.padding",
+          "point.padding",
+          "max.time",
+          "max.iter",
+          "max.overlaps"
+        ],
+        "Label box": [
+          "label.r",
+          "label.size"
+        ],
+        "Segments": [
+          "min.segment.length",
+          "arrow"
+        ]
+      },
+      "plot": [
+        "ggplot(mtcars, aes(wt, mpg, label = rownames(mtcars)))",
+        "geom_point(colour = \"red\")",
+        "$fn",
+        "theme_bw()"
+      ],
+      "skip_values": {
+        "parse": [
+          "TRUE"
+        ]
+      },
+      "all_skip": [
+        "position"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mtcars, aes(wt, mpg, label = rownames(mtcars)))",
+    "geom_point(colour = \"red\")",
+    "$fn",
+    "theme_bw()"
+  ]
+}

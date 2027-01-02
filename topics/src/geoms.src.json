@@ -1,0 +1,694 @@
+{
+  "builder": "auto",
+  "id": "geoms",
+  "title": "Geoms",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mpg",
+  "functions": [
+    {
+      "name": "geom_point",
+      "category": "Points and labels"
+    },
+    {
+      "name": "geom_jitter",
+      "all_skip": ["position"],
+      "kinds": {
+        "width": "number",
+        "height": "number"
+      },
+      "category": "Points and labels"
+    },
+    {
+      "name": "geom_count",
+      "category": "Points and labels"
+    },
+    {
+      "name": "geom_text",
+      "dataset": "head(mpg, 40)",
+      "samples": {
+        "parse": ["FALSE"]
+      },
+      "choices": {
+        "size.unit": ["mm", "pt", "cm", "in", "pc"]
+      },
+      "plot": ["ggplot(head(mpg, 40), aes(displ, hwy, label = model))", "$fn", "theme_bw()"],
+      "category": "Points and labels"
+    },
+    {
+      "name": "geom_label",
+      "dataset": "head(mpg, 25)",
+      "samples": {
+        "parse": ["FALSE"]
+      },
+      "choices": {
+        "size.unit": ["mm", "pt", "cm", "in", "pc"]
+      },
+      "exprchoices": {
+        "label.padding": ["unit(0.25, \"lines\")", "unit(0.5, \"lines\")", "unit(1, \"lines\")"],
+        "border.colour": ["\"red\"", "\"blue\"", "NA"],
+        "text.colour": ["\"red\"", "\"blue\"", "\"white\""],
+        "label.r": ["unit(0.15, \"lines\")", "unit(0, \"lines\")", "unit(0.5, \"lines\")"]
+      },
+      "plot": ["ggplot(head(mpg, 25), aes(displ, hwy, label = model))", "$fn", "theme_bw()"],
+      "category": "Points and labels"
+    },
+    {
+      "name": "geom_rug",
+      "choices": {
+        "sides": ["bl", "b", "l", "t", "r", "tr", "tl", "br", "trbl"],
+        "lineend": ["butt", "round", "square"]
+      },
+      "exprchoices": {
+        "length": ["unit(0.03, \"npc\")", "unit(0.1, \"npc\")", "unit(0.5, \"cm\")"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"],
+      "category": "Points and labels"
+    },
+    {
+      "name": "geom_line",
+      "choices": {
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "exprchoices": {
+        "arrow": ["arrow()", "arrow(length = unit(0.3, \"cm\"))", "arrow(type = \"closed\")"]
+      },
+      "dataset": "economics",
+      "plot": ["ggplot(economics, aes(date, unemploy))", "$fn", "theme_bw()"],
+      "category": "Lines and segments"
+    },
+    {
+      "name": "geom_path",
+      "choices": {
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "exprchoices": {
+        "arrow": ["arrow()", "arrow(length = unit(0.3, \"cm\"))", "arrow(type = \"closed\")"]
+      },
+      "plot": ["ggplot(economics, aes(unemploy / pop, psavert))", "$fn", "theme_bw()"],
+      "aes_exclude": [],
+      "dataset": "economics",
+      "category": "Lines and segments"
+    },
+    {
+      "name": "geom_step",
+      "choices": {
+        "direction": ["hv", "vh", "mid"]
+      },
+      "plot": [
+        "ggplot(economics[1:80, ], aes(date, unemploy))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "dataset": "economics",
+      "category": "Lines and segments"
+    },
+    {
+      "name": "geom_segment",
+      "dataset": "mpg",
+      "choices": {
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "exprchoices": {
+        "arrow": ["arrow()", "arrow(length = unit(0.3, \"cm\"))", "arrow(type = \"closed\")"]
+      },
+      "plot": [
+        "ggplot(mpg[1:30, ], aes(displ, hwy, xend = displ + 0.4, yend = hwy + 3))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "category": "Lines and segments"
+    },
+    {
+      "name": "geom_curve",
+      "dataset": "mpg",
+      "choices": {
+        "lineend": ["butt", "round", "square"]
+      },
+      "exprchoices": {
+        "arrow": ["arrow()", "arrow(length = unit(0.3, \"cm\"))", "arrow(type = \"closed\")"]
+      },
+      "kinds": {
+        "curvature": "number",
+        "angle": "number",
+        "ncp": "number"
+      },
+      "plot": [
+        "ggplot(mpg[1:30, ], aes(displ, hwy, xend = displ + 0.4, yend = hwy + 3))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "category": "Lines and segments"
+    },
+    {
+      "name": "geom_hline",
+      "set_only": true,
+      "exclude": ["position"],
+      "aes_from": "GeomHline",
+      "kinds": {
+        "yintercept": "number"
+      },
+      "initial": {
+        "yintercept": {
+          "value": "25"
+        }
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"],
+      "dataset": "economics",
+      "category": "Lines and segments"
+    },
+    {
+      "name": "geom_vline",
+      "set_only": true,
+      "exclude": ["position"],
+      "aes_from": "GeomVline",
+      "kinds": {
+        "xintercept": "number"
+      },
+      "initial": {
+        "xintercept": {
+          "value": "4"
+        }
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"],
+      "dataset": "economics",
+      "category": "Lines and segments"
+    },
+    {
+      "name": "geom_abline",
+      "set_only": true,
+      "exclude": ["position"],
+      "aes_from": "GeomAbline",
+      "kinds": {
+        "slope": "number",
+        "intercept": "number"
+      },
+      "initial": {
+        "slope": {
+          "value": "-3.5"
+        },
+        "intercept": {
+          "value": "35"
+        }
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"],
+      "dataset": "economics",
+      "category": "Lines and segments"
+    },
+    {
+      "name": "geom_function",
+      "set_only": true,
+      "aes_from": "GeomFunction",
+      "dataset": "mpg",
+      "extra": [
+        {
+          "name": "fun",
+          "kind": "exprchoice",
+          "choices": ["dnorm", "sin", "function(x) x^2", "function(x) exp(-x)"]
+        },
+        {
+          "name": "args",
+          "kind": "exprchoice",
+          "choices": ["list()", "list(mean = 1)", "list(sd = 2)"]
+        },
+        {
+          "name": "n",
+          "kind": "number"
+        },
+        {
+          "name": "xlim",
+          "kind": "pair"
+        }
+      ],
+      "initial": {
+        "fun": {
+          "value": "dnorm"
+        }
+      },
+      "plot": ["ggplot() + xlim(-4, 4)", "$fn", "theme_bw()"],
+      "category": "Lines and segments"
+    },
+    {
+      "name": "geom_bar",
+      "choices": {
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "kinds": {
+        "just": "number"
+      },
+      "plot": ["ggplot(mpg, aes(class))", "$fn", "theme_bw()"],
+      "category": "Bars and distributions"
+    },
+    {
+      "name": "geom_col",
+      "dataset": "aggregate(hwy ~ class, mpg, mean)",
+      "choices": {
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "kinds": {
+        "just": "number"
+      },
+      "plot": ["ggplot(aggregate(hwy ~ class, mpg, mean), aes(class, hwy))", "$fn", "theme_bw()"],
+      "category": "Bars and distributions"
+    },
+    {
+      "name": "geom_histogram",
+      "choices": {
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "kinds": {
+        "bins": "number",
+        "binwidth": "number"
+      },
+      "extra": [
+        {
+          "name": "boundary",
+          "kind": "number"
+        },
+        {
+          "name": "center",
+          "kind": "number"
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": ["seq(10, 45, 5)", "c(10, 20, 30, 45)"]
+        }
+      ],
+      "plot": ["ggplot(mpg, aes(hwy))", "$fn", "theme_bw()"],
+      "category": "Bars and distributions"
+    },
+    {
+      "name": "geom_freqpoly",
+      "extra": [
+        {
+          "name": "bins",
+          "kind": "number"
+        },
+        {
+          "name": "binwidth",
+          "kind": "number"
+        },
+        {
+          "name": "boundary",
+          "kind": "number"
+        },
+        {
+          "name": "center",
+          "kind": "number"
+        }
+      ],
+      "plot": ["ggplot(mpg, aes(hwy))", "$fn", "theme_bw()"],
+      "category": "Bars and distributions"
+    },
+    {
+      "name": "geom_density",
+      "choices": {
+        "outline.type": ["both", "upper", "lower", "full"]
+      },
+      "extra": [
+        {
+          "name": "bw",
+          "kind": "choice",
+          "choices": ["nrd0", "nrd", "ucv", "bcv", "SJ"]
+        },
+        {
+          "name": "adjust",
+          "kind": "number"
+        },
+        {
+          "name": "kernel",
+          "kind": "choice",
+          "choices": ["gaussian", "epanechnikov", "rectangular", "triangular", "biweight", "cosine", "optcosine"]
+        },
+        {
+          "name": "n",
+          "kind": "number"
+        },
+        {
+          "name": "trim",
+          "kind": "logical"
+        }
+      ],
+      "plot": ["ggplot(mpg, aes(hwy))", "$fn", "theme_bw()"],
+      "category": "Bars and distributions"
+    },
+    {
+      "name": "geom_violin",
+      "choices": {
+        "scale": ["area", "count", "width"]
+      },
+      "exprchoices": {
+        "bounds": ["c(0, Inf)", "c(-Inf, 40)", "c(10, 40)"]
+      },
+      "extra": [
+        {
+          "name": "bw",
+          "kind": "choice",
+          "choices": ["nrd0", "nrd", "ucv", "bcv", "SJ"]
+        },
+        {
+          "name": "adjust",
+          "kind": "number"
+        }
+      ],
+      "plot": ["ggplot(mpg, aes(class, hwy))", "$fn", "theme_bw()"],
+      "samples": {},
+      "category": "Bars and distributions"
+    },
+    {
+      "name": "geom_boxplot",
+      "choices": {
+        "position": ["dodge2", "dodge", "identity"]
+      },
+      "kinds_regex": {
+        "(colour|fill)$": "colour",
+        "(^|\\.)(linewidth|size|alpha|stroke|width|coef|ratio)$": "number",
+        "linetype$": {
+          "kind": "choice",
+          "choices": ["solid", "dashed", "dotted", "dotdash", "longdash", "twodash"]
+        }
+      },
+      "plot": [
+        "ggplot(mpg, aes(class, hwy))",
+        "$fn",
+        {
+          "code": "geom_jitter(width = 0.15, alpha = 0.4)",
+          "when": ["jitter"]
+        },
+        {
+          "code": "coord_flip()",
+          "when": ["flip"]
+        },
+        "theme_bw()"
+      ],
+      "category": "Bars and distributions",
+      "group_prefixes": {
+        "Outliers": ["outlier"],
+        "Whiskers and staples": ["whisker", "staple"],
+        "Median line": ["median"],
+        "Box": ["box"]
+      }
+    },
+    {
+      "name": "geom_dotplot",
+      "choices": {
+        "binaxis": ["x", "y"],
+        "method": ["dotdensity", "histodot"],
+        "binpositions": ["bygroup", "all"],
+        "stackdir": ["up", "down", "center", "centerwhole"]
+      },
+      "kinds": {
+        "binwidth": "number",
+        "origin": "number",
+        "width": "number",
+        "stackratio": "number",
+        "dotsize": "number"
+      },
+      "plot": ["ggplot(mpg, aes(hwy))", "$fn", "theme_bw()"],
+      "category": "Bars and distributions"
+    },
+    {
+      "name": "geom_area",
+      "choices": {
+        "outline.type": ["both", "upper", "lower", "full"],
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "no_map": ["colour", "linewidth", "linetype"],
+      "skip_values": {
+        "orientation": ["y"]
+      },
+      "dataset": "economics",
+      "plot": ["ggplot(economics, aes(date, unemploy))", "$fn", "theme_bw()"],
+      "category": "Areas, ribbons and intervals"
+    },
+    {
+      "name": "geom_ribbon",
+      "choices": {
+        "outline.type": ["both", "upper", "lower", "full"],
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "no_map": ["colour", "linewidth", "linetype"],
+      "skip_values": {
+        "orientation": ["y"]
+      },
+      "plot": ["ggplot(economics, aes(date, ymin = unemploy - 1500, ymax = unemploy + 1500))", "$fn", "theme_bw()"],
+      "dataset": "economics",
+      "category": "Areas, ribbons and intervals"
+    },
+    {
+      "name": "geom_errorbar",
+      "dataset": "data.frame(trt = factor(c(\"ctl\", \"t1\", \"t2\")), resp = c(5.2, 4.6, 6.1), lower = c(4.7, 4.1, 5.4), upper = c(5.7, 5.2, 6.8))",
+      "skip_values": {
+        "orientation": ["y"]
+      },
+      "plot": [
+        "ggplot(data.frame(trt = factor(c(\"ctl\", \"t1\", \"t2\")), resp = c(5.2, 4.6, 6.1), lower = c(4.7, 4.1, 5.4), upper = c(5.7, 5.2, 6.8)), aes(trt, resp, ymin = lower, ymax = upper))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "category": "Areas, ribbons and intervals"
+    },
+    {
+      "name": "geom_linerange",
+      "dataset": "data.frame(trt = factor(c(\"ctl\", \"t1\", \"t2\")), resp = c(5.2, 4.6, 6.1), lower = c(4.7, 4.1, 5.4), upper = c(5.7, 5.2, 6.8))",
+      "skip_values": {
+        "orientation": ["y"]
+      },
+      "choices": {
+        "lineend": ["butt", "round", "square"]
+      },
+      "plot": [
+        "ggplot(data.frame(trt = factor(c(\"ctl\", \"t1\", \"t2\")), resp = c(5.2, 4.6, 6.1), lower = c(4.7, 4.1, 5.4), upper = c(5.7, 5.2, 6.8)), aes(trt, resp, ymin = lower, ymax = upper))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "category": "Areas, ribbons and intervals"
+    },
+    {
+      "name": "geom_pointrange",
+      "dataset": "data.frame(trt = factor(c(\"ctl\", \"t1\", \"t2\")), resp = c(5.2, 4.6, 6.1), lower = c(4.7, 4.1, 5.4), upper = c(5.7, 5.2, 6.8))",
+      "skip_values": {
+        "orientation": ["y"]
+      },
+      "plot": [
+        "ggplot(data.frame(trt = factor(c(\"ctl\", \"t1\", \"t2\")), resp = c(5.2, 4.6, 6.1), lower = c(4.7, 4.1, 5.4), upper = c(5.7, 5.2, 6.8)), aes(trt, resp, ymin = lower, ymax = upper))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "category": "Areas, ribbons and intervals"
+    },
+    {
+      "name": "geom_crossbar",
+      "dataset": "data.frame(trt = factor(c(\"ctl\", \"t1\", \"t2\")), resp = c(5.2, 4.6, 6.1), lower = c(4.7, 4.1, 5.4), upper = c(5.7, 5.2, 6.8))",
+      "skip_values": {
+        "orientation": ["y"]
+      },
+      "plot": [
+        "ggplot(data.frame(trt = factor(c(\"ctl\", \"t1\", \"t2\")), resp = c(5.2, 4.6, 6.1), lower = c(4.7, 4.1, 5.4), upper = c(5.7, 5.2, 6.8)), aes(trt, resp, ymin = lower, ymax = upper))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "category": "Areas, ribbons and intervals"
+    },
+    {
+      "name": "geom_smooth",
+      "dataset": "mpg",
+      "choices": {
+        "method": ["lm", "loess", "glm"]
+      },
+      "exprchoices": {
+        "formula": ["y ~ x", "y ~ poly(x, 2)", "y ~ splines::ns(x, 3)"]
+      },
+      "extra": [
+        {
+          "name": "span",
+          "kind": "number"
+        },
+        {
+          "name": "level",
+          "kind": "number"
+        },
+        {
+          "name": "fullrange",
+          "kind": "logical"
+        },
+        {
+          "name": "n",
+          "kind": "number"
+        }
+      ],
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "$fn", "theme_bw()"],
+      "category": "Areas, ribbons and intervals"
+    },
+    {
+      "name": "geom_tile",
+      "dataset": "faithfuld",
+      "exclude": ["position"],
+      "aes_exclude": ["fill"],
+      "plot": ["ggplot(faithfuld, aes(waiting, eruptions, fill = density))", "$fn", "theme_bw()"],
+      "category": "2D and grids"
+    },
+    {
+      "name": "geom_raster",
+      "dataset": "faithfuld",
+      "exclude": ["position"],
+      "aes_exclude": ["fill"],
+      "kinds": {
+        "hjust": "number",
+        "vjust": "number"
+      },
+      "plot": ["ggplot(faithfuld, aes(waiting, eruptions, fill = density))", "$fn", "theme_bw()"],
+      "category": "2D and grids"
+    },
+    {
+      "name": "geom_rect",
+      "dataset": "data.frame(xmin = 1, xmax = 2, ymin = 1, ymax = 2)",
+      "exclude": ["position"],
+      "choices": {
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "plot": [
+        "ggplot(data.frame(xmin = c(1, 3), xmax = c(2, 4.5), ymin = c(1, 2), ymax = c(3, 5)), aes(xmin = xmin, xmax = xmax, ymin = ymin, ymax = ymax))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "category": "2D and grids"
+    },
+    {
+      "name": "geom_bin_2d",
+      "dataset": "faithful",
+      "extra": [
+        {
+          "name": "bins",
+          "kind": "number"
+        },
+        {
+          "name": "binwidth",
+          "kind": "number"
+        }
+      ],
+      "plot": ["ggplot(faithful, aes(waiting, eruptions))", "$fn", "theme_bw()"],
+      "category": "2D and grids"
+    },
+    {
+      "name": "geom_contour",
+      "dataset": "faithfuld",
+      "kinds": {
+        "bins": "number",
+        "binwidth": "number"
+      },
+      "choices": {
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "exprchoices": {
+        "breaks": ["seq(0, 0.04, 0.005)", "c(0.005, 0.02, 0.035)"]
+      },
+      "plot": ["ggplot(faithfuld, aes(waiting, eruptions, z = density))", "$fn", "theme_bw()"],
+      "category": "2D and grids"
+    },
+    {
+      "name": "geom_contour_filled",
+      "dataset": "faithfuld",
+      "exclude": ["position"],
+      "kinds": {
+        "bins": "number",
+        "binwidth": "number"
+      },
+      "exprchoices": {
+        "breaks": ["seq(0, 0.04, 0.005)", "c(0.005, 0.02, 0.035)"]
+      },
+      "plot": ["ggplot(faithfuld, aes(waiting, eruptions, z = density))", "$fn", "theme_bw()"],
+      "category": "2D and grids"
+    },
+    {
+      "name": "geom_density_2d",
+      "dataset": "faithful",
+      "choices": {
+        "lineend": ["butt", "round", "square"],
+        "linejoin": ["round", "mitre", "bevel"]
+      },
+      "extra": [
+        {
+          "name": "h",
+          "kind": "pair"
+        },
+        {
+          "name": "adjust",
+          "kind": "pair"
+        },
+        {
+          "name": "n",
+          "kind": "number"
+        },
+        {
+          "name": "bins",
+          "kind": "number"
+        },
+        {
+          "name": "contour_var",
+          "kind": "choice",
+          "choices": ["density", "ndensity", "count"]
+        }
+      ],
+      "plot": ["ggplot(faithful, aes(waiting, eruptions))", "geom_point(size = 0.7)", "$fn", "theme_bw()"],
+      "category": "2D and grids"
+    },
+    {
+      "name": "geom_density_2d_filled",
+      "dataset": "faithful",
+      "extra": [
+        {
+          "name": "n",
+          "kind": "number"
+        },
+        {
+          "name": "bins",
+          "kind": "number"
+        },
+        {
+          "name": "contour_var",
+          "kind": "choice",
+          "choices": ["density", "ndensity", "count"]
+        }
+      ],
+      "plot": ["ggplot(faithful, aes(waiting, eruptions))", "$fn", "theme_bw()"],
+      "category": "2D and grids"
+    },
+    {
+      "name": "geom_polygon",
+      "dataset": "data.frame(x = 1, y = 1, g = 1)",
+      "choices": {
+        "rule": ["evenodd", "winding"]
+      },
+      "plot": ["ggplot(data.frame(x = c(1, 3, 4, 2, 0), y = c(1, 1, 3, 5, 3), g = 1), aes(x, y))", "$fn", "theme_bw()"],
+      "category": "2D and grids"
+    }
+  ],
+  "plot": ["ggplot(mpg, aes(displ, hwy))", "$fn", "theme_bw()"],
+  "categoryFilter": "All geoms",
+  "webr": ["MASS"],
+  "setup": [
+    {
+      "id": "jitter",
+      "kind": "check",
+      "label": "overlay jittered points",
+      "fn": ["geom_boxplot"]
+    },
+    {
+      "id": "flip",
+      "kind": "check",
+      "label": "flip the axes",
+      "fn": ["geom_boxplot"]
+    }
+  ]
+}

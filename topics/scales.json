@@ -1,0 +1,4616 @@
+{
+  "id": "scales",
+  "title": "Scales",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "categoryFilter": "All scales",
+  "functions": [
+    {
+      "name": "scale_x_continuous",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Name and labels",
+          "samples": [
+            "Axis title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "name": "labels",
+          "desc": "default: waiver()",
+          "group": "Name and labels",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "seq(2, 7, 1)",
+            "c(2, 4, 6)",
+            "NULL"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Breaks",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "waiver()"
+          ],
+          "name": "minor_breaks",
+          "desc": "default: waiver()",
+          "group": "Breaks",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n.breaks",
+          "desc": "default: NULL",
+          "group": "Breaks",
+          "samples": [
+            "5"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "limits",
+          "desc": "default: NULL",
+          "group": "Limits and expansion",
+          "samples": [
+            "2,7"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "name": "expand",
+          "desc": "default: waiver()",
+          "group": "Limits and expansion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "name": "oob",
+          "desc": "default: censor",
+          "group": "Limits and expansion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NA",
+            "0"
+          ],
+          "name": "na.value",
+          "desc": "default: NA_real_",
+          "group": "Limits and expansion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "name": "transform",
+          "desc": "default: \"identity\"",
+          "group": "Transform",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: waiver()",
+          "group": "Axis",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "bottom",
+            "top"
+          ],
+          "name": "position",
+          "desc": "default: \"bottom\"",
+          "group": "Axis",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "dup_axis()",
+            "sec_axis(~ . * 2)",
+            "sec_axis(~ . * 1.6, name = \"km/l\")"
+          ],
+          "name": "sec.axis",
+          "desc": "default: waiver()",
+          "group": "Axis",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        {
+          "code": "geom_point(aes(colour = class))",
+          "unless": [
+            "plain_points"
+          ]
+        },
+        {
+          "code": "geom_point()",
+          "when": [
+            "plain_points"
+          ]
+        },
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_y_continuous",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Name and labels",
+          "samples": [
+            "Axis title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "name": "labels",
+          "desc": "default: waiver()",
+          "group": "Name and labels",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "seq(10, 45, 5)",
+            "c(15, 25, 35)",
+            "NULL"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Breaks",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "waiver()"
+          ],
+          "name": "minor_breaks",
+          "desc": "default: waiver()",
+          "group": "Breaks",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n.breaks",
+          "desc": "default: NULL",
+          "group": "Breaks",
+          "samples": [
+            "5"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "limits",
+          "desc": "default: NULL",
+          "group": "Limits and expansion",
+          "samples": [
+            "10,50"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "name": "expand",
+          "desc": "default: waiver()",
+          "group": "Limits and expansion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "name": "oob",
+          "desc": "default: censor",
+          "group": "Limits and expansion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NA",
+            "0"
+          ],
+          "name": "na.value",
+          "desc": "default: NA_real_",
+          "group": "Limits and expansion",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "name": "transform",
+          "desc": "default: \"identity\"",
+          "group": "Transform",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: waiver()",
+          "group": "Axis",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "left",
+            "right"
+          ],
+          "name": "position",
+          "desc": "default: \"left\"",
+          "group": "Axis",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "dup_axis()",
+            "sec_axis(~ . * 2)",
+            "sec_axis(~ . * 1.6, name = \"km/l\")"
+          ],
+          "name": "sec.axis",
+          "desc": "default: waiver()",
+          "group": "Axis",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_log10",
+      "optional": false,
+      "args": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Axis title"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "2,7"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": [
+            "dup_axis()",
+            "sec_axis(~ . * 2)",
+            "sec_axis(~ . * 1.6, name = \"km/l\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": [
+            "bottom",
+            "top"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_y_log10",
+      "optional": false,
+      "args": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Axis title"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "10,50"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": [
+            "dup_axis()",
+            "sec_axis(~ . * 2)",
+            "sec_axis(~ . * 1.6, name = \"km/l\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": [
+            "left",
+            "right"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_sqrt",
+      "optional": false,
+      "args": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Axis title"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "2,7"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": [
+            "dup_axis()",
+            "sec_axis(~ . * 2)",
+            "sec_axis(~ . * 1.6, name = \"km/l\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": [
+            "bottom",
+            "top"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_y_sqrt",
+      "optional": false,
+      "args": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Axis title"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "10,50"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": [
+            "dup_axis()",
+            "sec_axis(~ . * 2)",
+            "sec_axis(~ . * 1.6, name = \"km/l\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": [
+            "left",
+            "right"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_reverse",
+      "optional": false,
+      "args": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Axis title"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "2,7"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": [
+            "dup_axis()",
+            "sec_axis(~ . * 2)",
+            "sec_axis(~ . * 1.6, name = \"km/l\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": [
+            "bottom",
+            "top"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_y_reverse",
+      "optional": false,
+      "args": [
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Axis title"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "10,50"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "expand",
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "oob",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "sec.axis",
+          "kind": "exprchoice",
+          "choices": [
+            "dup_axis()",
+            "sec_axis(~ . * 2)",
+            "sec_axis(~ . * 1.6, name = \"km/l\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "position",
+          "kind": "choice",
+          "choices": [
+            "left",
+            "right"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_date",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Date"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "1 year",
+            "5 years",
+            "10 years"
+          ],
+          "name": "date_breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL"
+          ],
+          "name": "labels",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "%Y",
+            "%b %Y",
+            "'%y"
+          ],
+          "name": "date_labels",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "waiver()"
+          ],
+          "name": "minor_breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "1 year",
+            "6 months"
+          ],
+          "name": "date_minor_breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "as.Date(c(\"1970-01-01\", \"2000-01-01\"))",
+            "as.Date(c(\"1990-01-01\", \"2015-01-01\"))"
+          ],
+          "name": "limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "name": "expand",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "name": "oob",
+          "desc": "default: censor",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "bottom",
+            "top"
+          ],
+          "name": "position",
+          "desc": "default: \"bottom\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "dup_axis()"
+          ],
+          "name": "sec.axis",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales",
+      "plot": [
+        "ggplot(economics, aes(date, unemploy))",
+        "geom_line()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_x_binned",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Axis title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n.breaks",
+          "desc": "default: 10",
+          "group": "Arguments",
+          "samples": [
+            "5"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "nice.breaks",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(2, 4, 6)"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "name": "labels",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "2,7"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "name": "expand",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::censor",
+            "scales::squish",
+            "scales::oob_keep"
+          ],
+          "name": "oob",
+          "desc": "default: squish",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NA",
+            "0"
+          ],
+          "name": "na.value",
+          "desc": "default: NA_real_",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "right",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.limits",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "name": "transform",
+          "desc": "default: \"identity\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "bottom",
+            "top"
+          ],
+          "name": "position",
+          "desc": "default: \"bottom\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Position scales"
+    },
+    {
+      "name": "scale_x_discrete",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Class"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "name": "expand",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "bottom",
+            "top"
+          ],
+          "name": "position",
+          "desc": "default: \"bottom\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "dup_axis()"
+          ],
+          "name": "sec.axis",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "continuous.limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(\"compact\", \"suv\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"2seater\", \"compact\", \"midsize\", \"minivan\", \"pickup\", \"subcompact\", \"suv\")",
+            "c(\"suv\", \"pickup\", \"minivan\")",
+            "rev(sort(unique(mpg$class)))"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) substr(x, 1, 3)",
+            "c(suv = \"SUV\", compact = \"Compact\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Discrete position scales",
+      "plot": [
+        "ggplot(mpg, aes(class, hwy))",
+        "geom_boxplot()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_y_discrete",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Class"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "expansion(mult = 0.05)",
+            "expansion(mult = 0.2)",
+            "expansion(add = 1)",
+            "expansion(mult = c(0, 0.1))",
+            "c(0, 0)"
+          ],
+          "name": "expand",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "axis",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "left",
+            "right"
+          ],
+          "name": "position",
+          "desc": "default: \"left\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "dup_axis()"
+          ],
+          "name": "sec.axis",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "continuous.limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(\"compact\", \"suv\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"2seater\", \"compact\", \"midsize\", \"minivan\", \"pickup\", \"subcompact\", \"suv\")",
+            "c(\"suv\", \"pickup\", \"minivan\")",
+            "rev(sort(unique(mpg$class)))"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) substr(x, 1, 3)",
+            "c(suv = \"SUV\", compact = \"Compact\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Discrete position scales",
+      "plot": [
+        "ggplot(mpg, aes(hwy, class))",
+        "geom_boxplot()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_gradient",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Legend title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "low",
+          "desc": "default: \"#132B43\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "high",
+          "desc": "default: \"#56B1F7\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "colourbar",
+            "legend",
+            "coloursteps",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"colourbar\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "8,40"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": [
+            "5"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: continuous",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_gradient2",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Legend title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "low",
+          "desc": "default: muted(\"red\")",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "mid",
+          "desc": "default: \"white\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "high",
+          "desc": "default: muted(\"blue\")",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "midpoint",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "transform",
+          "desc": "default: \"identity\"",
+          "group": "Arguments",
+          "samples": [
+            "identity"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "colourbar",
+            "legend",
+            "coloursteps",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"colourbar\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "8,40"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": [
+            "5"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: continuous",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_gradientn",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Legend title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"navy\", \"white\", \"firebrick\")",
+            "c(\"#440154\", \"#21908C\", \"#FDE725\")",
+            "terrain.colors(7)",
+            "heat.colors(7)"
+          ],
+          "name": "colours",
+          "desc": "required",
+          "group": "Arguments",
+          "initial": {
+            "value": "c(\"navy\", \"white\", \"firebrick\")"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "c(0, 0.3, 1)"
+          ],
+          "name": "values",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "colourbar",
+            "legend",
+            "coloursteps",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"colourbar\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "8,40"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": [
+            "5"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: continuous",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_viridis_c",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Legend title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "alpha",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "begin",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "end",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "1",
+            "-1"
+          ],
+          "name": "direction",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "magma",
+            "inferno",
+            "plasma",
+            "viridis",
+            "cividis",
+            "rocket",
+            "mako",
+            "turbo"
+          ],
+          "name": "option",
+          "desc": "default: \"D\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "c(0, 0.3, 1)"
+          ],
+          "name": "values",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "colourbar",
+            "legend",
+            "coloursteps",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"colourbar\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "8,40"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": [
+            "5"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: continuous",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_distiller",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Legend title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "seq",
+            "div",
+            "qual"
+          ],
+          "name": "type",
+          "desc": "default: \"seq\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "\"Blues\"",
+            "\"Greens\"",
+            "\"RdBu\"",
+            "\"Spectral\"",
+            "\"YlGnBu\""
+          ],
+          "name": "palette",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "-1",
+            "1"
+          ],
+          "name": "direction",
+          "desc": "default: -1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NULL",
+            "c(0, 0.3, 1)"
+          ],
+          "name": "values",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "colourbar",
+            "legend",
+            "coloursteps",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"colourbar\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "8,40"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": [
+            "5"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: continuous",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_steps",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Legend title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "low",
+          "desc": "default: \"#132B43\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "colour",
+          "name": "high",
+          "desc": "default: \"#56B1F7\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "coloursteps",
+            "legend",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"coloursteps\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "8,40"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": [
+            "5"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: continuous",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_binned",
+      "optional": false,
+      "args": [
+        {
+          "kind": "choice",
+          "choices": [
+            "coloursteps",
+            "legend",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"coloursteps\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "8,40"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": [
+            "5"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Legend title"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: continuous",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_fermenter",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Legend title"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "seq",
+            "div",
+            "qual"
+          ],
+          "name": "type",
+          "desc": "default: \"seq\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "\"Blues\"",
+            "\"Greens\"",
+            "\"RdBu\"",
+            "\"Spectral\"",
+            "\"YlGnBu\""
+          ],
+          "name": "palette",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "-1",
+            "1"
+          ],
+          "name": "direction",
+          "desc": "default: -1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "coloursteps",
+            "legend",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"coloursteps\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "pair",
+          "samples": [
+            "8,40"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "n.breaks",
+          "kind": "number",
+          "samples": [
+            "5"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "transform",
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: continuous",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_brewer",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Class"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "seq",
+            "div",
+            "qual"
+          ],
+          "name": "type",
+          "desc": "default: \"seq\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "1",
+            "2",
+            "3",
+            "\"Set1\"",
+            "\"Set2\"",
+            "\"Dark2\"",
+            "\"Paired\"",
+            "\"Spectral\""
+          ],
+          "name": "palette",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "1",
+            "-1"
+          ],
+          "name": "direction",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(\"suv\", \"compact\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) substr(x, 1, 3)",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"2seater\", \"compact\", \"suv\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "drop",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: discrete",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = class))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_viridis_d",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Class"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "alpha",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "begin",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "end",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "1",
+            "-1"
+          ],
+          "name": "direction",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "magma",
+            "inferno",
+            "plasma",
+            "viridis",
+            "cividis",
+            "rocket",
+            "mako",
+            "turbo"
+          ],
+          "name": "option",
+          "desc": "default: \"D\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(\"suv\", \"compact\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) substr(x, 1, 3)",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"2seater\", \"compact\", \"suv\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "drop",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: discrete",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = class))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_hue",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Class"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "h",
+          "desc": "default: c(0, 360) + 15",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "c",
+          "desc": "default: 100",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "l",
+          "desc": "default: 65",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "h.start",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "1",
+            "-1"
+          ],
+          "name": "direction",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(\"suv\", \"compact\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) substr(x, 1, 3)",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"2seater\", \"compact\", \"suv\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "drop",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: discrete",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = class))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_grey",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Class"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "start",
+          "desc": "default: 0.2",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "end",
+          "desc": "default: 0.8",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"red\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(\"suv\", \"compact\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) substr(x, 1, 3)",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"2seater\", \"compact\", \"suv\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "drop",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: discrete",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = class))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_colour_manual",
+      "optional": false,
+      "args": [
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"#1b9e77\", \"#d95f02\", \"#7570b3\", \"#e7298a\", \"#66a61e\", \"#e6ab02\", \"#a6761d\")",
+            "c(\"red\", \"blue\", \"darkgreen\", \"orange\", \"purple\", \"brown\", \"grey40\")",
+            "scales::hue_pal()(7)"
+          ],
+          "name": "values",
+          "desc": "required",
+          "group": "Arguments",
+          "initial": {
+            "value": "c(\"#1b9e77\", \"#d95f02\", \"#7570b3\", \"#e7298a\", \"#66a61e\", \"#e6ab02\", \"#a6761d\")"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"grey50\"",
+            "\"red\"",
+            "NA"
+          ],
+          "name": "na.value",
+          "desc": "default: \"grey50\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) substr(x, 1, 3)",
+            "waiver()"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "limits",
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"2seater\", \"compact\", \"suv\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "na.translate",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "drop",
+          "kind": "logical",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Class"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(\"suv\", \"compact\")",
+            "NULL"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Colour scales: discrete",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = class))",
+        "geom_point(size = 2.5)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_size",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "City mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "name": "labels",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "8,40"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "range",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "2,8"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "name": "transform",
+          "desc": "default: \"identity\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "legend",
+            "none",
+            "bins"
+          ],
+          "name": "guide",
+          "desc": "default: \"legend\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, size = cty))",
+        "geom_point(alpha = 0.6)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_size_area",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "City mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "max_size",
+          "desc": "default: 6",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "legend",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, size = cty))",
+        "geom_point(alpha = 0.6)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_radius",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "City mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "name": "labels",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "8,40"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "range",
+          "desc": "default: c(1, 6)",
+          "group": "Arguments",
+          "samples": [
+            "2,8"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "name": "transform",
+          "desc": "default: \"identity\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "legend",
+            "none",
+            "bins"
+          ],
+          "name": "guide",
+          "desc": "default: \"legend\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, size = cty))",
+        "geom_point(alpha = 0.6)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_size_binned",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "City mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "name": "labels",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "8,40"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "range",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "2,8"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n.breaks",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "5"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "nice.breaks",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "name": "transform",
+          "desc": "default: \"identity\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "bins",
+            "legend",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"bins\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, size = cty))",
+        "geom_point(alpha = 0.6)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_alpha",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "City mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "range",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "0.2,1"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(10, 20, 30)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "legend",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, alpha = cty))",
+        "geom_point(size = 3)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_shape",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Drive"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "solid",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(\"f\", \"r\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) paste0(\"drive \", x)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "legend",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, shape = drv))",
+        "geom_point(size = 3)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_shape_manual",
+      "optional": false,
+      "args": [
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(16, 17, 15)",
+            "c(1, 2, 3)",
+            "c(21, 22, 24)"
+          ],
+          "name": "values",
+          "desc": "required",
+          "group": "Arguments",
+          "initial": {
+            "value": "c(16, 17, 15)"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(\"f\", \"r\")"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "NA",
+            "4"
+          ],
+          "name": "na.value",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Drive"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) paste0(\"drive \", x)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "legend",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, shape = drv))",
+        "geom_point(size = 3)",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_linetype",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Drive"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "breaks",
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL",
+            "c(\"f\", \"r\")"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) paste0(\"drive \", x)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "legend",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, linetype = drv))",
+        "geom_smooth(method = \"lm\", se = FALSE, colour = \"black\")",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_linetype_manual",
+      "optional": false,
+      "args": [
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "c(\"solid\", \"dashed\", \"dotted\")",
+            "c(\"longdash\", \"dotdash\", \"twodash\")"
+          ],
+          "name": "values",
+          "desc": "required",
+          "group": "Arguments",
+          "initial": {
+            "value": "c(\"solid\", \"dashed\", \"dotted\")"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "c(\"f\", \"r\")"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "\"solid\"",
+            "\"dotted\""
+          ],
+          "name": "na.value",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "name",
+          "kind": "string",
+          "samples": [
+            "Drive"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labels",
+          "kind": "exprchoice",
+          "choices": [
+            "toupper",
+            "function(x) paste0(\"drive \", x)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "guide",
+          "kind": "choice",
+          "choices": [
+            "legend",
+            "none"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, linetype = drv))",
+        "geom_smooth(method = \"lm\", se = FALSE, colour = \"black\")",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "scale_linewidth",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "name",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Median duration"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "waiver()",
+            "NULL"
+          ],
+          "name": "breaks",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "scales::label_comma()",
+            "scales::label_number(accuracy = 0.1)",
+            "scales::label_percent()",
+            "scales::label_dollar()",
+            "scales::label_scientific()",
+            "function(x) paste0(x, \" units\")"
+          ],
+          "name": "labels",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "2,30"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "pair",
+          "name": "range",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "0.5,3"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "identity",
+            "log10",
+            "sqrt",
+            "reverse",
+            "log2",
+            "exp",
+            "reciprocal",
+            "log"
+          ],
+          "name": "transform",
+          "desc": "default: \"identity\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "legend",
+            "none"
+          ],
+          "name": "guide",
+          "desc": "default: \"legend\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "category": "Size, alpha, shape and line scales",
+      "plot": [
+        "ggplot(economics, aes(date, unemploy, linewidth = uempmed))",
+        "geom_line()",
+        "$fn",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy))",
+    "geom_point(aes(colour = class))",
+    "$fn",
+    "theme_bw()"
+  ],
+  "setup": [
+    {
+      "id": "plain_points",
+      "kind": "check",
+      "label": "use uncoloured points",
+      "fn": [
+        "scale_x_continuous"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "id": "theme",
+  "title": "Theme",
+  "functions": [
+    { "name": "theme", "optional": true, "layout": "multiline", "args": "$theme" }
+  ],
+  "setup": [
+    { "id": "base", "kind": "select", "label": "base theme", "default": "theme_grey",
+      "options": ["theme_grey", "theme_bw", "theme_linedraw", "theme_light", "theme_dark", "theme_minimal", "theme_classic", "theme_void", "theme_test"] },
+    { "id": "base_size", "kind": "number", "label": "base_size", "default": 11, "as": "base_size = {v}" },
+    { "heading": "what the demo plot shows" },
+    { "id": "facet", "kind": "check", "label": "facets (shows strip.*)" },
+    { "id": "secaxis", "kind": "check", "label": "secondary axes (shows .top / .right)" },
+    { "id": "minor", "kind": "check", "label": "minor axis ticks" },
+    { "id": "radial", "kind": "check", "label": "radial coordinates (theta / r)", "disables": "secaxis" },
+    { "hint": "Extra plot features cost render time; leave them off unless you are tuning the matching arguments." }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy, colour = class))",
+    "geom_point()",
+    { "code": [
+      "labs(",
+      "    title = \"Fuel economy by engine size\",",
+      "    subtitle = \"Highway mpg against displacement\",",
+      "    caption = \"Data: ggplot2::mpg\", tag = \"A\",",
+      "    x = \"Displacement (L)\", y = \"Highway (mpg)\", colour = \"Class\"",
+      "  )"
+    ] },
+    { "code": "facet_grid(drv ~ cyl)", "when": ["facet"] },
+    { "code": "coord_radial()", "when": ["radial"] },
+    { "code": "scale_x_continuous(sec.axis = dup_axis())", "when": ["secaxis"], "unless": ["radial"] },
+    { "code": "scale_y_continuous(sec.axis = dup_axis())", "when": ["secaxis"], "unless": ["radial"] },
+    { "code": "guides(theta = guide_axis_theta(minor.ticks = TRUE), r = guide_axis(minor.ticks = TRUE))", "when": ["minor", "radial"] },
+    { "code": "guides(x = guide_axis(minor.ticks = TRUE), y = guide_axis(minor.ticks = TRUE), x.sec = guide_axis(minor.ticks = TRUE), y.sec = guide_axis(minor.ticks = TRUE))", "when": ["minor", "secaxis"], "unless": ["radial"] },
+    { "code": "guides(x = guide_axis(minor.ticks = TRUE), y = guide_axis(minor.ticks = TRUE))", "when": ["minor"], "unless": ["radial", "secaxis"] },
+    "{base}({base_size})",
+    "$fn"
+  ]
+}

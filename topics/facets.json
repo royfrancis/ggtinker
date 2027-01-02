@@ -1,0 +1,430 @@
+{
+  "id": "facets",
+  "title": "Facets",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "functions": [
+    {
+      "name": "facet_wrap",
+      "optional": true,
+      "args": [
+        {
+          "name": "facets",
+          "kind": "vars",
+          "group": "Which variables",
+          "positional": true,
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "initial": {
+            "cols": [
+              "class"
+            ]
+          },
+          "suggest": "class",
+          "desc": "required",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "nrow",
+          "kind": "number",
+          "group": "Layout",
+          "samples": [
+            "4"
+          ],
+          "desc": "default: NULL",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "ncol",
+          "kind": "number",
+          "group": "Layout",
+          "samples": [
+            "4"
+          ],
+          "desc": "default: NULL",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "dir",
+          "kind": "choice",
+          "group": "Layout",
+          "choices": [
+            "h",
+            "v",
+            "lt",
+            "tl",
+            "lb",
+            "bl",
+            "rt",
+            "tr",
+            "rb",
+            "br"
+          ],
+          "desc": "default: \"h\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "as.table",
+          "kind": "logical",
+          "group": "Layout",
+          "desc": "default: TRUE",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "strip.position",
+          "kind": "choice",
+          "group": "Layout",
+          "choices": [
+            "top",
+            "bottom",
+            "left",
+            "right"
+          ],
+          "desc": "default: \"top\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "scales",
+          "kind": "choice",
+          "group": "Scales and space",
+          "choices": [
+            "fixed",
+            "free",
+            "free_x",
+            "free_y"
+          ],
+          "desc": "default: \"fixed\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "space",
+          "kind": "choice",
+          "group": "Scales and space",
+          "choices": [
+            "fixed",
+            "free_x",
+            "free_y"
+          ],
+          "desc": "default: \"fixed\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "shrink",
+          "kind": "logical",
+          "group": "Scales and space",
+          "desc": "default: TRUE",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "drop",
+          "kind": "logical",
+          "group": "Scales and space",
+          "desc": "default: TRUE",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labeller",
+          "kind": "choice",
+          "group": "Labels and axes",
+          "choices": [
+            "label_value",
+            "label_both",
+            "label_context",
+            "label_parsed"
+          ],
+          "skipValues": [
+            "label_parsed"
+          ],
+          "desc": "default: \"label_value\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "axes",
+          "kind": "choice",
+          "group": "Labels and axes",
+          "choices": [
+            "margins",
+            "all",
+            "all_x",
+            "all_y"
+          ],
+          "desc": "default: \"margins\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "axis.labels",
+          "kind": "choice",
+          "group": "Labels and axes",
+          "choices": [
+            "margins",
+            "all",
+            "all_x",
+            "all_y"
+          ],
+          "desc": "default: \"all\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ]
+    },
+    {
+      "name": "facet_grid",
+      "optional": true,
+      "args": [
+        {
+          "name": "rows",
+          "kind": "vars",
+          "group": "Which variables",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "initial": {
+            "cols": [
+              "drv"
+            ]
+          },
+          "suggest": "drv",
+          "desc": "default: NULL",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "cols",
+          "kind": "vars",
+          "group": "Which variables",
+          "columns": [
+            "manufacturer",
+            "model",
+            "displ",
+            "year",
+            "cyl",
+            "trans",
+            "drv",
+            "cty",
+            "hwy",
+            "fl",
+            "class"
+          ],
+          "suggest": "cyl",
+          "desc": "default: NULL",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "as.table",
+          "kind": "logical",
+          "group": "Layout",
+          "desc": "default: TRUE",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "switch",
+          "kind": "choice",
+          "group": "Layout",
+          "choices": [
+            "x",
+            "y",
+            "both"
+          ],
+          "desc": "default: NULL",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "scales",
+          "kind": "choice",
+          "group": "Scales and space",
+          "choices": [
+            "fixed",
+            "free",
+            "free_x",
+            "free_y"
+          ],
+          "desc": "default: \"fixed\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "space",
+          "kind": "choice",
+          "group": "Scales and space",
+          "choices": [
+            "fixed",
+            "free",
+            "free_x",
+            "free_y"
+          ],
+          "desc": "default: \"fixed\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "shrink",
+          "kind": "logical",
+          "group": "Scales and space",
+          "desc": "default: TRUE",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "drop",
+          "kind": "logical",
+          "group": "Scales and space",
+          "desc": "default: TRUE",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "margins",
+          "kind": "logical",
+          "group": "Scales and space",
+          "desc": "default: FALSE",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "labeller",
+          "kind": "choice",
+          "group": "Labels and axes",
+          "choices": [
+            "label_value",
+            "label_both",
+            "label_context",
+            "label_parsed"
+          ],
+          "skipValues": [
+            "label_parsed"
+          ],
+          "desc": "default: \"label_value\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "axes",
+          "kind": "choice",
+          "group": "Labels and axes",
+          "choices": [
+            "margins",
+            "all",
+            "all_x",
+            "all_y"
+          ],
+          "desc": "default: \"margins\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "axis.labels",
+          "kind": "choice",
+          "group": "Labels and axes",
+          "choices": [
+            "margins",
+            "all",
+            "all_x",
+            "all_y"
+          ],
+          "desc": "default: \"all\"",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ]
+    }
+  ],
+  "setup": [
+    {
+      "id": "colour",
+      "kind": "check",
+      "label": "colour points by class"
+    },
+    {
+      "id": "smooth",
+      "kind": "check",
+      "label": "add a smoother per panel"
+    },
+    {
+      "hint": "Pick variables for the facets first (facets, or rows / cols); every other argument changes how the panels are arranged."
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy))",
+    {
+      "code": "geom_point(aes(colour = class))",
+      "when": [
+        "colour"
+      ]
+    },
+    {
+      "code": "geom_point()",
+      "unless": [
+        "colour"
+      ]
+    },
+    {
+      "code": "geom_smooth(method = \"lm\", se = FALSE)",
+      "when": [
+        "smooth"
+      ]
+    },
+    "$fn",
+    "theme_bw()"
+  ]
+}

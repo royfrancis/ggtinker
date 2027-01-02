@@ -1,0 +1,191 @@
+{
+  "builder": "auto",
+  "id": "guides",
+  "title": "Guides",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mpg",
+  "functions": [
+    {
+      "name": "guide_legend",
+      "kinds": {
+        "title": "string",
+        "nrow": "number",
+        "ncol": "number"
+      },
+      "samples": {
+        "title": ["My legend"],
+        "nrow": ["4"],
+        "ncol": ["4"]
+      },
+      "choices": {
+        "position": ["top", "bottom", "left", "right", "inside"],
+        "direction": ["horizontal", "vertical"]
+      },
+      "exprchoices": {
+        "theme": [
+          "theme(legend.key.size = unit(1, \"cm\"))",
+          "theme(legend.text = element_text(size = 12))",
+          "theme(legend.title = element_text(face = \"bold\"))"
+        ],
+        "override.aes": ["list(size = 4)", "list(alpha = 1)", "list(shape = 15)"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point(alpha = 0.6)", "guides(colour = $fn)", "theme_bw()"]
+    },
+    {
+      "name": "guide_colourbar",
+      "exclude": ["available_aes"],
+      "kinds": {
+        "title": "string",
+        "nbin": "number",
+        "alpha": "number",
+        "angle": "number"
+      },
+      "samples": {
+        "title": ["City mpg"]
+      },
+      "choices": {
+        "position": ["top", "bottom", "left", "right", "inside"],
+        "direction": ["horizontal", "vertical"],
+        "display": ["raster", "rectangles", "gradient"]
+      },
+      "exprchoices": {
+        "theme": [
+          "theme(legend.key.size = unit(1, \"cm\"))",
+          "theme(legend.text = element_text(size = 12))",
+          "theme(legend.title = element_text(face = \"bold\"))"
+        ]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = cty))", "geom_point(size = 2.5)", "guides(colour = $fn)", "theme_bw()"]
+    },
+    {
+      "name": "guide_coloursteps",
+      "exclude": ["available_aes"],
+      "kinds": {
+        "title": "string",
+        "alpha": "number",
+        "angle": "number",
+        "show.limits": "logical"
+      },
+      "samples": {
+        "title": ["City mpg"]
+      },
+      "choices": {
+        "position": ["top", "bottom", "left", "right", "inside"],
+        "direction": ["horizontal", "vertical"]
+      },
+      "exprchoices": {
+        "theme": [
+          "theme(legend.key.size = unit(1, \"cm\"))",
+          "theme(legend.text = element_text(size = 12))",
+          "theme(legend.title = element_text(face = \"bold\"))"
+        ]
+      },
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "scale_colour_binned()",
+        "guides(colour = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "guide_bins",
+      "kinds": {
+        "title": "string",
+        "angle": "number",
+        "show.limits": "logical"
+      },
+      "samples": {
+        "title": ["City mpg"]
+      },
+      "choices": {
+        "position": ["top", "bottom", "left", "right", "inside"],
+        "direction": ["horizontal", "vertical"]
+      },
+      "exprchoices": {
+        "theme": [
+          "theme(legend.key.size = unit(1, \"cm\"))",
+          "theme(legend.text = element_text(size = 12))",
+          "theme(legend.title = element_text(face = \"bold\"))"
+        ],
+        "override.aes": ["list(colour = \"red\")", "list(alpha = 1)"]
+      },
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, size = cty))",
+        "geom_point(alpha = 0.6)",
+        "scale_size_binned()",
+        "guides(size = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "guide_axis",
+      "kinds": {
+        "title": "string",
+        "angle": "number",
+        "n.dodge": "number"
+      },
+      "samples": {
+        "title": ["Class"]
+      },
+      "choices": {
+        "cap": ["none", "both", "upper", "lower"],
+        "position": ["bottom", "top"]
+      },
+      "exprchoices": {
+        "theme": [
+          "theme(axis.text = element_text(colour = \"red\"))",
+          "theme(axis.ticks = element_line(linewidth = 1))",
+          "theme(axis.line = element_line())"
+        ]
+      },
+      "plot": ["ggplot(mpg, aes(class, hwy))", "geom_boxplot()", "guides(x = $fn)", "theme_bw()"]
+    },
+    {
+      "name": "guide_axis_logticks",
+      "kinds": {
+        "prescale.base": "number",
+        "negative.small": "number",
+        "long": "number",
+        "mid": "number",
+        "short": "number"
+      },
+      "exprchoices": {
+        "short.theme": ["element_line()", "element_line(colour = \"red\")"],
+        "theme": [
+          "theme(axis.text = element_text(colour = \"red\"))",
+          "theme(axis.ticks = element_line(linewidth = 1))",
+          "theme(axis.line = element_line())"
+        ]
+      },
+      "choices": {
+        "cap": ["none", "both", "upper", "lower"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy))", "geom_point()", "scale_x_log10()", "guides(x = $fn)", "theme_bw()"]
+    },
+    {
+      "name": "guide_axis_theta",
+      "kinds": {
+        "title": "string",
+        "angle": "number"
+      },
+      "samples": {
+        "title": ["Class"]
+      },
+      "choices": {
+        "cap": ["none", "both", "upper", "lower"],
+        "position": ["theta", "theta.sec"]
+      },
+      "exprchoices": {
+        "theme": [
+          "theme(axis.text = element_text(colour = \"red\"))",
+          "theme(axis.ticks = element_line(linewidth = 1))",
+          "theme(axis.line = element_line())"
+        ]
+      },
+      "plot": ["ggplot(mpg, aes(class, fill = drv))", "geom_bar()", "coord_radial()", "guides(theta = $fn)", "theme_bw()"]
+    }
+  ],
+  "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point()", "guides(colour = $fn)", "theme_bw()"]
+}

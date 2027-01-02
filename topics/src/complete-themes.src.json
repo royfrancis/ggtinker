@@ -1,0 +1,224 @@
+{
+  "builder": "auto",
+  "id": "complete-themes",
+  "title": "Complete themes",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mpg",
+  "functions": [
+    {
+      "name": "theme_grey",
+      "kinds": {
+        "base_size": "number",
+        "base_line_size": "number",
+        "base_rect_size": "number",
+        "ink": "colour",
+        "paper": "colour",
+        "accent": "colour"
+      },
+      "choices": {
+        "base_family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "header_family": [
+          "sans",
+          "serif",
+          "mono"
+        ]
+      }
+    },
+    {
+      "name": "theme_bw",
+      "kinds": {
+        "base_size": "number",
+        "base_line_size": "number",
+        "base_rect_size": "number",
+        "ink": "colour",
+        "paper": "colour",
+        "accent": "colour"
+      },
+      "choices": {
+        "base_family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "header_family": [
+          "sans",
+          "serif",
+          "mono"
+        ]
+      }
+    },
+    {
+      "name": "theme_linedraw",
+      "kinds": {
+        "base_size": "number",
+        "base_line_size": "number",
+        "base_rect_size": "number",
+        "ink": "colour",
+        "paper": "colour",
+        "accent": "colour"
+      },
+      "choices": {
+        "base_family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "header_family": [
+          "sans",
+          "serif",
+          "mono"
+        ]
+      }
+    },
+    {
+      "name": "theme_light",
+      "kinds": {
+        "base_size": "number",
+        "base_line_size": "number",
+        "base_rect_size": "number",
+        "ink": "colour",
+        "paper": "colour",
+        "accent": "colour"
+      },
+      "choices": {
+        "base_family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "header_family": [
+          "sans",
+          "serif",
+          "mono"
+        ]
+      }
+    },
+    {
+      "name": "theme_dark",
+      "kinds": {
+        "base_size": "number",
+        "base_line_size": "number",
+        "base_rect_size": "number",
+        "ink": "colour",
+        "paper": "colour",
+        "accent": "colour"
+      },
+      "choices": {
+        "base_family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "header_family": [
+          "sans",
+          "serif",
+          "mono"
+        ]
+      }
+    },
+    {
+      "name": "theme_minimal",
+      "kinds": {
+        "base_size": "number",
+        "base_line_size": "number",
+        "base_rect_size": "number",
+        "ink": "colour",
+        "paper": "colour",
+        "accent": "colour"
+      },
+      "choices": {
+        "base_family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "header_family": [
+          "sans",
+          "serif",
+          "mono"
+        ]
+      }
+    },
+    {
+      "name": "theme_classic",
+      "kinds": {
+        "base_size": "number",
+        "base_line_size": "number",
+        "base_rect_size": "number",
+        "ink": "colour",
+        "paper": "colour",
+        "accent": "colour"
+      },
+      "choices": {
+        "base_family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "header_family": [
+          "sans",
+          "serif",
+          "mono"
+        ]
+      }
+    },
+    {
+      "name": "theme_void",
+      "kinds": {
+        "base_size": "number",
+        "base_line_size": "number",
+        "base_rect_size": "number",
+        "ink": "colour",
+        "paper": "colour",
+        "accent": "colour"
+      },
+      "choices": {
+        "base_family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "header_family": [
+          "sans",
+          "serif",
+          "mono"
+        ]
+      }
+    },
+    {
+      "name": "theme_test",
+      "kinds": {
+        "base_size": "number",
+        "base_line_size": "number",
+        "base_rect_size": "number",
+        "ink": "colour",
+        "paper": "colour",
+        "accent": "colour"
+      },
+      "choices": {
+        "base_family": [
+          "sans",
+          "serif",
+          "mono"
+        ],
+        "header_family": [
+          "sans",
+          "serif",
+          "mono"
+        ]
+      }
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy, colour = class))",
+    "geom_point()",
+    "facet_wrap(vars(drv))",
+    "labs(title = \"Fuel economy\", subtitle = \"By drive train\", x = \"Displacement (L)\", y = \"Highway (mpg)\")",
+    "$fn"
+  ]
+}

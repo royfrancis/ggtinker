@@ -1,0 +1,167 @@
+/* Sidebar + main layout for topic pages.
+   Without JavaScript the two columns flow normally. With it, ggtinker.js adds body.gt-app and measures the
+   navbar and footer, so the layout is fixed between them and each column scrolls on its own. */
+:root { --gt-header: 56px; --gt-footer: 44px; }
+.gt-layout {
+  display: grid;
+  grid-template-columns: minmax(300px, 380px) minmax(0, 1fr);
+  gap: 1rem;
+  align-items: start;
+}
+.gt-side {
+  border: 1px solid var(--bs-border-color, #dee2e6);
+  border-radius: 0.6rem;
+  background: var(--bs-body-bg, #fff);
+}
+.gt-main { min-width: 0; }
+
+body.gt-app { overflow: hidden; }
+body.gt-app #quarto-content, body.gt-app #quarto-document-content, body.gt-app main.content { padding: 0; margin: 0; }
+body.gt-app .gt-layout {
+  position: fixed;
+  top: var(--gt-header);
+  bottom: var(--gt-footer);
+  left: 0;
+  right: 0;
+  z-index: 1;
+  padding: 0.75rem 1rem;
+  align-items: stretch;
+}
+body.gt-app .gt-side, body.gt-app .gt-main { height: 100%; min-height: 0; overflow-y: auto; }
+body.gt-app .gt-main { padding-right: 0.25rem; }
+body.gt-app footer.footer { position: fixed; bottom: 0; left: 0; right: 0; z-index: 2; background: var(--bs-body-bg, #fff); }
+
+@media (max-width: 900px) {
+  .gt-layout { grid-template-columns: 1fr; }
+  body.gt-app .gt-layout { display: block; overflow-y: auto; }
+  body.gt-app .gt-side { height: auto; max-height: 60vh; margin-bottom: 1rem; }
+  body.gt-app .gt-main { height: auto; overflow: visible; }
+}
+
+/* Sidebar header */
+.gt-header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 0.6rem 0.75rem;
+  background: var(--bs-body-bg, #fff);
+  border-bottom: 1px solid var(--bs-border-color, #dee2e6);
+}
+.gt-headrow { display: flex; justify-content: space-between; align-items: center; margin-top: 0.4rem; font-size: 0.8rem; }
+.gt-status { color: var(--bs-secondary-color, #6c757d); }
+.gt-search, .gt-controls input[type="text"], .gt-controls select {
+  width: 100%;
+  padding: 0.2rem 0.4rem;
+  font-size: 0.85rem;
+  color: var(--bs-body-color, #212529);
+  background: var(--bs-body-bg, #fff);
+  border: 1px solid var(--bs-border-color, #ced4da);
+  border-radius: 0.25rem;
+}
+.gt-resetall, .gt-reset, .gt-copy {
+  padding: 0.1rem 0.5rem;
+  font-size: 0.75rem;
+  color: var(--bs-body-color, #212529);
+  background: transparent;
+  border: 1px solid var(--bs-border-color, #ced4da);
+  border-radius: 0.25rem;
+  cursor: pointer;
+}
+.gt-resetall:hover, .gt-reset:hover, .gt-copy:hover { background: var(--bs-tertiary-bg, #f1f3f5); }
+
+/* Accordions: groups, then one disclosure per argument */
+.gt-controls details > summary { cursor: pointer; list-style: none; }
+.gt-controls details > summary::-webkit-details-marker { display: none; }
+.gt-group { border-bottom: 1px solid var(--bs-border-color, #dee2e6); }
+.gt-group > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.55rem 0.75rem;
+  font-weight: 600;
+  transition: background 0.12s;
+}
+.gt-group > summary:hover { background: var(--bs-tertiary-bg, #f1f3f5); }
+.gt-group > summary::before {
+  content: "";
+  flex: none;
+  width: 0.4rem;
+  height: 0.4rem;
+  margin: 0 0.15rem 0 0.1rem;
+  border-right: 2px solid var(--bs-secondary-color, #6c757d);
+  border-bottom: 2px solid var(--bs-secondary-color, #6c757d);
+  transform: rotate(-45deg);
+  transition: transform 0.15s;
+}
+.gt-group[open] > summary::before { transform: rotate(45deg); }
+.gt-gtitle { flex: 1; min-width: 0; }
+/* Number of changed arguments in the group; empty (and hidden) when nothing changed */
+.gt-count {
+  flex: none;
+  min-width: 1.35rem;
+  height: 1.35rem;
+  padding: 0 0.4rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+  border-radius: 999px;
+  color: #fff;
+  background: var(--gt-navy, #0d1b4d);
+}
+.gt-count:empty { display: none; }
+.gt-groupbody { padding: 0 0.5rem 0.6rem 0.75rem; }
+.gt-subtitle {
+  margin: 0.5rem 0 0.15rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--bs-secondary-color, #6c757d);
+}
+.gt-arg { margin: 0; }
+.gt-arg[hidden], .gt-subgroup[hidden], .gt-group[hidden] { display: none; }
+.gt-arg > summary { padding: 0.15rem 0.25rem; font-size: 0.82rem; border-radius: 0.25rem; }
+.gt-arg > summary:hover { background: var(--bs-tertiary-bg, #f1f3f5); }
+.gt-arg > summary code { color: inherit; background: none; padding: 0; }
+.gt-dot {
+  display: inline-block;
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-right: 0.45rem;
+  border-radius: 50%;
+  border: 1px solid var(--bs-secondary-color, #6c757d);
+}
+.gt-changed .gt-dot { background: var(--bs-primary, #0d6efd); border-color: var(--bs-primary, #0d6efd); }
+.gt-changed > summary { font-weight: 600; }
+.gt-body { display: grid; gap: 0.4rem; padding: 0.4rem 0.25rem 0.6rem 1rem; }
+.gt-setup { padding-left: 0.75rem; padding-right: 0.75rem; }
+.gt-field { display: grid; gap: 0.1rem; font-size: 0.78rem; margin: 0; }
+.gt-flabel { color: var(--bs-secondary-color, #6c757d); }
+.gt-grid4 { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0.4rem; }
+.gt-colour { display: flex; gap: 0.3rem; }
+.gt-picker { width: 2rem; flex: none; padding: 0; border: 1px solid var(--bs-border-color, #ced4da); border-radius: 0.25rem; background: none; }
+.gt-check { font-size: 0.85rem; margin: 0; }
+.gt-sub { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--bs-secondary-color, #6c757d); }
+.gt-inherit, .gt-hint { font-size: 0.75rem; color: var(--bs-secondary-color, #6c757d); }
+.gt-reset { justify-self: start; }
+
+/* Main area */
+.gt-plotwrap { position: relative; min-height: 14rem; }
+.gt-plotwrap img { display: block; max-width: 100%; height: auto; border: 1px solid var(--bs-border-color, #dee2e6); border-radius: 0.25rem; background: #fff; }
+.gt-plotwrap iframe { display: block; width: 100%; height: 36rem; border: 1px solid var(--bs-border-color, #dee2e6); border-radius: 0.25rem; background: #fff; }
+.gt-plotwrap img[hidden], .gt-plotwrap iframe[hidden] { display: none; }
+.gt-plotwrap.gt-busy img, .gt-plotwrap.gt-busy iframe { opacity: 0.55; transition: opacity 0.15s; }
+.gt-render-status { font-size: 0.8rem; margin: 0.4rem 0; color: var(--bs-secondary-color, #6c757d); font-variant-numeric: tabular-nums; }
+.gt-error { color: var(--bs-danger, #dc3545); white-space: pre-wrap; font-size: 0.8rem; }
+.gt-warn { color: var(--bs-warning-text-emphasis, #997404); white-space: pre-wrap; font-size: 0.8rem; }
+.gt-codeblock { position: relative; margin-top: 1rem; }
+.gt-codeblock pre { max-height: 30rem; overflow: auto; margin: 0; }
+.gt-copy { position: absolute; top: 0.4rem; right: 0.4rem; z-index: 1; background: var(--bs-body-bg, #fff); }
+.gt-copy-status { font-size: 0.8rem; color: var(--bs-danger, #dc3545); }
+
+/* Column pickers (vars kind) */
+.gt-checks { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.1rem 0.5rem; }

@@ -1,0 +1,834 @@
+{
+  "id": "guides",
+  "title": "Guides",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "functions": [
+    {
+      "name": "guide_legend",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "title",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "My legend"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "theme(legend.key.size = unit(1, \"cm\"))",
+            "theme(legend.text = element_text(size = 12))",
+            "theme(legend.title = element_text(face = \"bold\"))"
+          ],
+          "name": "theme",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "top",
+            "bottom",
+            "left",
+            "right",
+            "inside"
+          ],
+          "name": "position",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "horizontal",
+            "vertical"
+          ],
+          "name": "direction",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "list(size = 4)",
+            "list(alpha = 1)",
+            "list(shape = 15)"
+          ],
+          "name": "override.aes",
+          "desc": "default: list()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "nrow",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "4"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "ncol",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "samples": [
+            "4"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reverse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "order",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = class))",
+        "geom_point(alpha = 0.6)",
+        "guides(colour = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "guide_colourbar",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "title",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "City mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "theme(legend.key.size = unit(1, \"cm\"))",
+            "theme(legend.text = element_text(size = 12))",
+            "theme(legend.title = element_text(face = \"bold\"))"
+          ],
+          "name": "theme",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "nbin",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "raster",
+            "rectangles",
+            "gradient"
+          ],
+          "name": "display",
+          "desc": "default: \"raster\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "alpha",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "draw.ulim",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "draw.llim",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "angle",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "top",
+            "bottom",
+            "left",
+            "right",
+            "inside"
+          ],
+          "name": "position",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "horizontal",
+            "vertical"
+          ],
+          "name": "direction",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reverse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "order",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "guides(colour = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "guide_coloursteps",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "title",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "City mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "theme(legend.key.size = unit(1, \"cm\"))",
+            "theme(legend.text = element_text(size = 12))",
+            "theme(legend.title = element_text(face = \"bold\"))"
+          ],
+          "name": "theme",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "alpha",
+          "desc": "default: NA",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "angle",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "even.steps",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "horizontal",
+            "vertical"
+          ],
+          "name": "direction",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "top",
+            "bottom",
+            "left",
+            "right",
+            "inside"
+          ],
+          "name": "position",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reverse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "order",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, colour = cty))",
+        "geom_point(size = 2.5)",
+        "scale_colour_binned()",
+        "guides(colour = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "guide_bins",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "title",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "City mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "theme(legend.key.size = unit(1, \"cm\"))",
+            "theme(legend.text = element_text(size = 12))",
+            "theme(legend.title = element_text(face = \"bold\"))"
+          ],
+          "name": "theme",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "angle",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "top",
+            "bottom",
+            "left",
+            "right",
+            "inside"
+          ],
+          "name": "position",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "horizontal",
+            "vertical"
+          ],
+          "name": "direction",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "list(colour = \"red\")",
+            "list(alpha = 1)"
+          ],
+          "name": "override.aes",
+          "desc": "default: list()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "reverse",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "order",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "show.limits",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy, size = cty))",
+        "geom_point(alpha = 0.6)",
+        "scale_size_binned()",
+        "guides(size = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "guide_axis",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "title",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Class"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "theme(axis.text = element_text(colour = \"red\"))",
+            "theme(axis.ticks = element_line(linewidth = 1))",
+            "theme(axis.line = element_line())"
+          ],
+          "name": "theme",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "check.overlap",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "angle",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "n.dodge",
+          "desc": "default: 1",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "minor.ticks",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "none",
+            "both",
+            "upper",
+            "lower"
+          ],
+          "name": "cap",
+          "desc": "default: \"none\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "order",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "bottom",
+            "top"
+          ],
+          "name": "position",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, hwy))",
+        "geom_boxplot()",
+        "guides(x = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "guide_axis_logticks",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "long",
+          "desc": "default: 2.25",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "mid",
+          "desc": "default: 1.5",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "short",
+          "desc": "default: 0.75",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "prescale.base",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "negative.small",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "element_line()",
+            "element_line(colour = \"red\")"
+          ],
+          "name": "short.theme",
+          "desc": "default: element_line()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "expanded",
+          "desc": "default: TRUE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "none",
+            "both",
+            "upper",
+            "lower"
+          ],
+          "name": "cap",
+          "desc": "default: \"none\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "theme(axis.text = element_text(colour = \"red\"))",
+            "theme(axis.ticks = element_line(linewidth = 1))",
+            "theme(axis.line = element_line())"
+          ],
+          "name": "theme",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point()",
+        "scale_x_log10()",
+        "guides(x = $fn)",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "guide_axis_theta",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "title",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Class"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "exprchoice",
+          "choices": [
+            "theme(axis.text = element_text(colour = \"red\"))",
+            "theme(axis.ticks = element_line(linewidth = 1))",
+            "theme(axis.line = element_line())"
+          ],
+          "name": "theme",
+          "desc": "default: NULL",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "angle",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "logical",
+          "name": "minor.ticks",
+          "desc": "default: FALSE",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "none",
+            "both",
+            "upper",
+            "lower"
+          ],
+          "name": "cap",
+          "desc": "default: \"none\"",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "order",
+          "desc": "default: 0",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "theta",
+            "theta.sec"
+          ],
+          "name": "position",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(class, fill = drv))",
+        "geom_bar()",
+        "coord_radial()",
+        "guides(theta = $fn)",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy, colour = class))",
+    "geom_point()",
+    "guides(colour = $fn)",
+    "theme_bw()"
+  ]
+}

@@ -1,0 +1,568 @@
+{
+  "id": "annotate",
+  "title": "Annotate",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "functions": [
+    {
+      "name": "labs",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "name": "title",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Fuel economy"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "subtitle",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Highway mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "caption",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Source: mpg"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "tag",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "A"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "alt",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Scatter plot"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "alt_insight",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "Larger engines use more fuel"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "x",
+          "kind": "string",
+          "samples": [
+            "Displacement (L)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "y",
+          "kind": "string",
+          "samples": [
+            "Highway (mpg)"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "string",
+          "samples": [
+            "Class"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fill",
+          "kind": "string",
+          "samples": [
+            "Fill"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "size",
+          "kind": "string",
+          "samples": [
+            "Size"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "shape",
+          "kind": "string",
+          "samples": [
+            "Shape"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ]
+    },
+    {
+      "name": "ggtitle",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "positional": true,
+          "name": "label",
+          "desc": "required",
+          "group": "Arguments",
+          "samples": [
+            "A title"
+          ],
+          "initial": {
+            "value": "A title"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "string",
+          "name": "subtitle",
+          "desc": "default: waiver()",
+          "group": "Arguments",
+          "samples": [
+            "A subtitle"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ]
+    },
+    {
+      "name": "xlab",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "positional": true,
+          "name": "label",
+          "desc": "required",
+          "group": "Arguments",
+          "samples": [
+            "x label"
+          ],
+          "initial": {
+            "value": "Engine displacement (L)"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ]
+    },
+    {
+      "name": "ylab",
+      "optional": false,
+      "args": [
+        {
+          "kind": "string",
+          "positional": true,
+          "name": "label",
+          "desc": "required",
+          "group": "Arguments",
+          "samples": [
+            "y label"
+          ],
+          "initial": {
+            "value": "Highway fuel economy (mpg)"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ]
+    },
+    {
+      "name": "annotate",
+      "optional": false,
+      "args": [
+        {
+          "kind": "number",
+          "name": "x",
+          "desc": "default: NULL",
+          "group": "Position",
+          "initial": {
+            "value": "5"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "y",
+          "desc": "default: NULL",
+          "group": "Position",
+          "initial": {
+            "value": "40"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "xmin",
+          "desc": "default: NULL",
+          "group": "Position",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "xmax",
+          "desc": "default: NULL",
+          "group": "Position",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "ymin",
+          "desc": "default: NULL",
+          "group": "Position",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "ymax",
+          "desc": "default: NULL",
+          "group": "Position",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "xend",
+          "desc": "default: NULL",
+          "group": "Position",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "number",
+          "name": "yend",
+          "desc": "default: NULL",
+          "group": "Position",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "label",
+          "kind": "string",
+          "samples": [
+            "Note"
+          ],
+          "group": "Appearance",
+          "initial": {
+            "value": "Note"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "colour",
+          "kind": "colour",
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fill",
+          "kind": "colour",
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "size",
+          "kind": "number",
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "alpha",
+          "kind": "number",
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "angle",
+          "kind": "number",
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "hjust",
+          "kind": "number",
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "vjust",
+          "kind": "number",
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "linewidth",
+          "kind": "number",
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "fontface",
+          "kind": "choice",
+          "choices": [
+            "plain",
+            "bold",
+            "italic",
+            "bold.italic"
+          ],
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "family",
+          "kind": "choice",
+          "choices": [
+            "sans",
+            "serif",
+            "mono"
+          ],
+          "group": "Appearance",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "kind": "choice",
+          "choices": [
+            "text",
+            "label",
+            "point",
+            "rect",
+            "segment",
+            "curve"
+          ],
+          "name": "geom",
+          "desc": "required",
+          "group": "Arguments",
+          "initial": {
+            "value": "text"
+          },
+          "skipValues": [
+            "rect",
+            "segment",
+            "curve"
+          ],
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "lims",
+      "optional": false,
+      "args": [
+        {
+          "name": "x",
+          "kind": "pair",
+          "samples": [
+            "2,7"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "y",
+          "kind": "pair",
+          "samples": [
+            "10,50"
+          ],
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "expand_limits",
+      "optional": false,
+      "args": [
+        {
+          "name": "x",
+          "kind": "number",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        },
+        {
+          "name": "y",
+          "kind": "number",
+          "group": "Arguments",
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "xlim",
+      "optional": false,
+      "args": [
+        {
+          "name": "limits",
+          "kind": "pair",
+          "positional": true,
+          "group": "Arguments",
+          "initial": {
+            "x": "2",
+            "y": "7"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "ylim",
+      "optional": false,
+      "args": [
+        {
+          "name": "limits",
+          "kind": "pair",
+          "positional": true,
+          "group": "Arguments",
+          "initial": {
+            "x": "10",
+            "y": "50"
+          },
+          "subgroup": "",
+          "inherits": [],
+          "rel": false
+        }
+      ],
+      "plot": [
+        "ggplot(mpg, aes(displ, hwy))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy, colour = class))",
+    "geom_point()",
+    "$fn",
+    "theme_bw()"
+  ]
+}

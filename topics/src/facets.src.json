@@ -1,0 +1,23 @@
+{
+  "id": "facets",
+  "title": "Facets",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "functions": [
+    { "name": "facet_wrap", "optional": true },
+    { "name": "facet_grid", "optional": true }
+  ],
+  "setup": [
+    { "id": "colour", "kind": "check", "label": "colour points by class" },
+    { "id": "smooth", "kind": "check", "label": "add a smoother per panel" },
+    { "hint": "Pick variables for the facets first (facets, or rows / cols); every other argument changes how the panels are arranged." }
+  ],
+  "plot": [
+    "ggplot(mpg, aes(displ, hwy))",
+    { "code": "geom_point(aes(colour = class))", "when": ["colour"] },
+    { "code": "geom_point()", "unless": ["colour"] },
+    { "code": "geom_smooth(method = \"lm\", se = FALSE)", "when": ["smooth"] },
+    "$fn",
+    "theme_bw()"
+  ]
+}

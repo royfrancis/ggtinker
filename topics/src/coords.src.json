@@ -1,0 +1,146 @@
+{
+  "builder": "auto",
+  "id": "coords",
+  "title": "Coordinate systems",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "mpg",
+  "functions": [
+    {
+      "name": "coord_cartesian",
+      "kinds": {
+        "xlim": "pair",
+        "ylim": "pair",
+        "ratio": "number"
+      },
+      "choices": {
+        "clip": ["on", "off"],
+        "reverse": ["none", "x", "y", "xy"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point()", "$fn", "theme_bw()"]
+    },
+    {
+      "name": "coord_flip",
+      "kinds": {
+        "xlim": "pair",
+        "ylim": "pair"
+      },
+      "choices": {
+        "clip": ["on", "off"]
+      },
+      "plot": ["ggplot(mpg, aes(class, fill = drv))", "geom_bar()", "$fn", "theme_bw()"]
+    },
+    {
+      "name": "coord_fixed",
+      "kinds": {
+        "ratio": "number"
+      },
+      "extra": [
+        {
+          "name": "xlim",
+          "kind": "pair"
+        },
+        {
+          "name": "ylim",
+          "kind": "pair"
+        },
+        {
+          "name": "expand",
+          "kind": "logical"
+        },
+        {
+          "name": "clip",
+          "kind": "choice",
+          "choices": ["on", "off"]
+        }
+      ],
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point()", "$fn", "theme_bw()"]
+    },
+    {
+      "name": "coord_polar",
+      "kinds": {
+        "start": "number",
+        "direction": "number"
+      },
+      "choices": {
+        "theta": ["x", "y"],
+        "clip": ["on", "off"]
+      },
+      "plot": ["ggplot(mpg, aes(class, fill = drv))", "geom_bar()", "$fn", "theme_bw()"]
+    },
+    {
+      "name": "coord_radial",
+      "kinds": {
+        "start": "number",
+        "end": "number",
+        "thetalim": "pair",
+        "rlim": "pair",
+        "inner.radius": "number",
+        "r.axis.inside": "logical"
+      },
+      "choices": {
+        "theta": ["x", "y"],
+        "clip": ["on", "off"],
+        "reverse": ["none", "theta", "r", "thetar"]
+      },
+      "plot": [
+        {
+          "code": "ggplot(mpg, aes(class, fill = drv))",
+          "unless": ["radial_points"]
+        },
+        {
+          "code": "geom_bar()",
+          "unless": ["radial_points"]
+        },
+        {
+          "code": "ggplot(mpg, aes(displ, hwy, colour = class))",
+          "when": ["radial_points"]
+        },
+        {
+          "code": "geom_point()",
+          "when": ["radial_points"]
+        },
+        "$fn",
+        {
+          "code": "guides(theta = guide_axis_theta(minor.ticks = TRUE))",
+          "when": ["minor"]
+        },
+        "theme_bw()"
+      ],
+      "groups": {
+        "Angle": ["theta", "start", "end", "thetalim"],
+        "Radius": ["rlim", "inner.radius", "expand"],
+        "Axes and clipping": ["r.axis.inside", "rotate.angle", "clip", "reverse"]
+      }
+    },
+    {
+      "name": "coord_transform",
+      "kinds": {
+        "xlim": "pair",
+        "ylim": "pair"
+      },
+      "choices": {
+        "x": ["identity", "log10", "sqrt", "reverse", "log2"],
+        "y": ["identity", "log10", "sqrt", "reverse", "log2"],
+        "clip": ["on", "off"],
+        "reverse": ["none", "x", "y", "xy"]
+      },
+      "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point()", "$fn", "theme_bw()"]
+    }
+  ],
+  "plot": ["ggplot(mpg, aes(displ, hwy, colour = class))", "geom_point()", "$fn", "theme_bw()"],
+  "setup": [
+    {
+      "id": "radial_points",
+      "kind": "check",
+      "label": "show points instead of bars",
+      "fn": ["coord_radial"]
+    },
+    {
+      "id": "minor",
+      "kind": "check",
+      "label": "minor ticks on the angle axis",
+      "fn": ["coord_radial"]
+    }
+  ]
+}

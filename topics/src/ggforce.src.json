@@ -1,0 +1,839 @@
+{
+  "builder": "auto",
+  "id": "ggforce",
+  "title": "Marks, shapes and zoom (ggforce)",
+  "site": {
+    "section": "ggforce",
+    "sectionBlurb": "Marks, shapes, smooth paths and zoomed facets.",
+    "blurb": "Hull and ellipse marks, circles, arcs, ellipses, splines, sina plots and facet_zoom().",
+    "url": "https://ggforce.data-imaginist.com",
+    "order": 2
+  },
+  "package": "ggforce",
+  "setupTitle": "Function",
+  "unsetLabel": "default",
+  "dataset": "iris",
+  "webr": [
+    "ggforce"
+  ],
+  "preamble": [
+    "library(ggforce)"
+  ],
+  "functions": [
+    {
+      "name": "geom_mark_ellipse",
+      "aes": [
+        "linewidth",
+        "linetype",
+        "colour",
+        "alpha",
+        "description"
+      ],
+      "no_map": [
+        "linewidth",
+        "linetype",
+        "alpha"
+      ],
+      "kinds": {
+        "label.hjust": "number",
+        "label.fontsize": "number",
+        "label.lineheight": "number",
+        "label.fill": "colour",
+        "label.colour": "colour",
+        "con.colour": "colour",
+        "con.size": "number",
+        "n": "number",
+        "label.family": "string",
+        "tol": "number"
+      },
+      "choices": {
+        "con.type": [
+          "elbow",
+          "straight",
+          "none"
+        ],
+        "con.border": [
+          "one",
+          "none",
+          "all"
+        ],
+        "label.fontface": [
+          "plain",
+          "bold",
+          "italic",
+          "bold.italic"
+        ]
+      },
+      "exprchoices": {
+        "expand": [
+          "unit(5, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(10, \"mm\")"
+        ],
+        "radius": [
+          "unit(5, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(10, \"mm\")"
+        ],
+        "label.margin": [
+          "margin(2, 2, 2, 2, \"mm\")",
+          "margin(0, 0, 0, 0, \"mm\")",
+          "margin(6, 6, 6, 6, \"mm\")"
+        ],
+        "label.width": [
+          "unit(40, \"mm\")",
+          "unit(25, \"mm\")"
+        ],
+        "label.minwidth": [
+          "unit(40, \"mm\")",
+          "unit(60, \"mm\")"
+        ],
+        "label.buffer": [
+          "unit(10, \"mm\")",
+          "unit(2, \"mm\")",
+          "unit(20, \"mm\")"
+        ],
+        "con.cap": [
+          "unit(3, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(8, \"mm\")"
+        ],
+        "con.arrow": [
+          "arrow(length = unit(2, \"mm\"))",
+          "arrow(length = unit(3, \"mm\"), type = \"closed\")"
+        ]
+      },
+      "samples": {
+        "label.family": [
+          "serif"
+        ]
+      },
+      "groups": {
+        "Shape": [
+          "expand",
+          "radius",
+          "n",
+          "tol"
+        ],
+        "Label": [
+          "label.margin",
+          "label.width",
+          "label.minwidth",
+          "label.hjust",
+          "label.fontsize",
+          "label.family",
+          "label.lineheight",
+          "label.fontface",
+          "label.fill",
+          "label.colour",
+          "label.buffer"
+        ],
+        "Connector": [
+          "con.colour",
+          "con.size",
+          "con.type",
+          "con.linetype",
+          "con.border",
+          "con.cap",
+          "con.arrow"
+        ]
+      },
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, fill = Species, label = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ],
+      "kinds_regex": {
+        "linetype$": {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ]
+        }
+      },
+      "exclude": [
+        "position"
+      ]
+    },
+    {
+      "name": "geom_mark_circle",
+      "aes": [
+        "linewidth",
+        "linetype",
+        "colour",
+        "alpha",
+        "description"
+      ],
+      "no_map": [
+        "linewidth",
+        "linetype",
+        "alpha"
+      ],
+      "kinds": {
+        "label.hjust": "number",
+        "label.fontsize": "number",
+        "label.lineheight": "number",
+        "label.fill": "colour",
+        "label.colour": "colour",
+        "con.colour": "colour",
+        "con.size": "number",
+        "n": "number",
+        "label.family": "string"
+      },
+      "choices": {
+        "con.type": [
+          "elbow",
+          "straight",
+          "none"
+        ],
+        "con.border": [
+          "one",
+          "none",
+          "all"
+        ],
+        "label.fontface": [
+          "plain",
+          "bold",
+          "italic",
+          "bold.italic"
+        ]
+      },
+      "exprchoices": {
+        "expand": [
+          "unit(5, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(10, \"mm\")"
+        ],
+        "radius": [
+          "unit(5, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(10, \"mm\")"
+        ],
+        "label.margin": [
+          "margin(2, 2, 2, 2, \"mm\")",
+          "margin(0, 0, 0, 0, \"mm\")",
+          "margin(6, 6, 6, 6, \"mm\")"
+        ],
+        "label.width": [
+          "unit(40, \"mm\")",
+          "unit(25, \"mm\")"
+        ],
+        "label.minwidth": [
+          "unit(40, \"mm\")",
+          "unit(60, \"mm\")"
+        ],
+        "label.buffer": [
+          "unit(10, \"mm\")",
+          "unit(2, \"mm\")",
+          "unit(20, \"mm\")"
+        ],
+        "con.cap": [
+          "unit(3, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(8, \"mm\")"
+        ],
+        "con.arrow": [
+          "arrow(length = unit(2, \"mm\"))",
+          "arrow(length = unit(3, \"mm\"), type = \"closed\")"
+        ]
+      },
+      "samples": {
+        "label.family": [
+          "serif"
+        ]
+      },
+      "groups": {
+        "Shape": [
+          "expand",
+          "radius",
+          "n"
+        ],
+        "Label": [
+          "label.margin",
+          "label.width",
+          "label.minwidth",
+          "label.hjust",
+          "label.fontsize",
+          "label.family",
+          "label.lineheight",
+          "label.fontface",
+          "label.fill",
+          "label.colour",
+          "label.buffer"
+        ],
+        "Connector": [
+          "con.colour",
+          "con.size",
+          "con.type",
+          "con.linetype",
+          "con.border",
+          "con.cap",
+          "con.arrow"
+        ]
+      },
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, fill = Species, label = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ],
+      "kinds_regex": {
+        "linetype$": {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ]
+        }
+      },
+      "exclude": [
+        "position"
+      ]
+    },
+    {
+      "name": "geom_mark_hull",
+      "aes": [
+        "linewidth",
+        "linetype",
+        "colour",
+        "alpha",
+        "description"
+      ],
+      "no_map": [
+        "linewidth",
+        "linetype",
+        "alpha"
+      ],
+      "kinds": {
+        "label.hjust": "number",
+        "label.fontsize": "number",
+        "label.lineheight": "number",
+        "label.fill": "colour",
+        "label.colour": "colour",
+        "con.colour": "colour",
+        "con.size": "number",
+        "label.family": "string",
+        "concavity": "number"
+      },
+      "choices": {
+        "con.type": [
+          "elbow",
+          "straight",
+          "none"
+        ],
+        "con.border": [
+          "one",
+          "none",
+          "all"
+        ],
+        "label.fontface": [
+          "plain",
+          "bold",
+          "italic",
+          "bold.italic"
+        ]
+      },
+      "exprchoices": {
+        "expand": [
+          "unit(5, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(10, \"mm\")"
+        ],
+        "radius": [
+          "unit(5, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(2, \"mm\")"
+        ],
+        "label.margin": [
+          "margin(2, 2, 2, 2, \"mm\")",
+          "margin(0, 0, 0, 0, \"mm\")",
+          "margin(6, 6, 6, 6, \"mm\")"
+        ],
+        "label.width": [
+          "unit(40, \"mm\")",
+          "unit(25, \"mm\")"
+        ],
+        "label.minwidth": [
+          "unit(40, \"mm\")",
+          "unit(60, \"mm\")"
+        ],
+        "label.buffer": [
+          "unit(10, \"mm\")",
+          "unit(2, \"mm\")",
+          "unit(20, \"mm\")"
+        ],
+        "con.cap": [
+          "unit(3, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(8, \"mm\")"
+        ],
+        "con.arrow": [
+          "arrow(length = unit(2, \"mm\"))",
+          "arrow(length = unit(3, \"mm\"), type = \"closed\")"
+        ]
+      },
+      "samples": {
+        "label.family": [
+          "serif"
+        ]
+      },
+      "groups": {
+        "Shape": [
+          "expand",
+          "radius",
+          "concavity"
+        ],
+        "Label": [
+          "label.margin",
+          "label.width",
+          "label.minwidth",
+          "label.hjust",
+          "label.fontsize",
+          "label.family",
+          "label.lineheight",
+          "label.fontface",
+          "label.fill",
+          "label.colour",
+          "label.buffer"
+        ],
+        "Connector": [
+          "con.colour",
+          "con.size",
+          "con.type",
+          "con.linetype",
+          "con.border",
+          "con.cap",
+          "con.arrow"
+        ]
+      },
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, fill = Species, label = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ],
+      "kinds_regex": {
+        "linetype$": {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ]
+        }
+      },
+      "exclude": [
+        "position"
+      ]
+    },
+    {
+      "name": "geom_mark_rect",
+      "aes": [
+        "linewidth",
+        "linetype",
+        "colour",
+        "alpha",
+        "description"
+      ],
+      "no_map": [
+        "linewidth",
+        "linetype",
+        "alpha"
+      ],
+      "kinds": {
+        "label.hjust": "number",
+        "label.fontsize": "number",
+        "label.lineheight": "number",
+        "label.fill": "colour",
+        "label.colour": "colour",
+        "con.colour": "colour",
+        "con.size": "number",
+        "label.family": "string"
+      },
+      "choices": {
+        "con.type": [
+          "elbow",
+          "straight",
+          "none"
+        ],
+        "con.border": [
+          "one",
+          "none",
+          "all"
+        ],
+        "label.fontface": [
+          "plain",
+          "bold",
+          "italic",
+          "bold.italic"
+        ]
+      },
+      "exprchoices": {
+        "expand": [
+          "unit(5, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(10, \"mm\")"
+        ],
+        "radius": [
+          "unit(5, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(10, \"mm\")"
+        ],
+        "label.margin": [
+          "margin(2, 2, 2, 2, \"mm\")",
+          "margin(0, 0, 0, 0, \"mm\")",
+          "margin(6, 6, 6, 6, \"mm\")"
+        ],
+        "label.width": [
+          "unit(40, \"mm\")",
+          "unit(25, \"mm\")"
+        ],
+        "label.minwidth": [
+          "unit(40, \"mm\")",
+          "unit(60, \"mm\")"
+        ],
+        "label.buffer": [
+          "unit(10, \"mm\")",
+          "unit(2, \"mm\")",
+          "unit(20, \"mm\")"
+        ],
+        "con.cap": [
+          "unit(3, \"mm\")",
+          "unit(0, \"mm\")",
+          "unit(8, \"mm\")"
+        ],
+        "con.arrow": [
+          "arrow(length = unit(2, \"mm\"))",
+          "arrow(length = unit(3, \"mm\"), type = \"closed\")"
+        ]
+      },
+      "samples": {
+        "label.family": [
+          "serif"
+        ]
+      },
+      "groups": {
+        "Shape": [
+          "expand",
+          "radius"
+        ],
+        "Label": [
+          "label.margin",
+          "label.width",
+          "label.minwidth",
+          "label.hjust",
+          "label.fontsize",
+          "label.family",
+          "label.lineheight",
+          "label.fontface",
+          "label.fill",
+          "label.colour",
+          "label.buffer"
+        ],
+        "Connector": [
+          "con.colour",
+          "con.size",
+          "con.type",
+          "con.linetype",
+          "con.border",
+          "con.cap",
+          "con.arrow"
+        ]
+      },
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, fill = Species, label = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ],
+      "kinds_regex": {
+        "linetype$": {
+          "kind": "choice",
+          "choices": [
+            "solid",
+            "dashed",
+            "dotted",
+            "dotdash",
+            "longdash",
+            "twodash"
+          ]
+        }
+      },
+      "exclude": [
+        "position"
+      ]
+    },
+    {
+      "name": "geom_circle",
+      "aes_exclude": [
+        "fill"
+      ],
+      "preamble": [
+        "library(ggforce)",
+        "",
+        "circles <- data.frame(",
+        "  x0 = c(0, 1.5, 3), y0 = c(0, 0.5, 0), r = c(1, 0.8, 1.2),",
+        "  group = c(\"a\", \"b\", \"c\")",
+        ")"
+      ],
+      "kinds": {
+        "n": "number"
+      },
+      "exprchoices": {
+        "expand": [
+          "unit(2, \"mm\")",
+          "unit(0, \"mm\")"
+        ],
+        "radius": [
+          "unit(2, \"mm\")",
+          "unit(0, \"mm\")"
+        ]
+      },
+      "plot": [
+        "ggplot(circles, aes(x0 = x0, y0 = y0, r = r, fill = group))",
+        "$fn",
+        "coord_fixed()",
+        "theme_bw()"
+      ],
+      "exclude": [
+        "position"
+      ],
+      "dataset": "data.frame(x0 = 0, y0 = 0, r = 1, group = \"a\")"
+    },
+    {
+      "name": "geom_arc_bar",
+      "aes_exclude": [
+        "fill"
+      ],
+      "preamble": [
+        "library(ggforce)",
+        "",
+        "slices <- data.frame(",
+        "  start = c(0, 1.2, 2.9, 4.4), end = c(1.2, 2.9, 4.4, 2 * pi),",
+        "  part = c(\"a\", \"b\", \"c\", \"d\")",
+        ")"
+      ],
+      "kinds": {
+        "n": "number"
+      },
+      "exprchoices": {
+        "expand": [
+          "unit(2, \"mm\")",
+          "unit(0, \"mm\")"
+        ],
+        "radius": [
+          "unit(2, \"mm\")",
+          "unit(0, \"mm\")"
+        ]
+      },
+      "plot": [
+        "ggplot(slices, aes(x0 = 0, y0 = 0, r0 = 0.5, r = 1, start = start, end = end, fill = part))",
+        "$fn",
+        "coord_fixed()",
+        "theme_bw()"
+      ],
+      "exclude": [
+        "position"
+      ],
+      "dataset": "data.frame(start = 0, end = 1, part = \"a\")"
+    },
+    {
+      "name": "geom_bspline",
+      "preamble": [
+        "library(ggforce)",
+        "",
+        "pts <- data.frame(x = 1:6, y = c(1, 3, 1, 3, 1, 3))"
+      ],
+      "kinds": {
+        "n": "number"
+      },
+      "choices": {
+        "type": [
+          "clamped",
+          "open",
+          "closed"
+        ],
+        "lineend": [
+          "butt",
+          "round",
+          "square"
+        ]
+      },
+      "exprchoices": {
+        "arrow": [
+          "arrow(length = unit(0.3, \"cm\"))",
+          "arrow(type = \"closed\")"
+        ]
+      },
+      "plot": [
+        "ggplot(pts, aes(x, y))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ],
+      "exclude": [
+        "position"
+      ],
+      "dataset": "data.frame(x = 1, y = 1)"
+    },
+    {
+      "name": "geom_ellipse",
+      "aes_exclude": [
+        "fill"
+      ],
+      "exclude": [
+        "position"
+      ],
+      "dataset": "data.frame(x0 = 0, y0 = 0, a = 1, b = 1, angle = 0, group = \"a\")",
+      "preamble": [
+        "library(ggforce)",
+        "",
+        "ellipses <- data.frame(",
+        "  x0 = c(0, 2.5), y0 = c(0, 0.5), a = c(2, 1), b = c(1, 1.5),",
+        "  angle = c(0, pi / 4), group = c(\"a\", \"b\")",
+        ")"
+      ],
+      "kinds": {
+        "n": "number"
+      },
+      "plot": [
+        "ggplot(ellipses, aes(x0 = x0, y0 = y0, a = a, b = b, angle = angle, fill = group))",
+        "$fn",
+        "coord_fixed()",
+        "theme_bw()"
+      ]
+    },
+    {
+      "name": "geom_sina",
+      "dataset": "mpg",
+      "extra": [
+        {
+          "name": "scale",
+          "kind": "choice",
+          "choices": [
+            "area",
+            "count",
+            "width"
+          ]
+        },
+        {
+          "name": "method",
+          "kind": "choice",
+          "choices": [
+            "density",
+            "counts"
+          ]
+        },
+        {
+          "name": "maxwidth",
+          "kind": "number"
+        },
+        {
+          "name": "adjust",
+          "kind": "number"
+        },
+        {
+          "name": "bin_limit",
+          "kind": "number"
+        },
+        {
+          "name": "seed",
+          "kind": "number"
+        },
+        {
+          "name": "jitter_y",
+          "kind": "logical"
+        }
+      ],
+      "groups": {
+        "Spread": [
+          "scale",
+          "method",
+          "maxwidth",
+          "adjust",
+          "bin_limit",
+          "seed",
+          "jitter_y"
+        ]
+      },
+      "plot": [
+        "ggplot(mpg, aes(class, hwy))",
+        "$fn",
+        "theme_bw()"
+      ],
+      "exclude": [
+        "position"
+      ]
+    },
+    {
+      "name": "facet_zoom",
+      "kinds": {
+        "x": "expr",
+        "y": "expr",
+        "xy": "expr",
+        "zoom.data": "expr",
+        "xlim": "pair",
+        "ylim": "pair",
+        "split": "logical",
+        "horizontal": "logical",
+        "zoom.size": "number",
+        "show.area": "logical",
+        "shrink": "logical"
+      },
+      "samples": {
+        "x": [
+          "Species == \"setosa\""
+        ],
+        "y": [
+          "Petal.Width > 1"
+        ],
+        "xy": [
+          "Species != \"virginica\""
+        ],
+        "zoom.data": [
+          "ifelse(Species == \"setosa\", NA, FALSE)"
+        ]
+      },
+      "initial": {
+        "x": {
+          "value": "Species == \"versicolor\""
+        }
+      },
+      "all_skip": [
+        "xy",
+        "zoom.data",
+        "y",
+        "xlim",
+        "ylim"
+      ],
+      "plot": [
+        "ggplot(iris, aes(Petal.Length, Petal.Width, colour = Species))",
+        "geom_point()",
+        "$fn",
+        "theme_bw()"
+      ]
+    }
+  ],
+  "plot": [
+    "ggplot(iris, aes(Petal.Length, Petal.Width))",
+    "geom_point()",
+    "theme_bw()"
+  ],
+  "text_aes": [
+    "label",
+    "description"
+  ]
+}
