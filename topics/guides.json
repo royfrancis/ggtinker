@@ -18,7 +18,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string or expression indicating a title of guide. If ‘NULL’, the title is not shown. By default (‘waiver()’), the name of the scale object or the name specified in ‘labs()’ is used for the title."
         },
         {
           "kind": "exprchoice",
@@ -32,7 +33,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘theme’ object to style the guide individually or differently from the plot's theme settings. The ‘theme’ argument in the guide partially overrides, and is combined with, the plot's theme. Arguments that apply to a single legend are respected, most of which have the ‘legend’-prefix. Arguments that apply to combined legends (the legend box) are ignored, including ‘legend.position’, legend.justification.*, ‘legend.location’ and legend.box.*."
         },
         {
           "kind": "choice",
@@ -48,7 +50,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating where the legend should be placed relative to the plot panels. One of \"top\", \"right\", \"bottom\", \"left\", or \"inside\"."
         },
         {
           "kind": "choice",
@@ -61,7 +64,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating the direction of the guide. One of \"horizontal\" or \"vertical\"."
         },
         {
           "kind": "exprchoice",
@@ -75,7 +79,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A list specifying aesthetic parameters of legend key. See details and examples."
         },
         {
           "kind": "number",
@@ -87,7 +92,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The desired number of rows and column of legends respectively."
         },
         {
           "kind": "number",
@@ -99,7 +105,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The desired number of rows and column of legends respectively."
         },
         {
           "kind": "logical",
@@ -108,7 +115,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. If ‘TRUE’ the order of legends is reversed."
         },
         {
           "kind": "number",
@@ -117,7 +125,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positive integer less than 99 that specifies the order of this guide among multiple guides. This controls the order in which multiple guides are displayed, not the contents of the guide itself. If 0 (default), the order is determined by a secret algorithm."
         }
       ],
       "plot": [
@@ -141,7 +150,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string or expression indicating a title of guide. If ‘NULL’, the title is not shown. By default (‘waiver()’), the name of the scale object or the name specified in ‘labs()’ is used for the title."
         },
         {
           "kind": "exprchoice",
@@ -155,7 +165,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘theme’ object to style the guide individually or differently from the plot's theme settings. The ‘theme’ argument in the guide partially overrides, and is combined with, the plot's theme. Arguments that apply to a single legend are respected, most of which have the ‘legend’-prefix. Arguments that apply to combined legends (the legend box) are ignored, including ‘legend.position’, legend.justification.*, ‘legend.location’ and legend.box.*."
         },
         {
           "kind": "number",
@@ -164,7 +175,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A numeric specifying the number of bins for drawing the colourbar. A smoother colourbar results from a larger value."
         },
         {
           "kind": "choice",
@@ -178,7 +190,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string indicating a method to display the colourbar. Can be one of the following: • ‘\"raster\"’ to display as a bitmap image."
         },
         {
           "kind": "number",
@@ -187,7 +200,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A numeric between 0 and 1 setting the colour transparency of the bar. Use ‘NA’ to preserve the alpha encoded in the colour itself (default)."
         },
         {
           "kind": "logical",
@@ -196,7 +210,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A logical specifying if the upper limit tick marks should be visible."
         },
         {
           "kind": "logical",
@@ -205,7 +220,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A logical specifying if the lower limit tick marks should be visible."
         },
         {
           "kind": "number",
@@ -214,7 +230,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Overrules the theme settings to automatically apply appropriate ‘hjust’ and ‘vjust’ for angled legend text. Can be a single number representing the text angle in degrees, or ‘NULL’ to not overrule the settings (default)."
         },
         {
           "kind": "choice",
@@ -230,7 +247,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating where the legend should be placed relative to the plot panels. One of \"top\", \"right\", \"bottom\", \"left\", or \"inside\"."
         },
         {
           "kind": "choice",
@@ -243,7 +261,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating the direction of the guide. One of \"horizontal\" or \"vertical.\""
         },
         {
           "kind": "logical",
@@ -252,7 +271,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. If ‘TRUE’ the colourbar is reversed. By default, the highest value is on the top and the lowest value is on the bottom"
         },
         {
           "kind": "number",
@@ -261,7 +281,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positive integer less than 99 that specifies the order of this guide among multiple guides. This controls the order in which multiple guides are displayed, not the contents of the guide itself. If 0 (default), the order is determined by a secret algorithm."
         }
       ],
       "plot": [
@@ -285,7 +306,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string or expression indicating a title of guide. If ‘NULL’, the title is not shown. By default (‘waiver()’), the name of the scale object or the name specified in ‘labs()’ is used for the title."
         },
         {
           "kind": "exprchoice",
@@ -299,7 +321,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘theme’ object to style the guide individually or differently from the plot's theme settings. The ‘theme’ argument in the guide partially overrides, and is combined with, the plot's theme. Arguments that apply to a single legend are respected, most of which have the ‘legend’-prefix. Arguments that apply to combined legends (the legend box) are ignored, including ‘legend.position’, legend.justification.*, ‘legend.location’ and legend.box.*."
         },
         {
           "kind": "number",
@@ -308,7 +331,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A numeric between 0 and 1 setting the colour transparency of the bar. Use ‘NA’ to preserve the alpha encoded in the colour itself (default)."
         },
         {
           "kind": "number",
@@ -317,7 +341,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Overrules the theme settings to automatically apply appropriate ‘hjust’ and ‘vjust’ for angled legend text. Can be a single number representing the text angle in degrees, or ‘NULL’ to not overrule the settings (default)."
         },
         {
           "kind": "logical",
@@ -326,7 +351,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should the rendered size of the bins be equal, or should they be proportional to their length in the data space? Defaults to ‘TRUE’"
         },
         {
           "kind": "logical",
@@ -335,7 +361,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Logical. Should the limits of the scale be shown with labels and ticks. Default is ‘NULL’ meaning it will take the value from the scale. This argument is ignored if ‘labels’ is given as a vector of values. If one or both of the limits is also given in ‘breaks’ it will be shown irrespective of the value of ‘show.limits’."
         },
         {
           "kind": "choice",
@@ -348,7 +375,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating the direction of the guide. One of \"horizontal\" or \"vertical.\""
         },
         {
           "kind": "choice",
@@ -364,7 +392,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating where the legend should be placed relative to the plot panels. One of \"top\", \"right\", \"bottom\", \"left\", or \"inside\"."
         },
         {
           "kind": "logical",
@@ -373,7 +402,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. If ‘TRUE’ the colourbar is reversed. By default, the highest value is on the top and the lowest value is on the bottom"
         },
         {
           "kind": "number",
@@ -382,7 +412,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positive integer less than 99 that specifies the order of this guide among multiple guides. This controls the order in which multiple guides are displayed, not the contents of the guide itself. If 0 (default), the order is determined by a secret algorithm."
         }
       ],
       "plot": [
@@ -407,7 +438,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string or expression indicating a title of guide. If ‘NULL’, the title is not shown. By default (‘waiver()’), the name of the scale object or the name specified in ‘labs()’ is used for the title."
         },
         {
           "kind": "exprchoice",
@@ -421,7 +453,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘theme’ object to style the guide individually or differently from the plot's theme settings. The ‘theme’ argument in the guide partially overrides, and is combined with, the plot's theme. Arguments that apply to a single legend are respected, most of which have the ‘legend’-prefix. Arguments that apply to combined legends (the legend box) are ignored, including ‘legend.position’, legend.justification.*, ‘legend.location’ and legend.box.*."
         },
         {
           "kind": "number",
@@ -430,7 +463,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Overrules the theme settings to automatically apply appropriate ‘hjust’ and ‘vjust’ for angled legend text. Can be a single number representing the text angle in degrees, or ‘NULL’ to not overrule the settings (default)."
         },
         {
           "kind": "choice",
@@ -446,7 +480,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating where the legend should be placed relative to the plot panels. One of \"top\", \"right\", \"bottom\", \"left\", or \"inside\"."
         },
         {
           "kind": "choice",
@@ -459,7 +494,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating the direction of the guide. One of \"horizontal\" or \"vertical\"."
         },
         {
           "kind": "exprchoice",
@@ -472,7 +508,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A list specifying aesthetic parameters of legend key. See details and examples."
         },
         {
           "kind": "logical",
@@ -481,7 +518,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. If ‘TRUE’ the order of legends is reversed."
         },
         {
           "kind": "number",
@@ -490,7 +528,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positive integer less than 99 that specifies the order of this guide among multiple guides. This controls the order in which multiple guides are displayed, not the contents of the guide itself. If 0 (default), the order is determined by a secret algorithm."
         },
         {
           "kind": "logical",
@@ -499,7 +538,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Logical. Should the limits of the scale be shown with labels and ticks. Default is ‘NULL’ meaning it will take the value from the scale. This argument is ignored if ‘labels’ is given as a vector of values. If one or both of the limits is also given in ‘breaks’ it will be shown irrespective of the value of ‘show.limits’."
         }
       ],
       "plot": [
@@ -524,7 +564,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string or expression indicating a title of guide. If ‘NULL’, the title is not shown. By default (‘waiver()’), the name of the scale object or the name specified in ‘labs()’ is used for the title."
         },
         {
           "kind": "exprchoice",
@@ -538,7 +579,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘theme’ object to style the guide individually or differently from the plot's theme settings. The ‘theme’ argument in the guide partially overrides, and is combined with, the plot's theme."
         },
         {
           "kind": "logical",
@@ -547,7 +589,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "silently remove overlapping labels, (recursively) prioritizing the first, last, and middle labels."
         },
         {
           "kind": "number",
@@ -556,7 +599,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Compared to setting the angle in ‘theme()’ / ‘element_text()’, this also uses some heuristics to automatically pick the ‘hjust’ and ‘vjust’ that you probably want. Can be one of the following: • ‘NULL’ to take the angles and ‘hjust’/‘vjust’ directly from the theme."
         },
         {
           "kind": "number",
@@ -565,7 +609,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of rows (for vertical axes) or columns (for horizontal axes) that should be used to render the labels. This is useful for displaying labels that would otherwise overlap."
         },
         {
           "kind": "logical",
@@ -574,7 +619,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Whether to draw the minor ticks (‘TRUE’) or not draw minor ticks (‘FALSE’, default)."
         },
         {
           "kind": "choice",
@@ -589,7 +635,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘character’ to cut the axis line back to the last breaks. Can be ‘\"none\"’ (default) to draw the axis line along the whole panel, or ‘\"upper\"’ and ‘\"lower\"’ to draw the axis to the upper or lower break, or ‘\"both\"’ to only draw the line in between the most extreme breaks. ‘TRUE’ and ‘FALSE’ are shorthand for ‘\"both\"’ and ‘\"none\"’ respectively."
         },
         {
           "kind": "number",
@@ -598,7 +645,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A positive ‘integer’ of length 1 that specifies the order of this guide among multiple guides. This controls in which order guides are merged if there are multiple guides for the same position. If 0 (default), the order is determined by a secret algorithm."
         },
         {
           "kind": "choice",
@@ -611,7 +659,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Where this guide should be drawn: one of top, bottom, left, or right."
         }
       ],
       "plot": [
@@ -632,7 +681,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘grid::unit()’ object or ‘rel()’ object setting the (relative) length of the long, middle and short ticks. Numeric values are interpreted as ‘rel()’ objects. The ‘rel()’ values are used to multiply values of the ‘axis.ticks.length’ theme setting."
         },
         {
           "kind": "number",
@@ -641,7 +691,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘grid::unit()’ object or ‘rel()’ object setting the (relative) length of the long, middle and short ticks. Numeric values are interpreted as ‘rel()’ objects. The ‘rel()’ values are used to multiply values of the ‘axis.ticks.length’ theme setting."
         },
         {
           "kind": "number",
@@ -650,7 +701,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘grid::unit()’ object or ‘rel()’ object setting the (relative) length of the long, middle and short ticks. Numeric values are interpreted as ‘rel()’ objects. The ‘rel()’ values are used to multiply values of the ‘axis.ticks.length’ theme setting."
         },
         {
           "kind": "number",
@@ -659,7 +711,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Base of logarithm used to transform data manually. The default, ‘NULL’, will use the scale transformation to calculate positions. Only set ‘prescale.base’ if the data has already been log-transformed. When using a log-transform in the position scale or in ‘coord_transform()’, keep the default ‘NULL’ argument."
         },
         {
           "kind": "number",
@@ -668,7 +721,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "When the scale limits include 0 or negative numbers, what should be the smallest absolute value that is marked with a tick? If ‘NULL’ (default), will be the smallest of 0.1 or 0.1 times the absolute scale maximum."
         },
         {
           "kind": "exprchoice",
@@ -681,7 +735,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A theme element for customising the display of the shortest ticks. Must be a line or blank element, and it inherits from the ‘axis.minor.ticks’ setting for the relevant position."
         },
         {
           "kind": "logical",
@@ -690,7 +745,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Whether the ticks should cover the range after scale expansion (‘TRUE’, default), or be restricted to the scale limits (‘FALSE’)."
         },
         {
           "kind": "choice",
@@ -705,7 +761,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘character’ to cut the axis line back to the last breaks. Can be ‘\"none\"’ (default) to draw the axis line along the whole panel, or ‘\"upper\"’ and ‘\"lower\"’ to draw the axis to the upper or lower break, or ‘\"both\"’ to only draw the line in between the most extreme breaks. ‘TRUE’ and ‘FALSE’ are shorthand for ‘\"both\"’ and ‘\"none\"’ respectively."
         },
         {
           "kind": "exprchoice",
@@ -719,7 +776,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘theme’ object to style the guide individually or differently from the plot's theme settings. The ‘theme’ argument in the guide partially overrides, and is combined with, the plot's theme."
         }
       ],
       "plot": [
@@ -744,7 +802,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string or expression indicating a title of guide. If ‘NULL’, the title is not shown. By default (‘waiver()’), the name of the scale object or the name specified in ‘labs()’ is used for the title."
         },
         {
           "kind": "exprchoice",
@@ -758,7 +817,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘theme’ object to style the guide individually or differently from the plot's theme settings. The ‘theme’ argument in the guide partially overrides, and is combined with, the plot's theme."
         },
         {
           "kind": "number",
@@ -767,7 +827,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Compared to setting the angle in ‘theme()’ / ‘element_text()’, this also uses some heuristics to automatically pick the ‘hjust’ and ‘vjust’ that you probably want. Can be one of the following: • ‘NULL’ to take the angles and ‘hjust’/‘vjust’ directly from the theme."
         },
         {
           "kind": "logical",
@@ -776,7 +837,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Whether to draw the minor ticks (‘TRUE’) or not draw minor ticks (‘FALSE’, default)."
         },
         {
           "kind": "choice",
@@ -791,7 +853,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘character’ to cut the axis line back to the last breaks. Can be ‘\"none\"’ (default) to draw the axis line along the whole panel, or ‘\"upper\"’ and ‘\"lower\"’ to draw the axis to the upper or lower break, or ‘\"both\"’ to only draw the line in between the most extreme breaks. ‘TRUE’ and ‘FALSE’ are shorthand for ‘\"both\"’ and ‘\"none\"’ respectively."
         },
         {
           "kind": "number",
@@ -800,7 +863,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A positive ‘integer’ of length 1 that specifies the order of this guide among multiple guides. This controls in which order guides are merged if there are multiple guides for the same position. If 0 (default), the order is determined by a secret algorithm."
         },
         {
           "kind": "choice",
@@ -813,7 +877,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Where this guide should be drawn: one of top, bottom, left, or right."
         }
       ],
       "plot": [

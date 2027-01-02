@@ -105,6 +105,21 @@ test("one row per theme() argument, grouped into accordions", () => {
   assert.strictEqual(doc.querySelectorAll("details.gt-group[open]").length, 1);
 });
 
+test("accordion groups stay open independently and preserve their state through search", () => {
+  const [setup, base, axis] = doc.querySelectorAll("details.gt-group");
+  assert(!doc.querySelector("details.gt-group[name]"));
+  base.querySelector("summary").click();
+  axis.querySelector("summary").click();
+  assert(setup.open && base.open && axis.open);
+  const search = doc.querySelector(".gt-search");
+  for (const value of ["legend", ""]) {
+    search.value = value;
+    search.dispatchEvent(new dom.window.Event("input", { bubbles: true }));
+  }
+  assert(setup.open && base.open && axis.open);
+  assert.match(row("axis.text").querySelector(".gt-arg-help").textContent, /tick labels/);
+});
+
 test("typing in a field fires no viewof input event until commit", () => {
   const before = events;
   fieldIn("axis.text", "size").dispatchEvent(new dom.window.Event("input", { bubbles: true }));

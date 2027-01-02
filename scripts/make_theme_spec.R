@@ -6,9 +6,11 @@ suppressMessages({
   library(ggplot2)
   library(jsonlite)
 })
+source("scripts/argument_help.R")
 
 et <- get_element_tree()
 args <- setdiff(names(formals(theme)), c("...", "complete", "validate"))
+doc <- rd_help("theme")
 
 class_of <- function(x) {
   cl <- x$class
@@ -103,6 +105,8 @@ spec <- lapply(args, function(name) {
     inherits = as.list(as.character(el$inherit)),
     rel = grepl("rel", cls)
   )
+  out$help <- doc$arguments[[name]]
+  if (is.null(out$help) && nzchar(out$desc)) out$help <- out$desc
   if (kind == "choice") out$choices <- as.list(choices[[name]])
   if (kind == "justification") out$choices <- as.list(justification[[name]])
   out

@@ -19,7 +19,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -36,7 +37,8 @@
           "group": "Name and labels",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "kind": "exprchoice",
@@ -50,7 +52,8 @@
           "group": "Breaks",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "exprchoice",
@@ -63,7 +66,8 @@
           "group": "Breaks",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no minor breaks"
         },
         {
           "kind": "number",
@@ -75,7 +79,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An integer guiding the number of major breaks. The algorithm may choose a slightly different number to ensure nice break labels. Will only have an effect if ‘breaks = waiver()’. Use ‘NULL’ to use the default number of breaks given by the transformation."
         },
         {
           "kind": "pair",
@@ -87,7 +92,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "kind": "exprchoice",
@@ -103,7 +109,8 @@
           "group": "Limits and expansion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "kind": "exprchoice",
@@ -117,7 +124,8 @@
           "group": "Limits and expansion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "kind": "exprchoice",
@@ -130,7 +138,8 @@
           "group": "Limits and expansion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Missing values will be replaced with this value."
         },
         {
           "kind": "choice",
@@ -149,7 +158,8 @@
           "group": "Transform",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         },
         {
           "kind": "choice",
@@ -162,7 +172,8 @@
           "group": "Axis",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "kind": "choice",
@@ -175,7 +186,8 @@
           "group": "Axis",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         },
         {
           "kind": "exprchoice",
@@ -189,7 +201,8 @@
           "group": "Axis",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘sec_axis()’ is used to specify a secondary axis."
         }
       ],
       "category": "Position scales",
@@ -225,7 +238,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -242,7 +256,8 @@
           "group": "Name and labels",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "kind": "exprchoice",
@@ -256,7 +271,8 @@
           "group": "Breaks",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "exprchoice",
@@ -269,7 +285,8 @@
           "group": "Breaks",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no minor breaks"
         },
         {
           "kind": "number",
@@ -281,7 +298,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An integer guiding the number of major breaks. The algorithm may choose a slightly different number to ensure nice break labels. Will only have an effect if ‘breaks = waiver()’. Use ‘NULL’ to use the default number of breaks given by the transformation."
         },
         {
           "kind": "pair",
@@ -293,7 +311,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "kind": "exprchoice",
@@ -309,7 +328,8 @@
           "group": "Limits and expansion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "kind": "exprchoice",
@@ -323,7 +343,8 @@
           "group": "Limits and expansion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "kind": "exprchoice",
@@ -336,7 +357,8 @@
           "group": "Limits and expansion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Missing values will be replaced with this value."
         },
         {
           "kind": "choice",
@@ -355,7 +377,8 @@
           "group": "Transform",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         },
         {
           "kind": "choice",
@@ -368,7 +391,8 @@
           "group": "Axis",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "kind": "choice",
@@ -381,7 +405,8 @@
           "group": "Axis",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         },
         {
           "kind": "exprchoice",
@@ -395,7 +420,8 @@
           "group": "Axis",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘sec_axis()’ is used to specify a secondary axis."
         }
       ],
       "category": "Position scales"
@@ -413,7 +439,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "breaks",
@@ -425,7 +452,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -441,7 +469,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -452,7 +481,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "expand",
@@ -467,7 +497,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "name": "oob",
@@ -480,7 +511,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "name": "sec.axis",
@@ -493,7 +525,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘sec_axis()’ is used to specify a secondary axis."
         },
         {
           "name": "guide",
@@ -505,7 +538,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "name": "position",
@@ -517,7 +551,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         }
       ],
       "category": "Position scales"
@@ -535,7 +570,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "breaks",
@@ -547,7 +583,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -563,7 +600,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -574,7 +612,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "expand",
@@ -589,7 +628,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "name": "oob",
@@ -602,7 +642,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "name": "sec.axis",
@@ -615,7 +656,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘sec_axis()’ is used to specify a secondary axis."
         },
         {
           "name": "guide",
@@ -627,7 +669,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "name": "position",
@@ -639,7 +682,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         }
       ],
       "category": "Position scales"
@@ -657,7 +701,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "breaks",
@@ -669,7 +714,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -685,7 +731,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -696,7 +743,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "expand",
@@ -711,7 +759,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "name": "oob",
@@ -724,7 +773,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "name": "sec.axis",
@@ -737,7 +787,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘sec_axis()’ is used to specify a secondary axis."
         },
         {
           "name": "guide",
@@ -749,7 +800,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "name": "position",
@@ -761,7 +813,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         }
       ],
       "category": "Position scales"
@@ -779,7 +832,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "breaks",
@@ -791,7 +845,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -807,7 +862,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -818,7 +874,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "expand",
@@ -833,7 +890,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "name": "oob",
@@ -846,7 +904,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "name": "sec.axis",
@@ -859,7 +918,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘sec_axis()’ is used to specify a secondary axis."
         },
         {
           "name": "guide",
@@ -871,7 +931,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "name": "position",
@@ -883,7 +944,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         }
       ],
       "category": "Position scales"
@@ -901,7 +963,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "breaks",
@@ -913,7 +976,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -929,7 +993,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -940,7 +1005,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "expand",
@@ -955,7 +1021,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "name": "oob",
@@ -968,7 +1035,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "name": "sec.axis",
@@ -981,7 +1049,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘sec_axis()’ is used to specify a secondary axis."
         },
         {
           "name": "guide",
@@ -993,7 +1062,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "name": "position",
@@ -1005,7 +1075,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         }
       ],
       "category": "Position scales"
@@ -1023,7 +1094,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "breaks",
@@ -1035,7 +1107,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -1051,7 +1124,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -1062,7 +1136,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "expand",
@@ -1077,7 +1152,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "name": "oob",
@@ -1090,7 +1166,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "name": "sec.axis",
@@ -1103,7 +1180,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘sec_axis()’ is used to specify a secondary axis."
         },
         {
           "name": "guide",
@@ -1115,7 +1193,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "name": "position",
@@ -1127,7 +1206,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         }
       ],
       "category": "Position scales"
@@ -1146,7 +1226,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -1159,7 +1240,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "choice",
@@ -1173,7 +1255,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string giving the distance between breaks like \"2 weeks\", or \"10 years\". If both ‘breaks’ and ‘date_breaks’ are specified, ‘date_breaks’ wins. Valid specifications are 'sec', 'min', 'hour', 'day', 'week', 'month' or 'year', optionally followed by 's'."
         },
         {
           "kind": "exprchoice",
@@ -1186,7 +1269,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "kind": "choice",
@@ -1200,7 +1284,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string giving the formatting specification for the labels. Codes are defined in ‘strftime()’. If both ‘labels’ and ‘date_labels’ are specified, ‘date_labels’ wins."
         },
         {
           "kind": "exprchoice",
@@ -1213,7 +1298,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "choice",
@@ -1226,7 +1312,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string giving the distance between minor breaks like \"2 weeks\", or \"10 years\". If both ‘minor_breaks’ and ‘date_minor_breaks’ are specified, ‘date_minor_breaks’ wins. Valid specifications are 'sec', 'min', 'hour', 'day', 'week', 'month' or 'year', optionally followed by 's'."
         },
         {
           "kind": "exprchoice",
@@ -1239,7 +1326,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "kind": "exprchoice",
@@ -1255,7 +1343,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "kind": "exprchoice",
@@ -1269,7 +1358,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "kind": "choice",
@@ -1282,7 +1372,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "kind": "choice",
@@ -1295,7 +1386,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         },
         {
           "kind": "exprchoice",
@@ -1308,7 +1400,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘sec_axis()’ is used to specify a secondary axis."
         }
       ],
       "category": "Position scales",
@@ -1333,7 +1426,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "number",
@@ -1345,7 +1439,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of break points to create if breaks are not given directly."
         },
         {
           "kind": "logical",
@@ -1354,7 +1449,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Logical. Should breaks be attempted placed at nice values instead of exactly evenly spaced between the limits. If ‘TRUE’ (default) the scale will ask the transformation object to create breaks, and this may result in a different number of breaks than requested. Ignored if breaks are given explicitly."
         },
         {
           "kind": "exprchoice",
@@ -1367,7 +1463,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "exprchoice",
@@ -1384,7 +1481,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "kind": "pair",
@@ -1396,7 +1494,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "kind": "exprchoice",
@@ -1412,7 +1511,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "kind": "exprchoice",
@@ -1426,7 +1526,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • Function that handles limits outside of the scale limits (out of bounds). Also accepts rlang lambda function notation."
         },
         {
           "kind": "exprchoice",
@@ -1439,7 +1540,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Missing values will be replaced with this value."
         },
         {
           "kind": "logical",
@@ -1448,7 +1550,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should the intervals be closed on the right (‘TRUE’, default) or should the intervals be closed on the left (‘FALSE’)? 'Closed on the right' means that values at break positions are part of the lower bin (open on the left), whereas they are part of the upper bin when intervals are closed on the left (open on the right)."
         },
         {
           "kind": "logical",
@@ -1457,7 +1560,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "should the limits of the scale appear as ticks"
         },
         {
           "kind": "choice",
@@ -1476,7 +1580,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         },
         {
           "kind": "choice",
@@ -1489,7 +1594,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "kind": "choice",
@@ -1502,7 +1608,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         }
       ],
       "category": "Position scales"
@@ -1521,7 +1628,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -1537,7 +1645,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "kind": "choice",
@@ -1550,7 +1659,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "kind": "choice",
@@ -1563,7 +1673,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         },
         {
           "kind": "exprchoice",
@@ -1576,7 +1687,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘dup_axis()’ is used to specify a secondary axis."
         },
         {
           "kind": "pair",
@@ -1585,7 +1697,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "breaks",
@@ -1598,7 +1711,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "limits",
@@ -1611,7 +1725,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale values"
         },
         {
           "name": "labels",
@@ -1624,7 +1739,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "na.translate",
@@ -1632,7 +1748,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Unlike continuous scales, discrete scales can easily show missing values, and do so by default. If you want to remove missing values from a discrete scale, specify ‘na.translate = FALSE’."
         }
       ],
       "category": "Discrete position scales",
@@ -1657,7 +1774,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -1673,7 +1791,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, a vector of range expansion constants used to add some padding around the data to ensure that they are placed some distance away from the axes. Use the convenience function ‘expansion()’ to generate the values for the ‘expand’ argument. The defaults are to expand the scale by 5% on each side for continuous variables, and by 0.6 units on each side for discrete variables."
         },
         {
           "kind": "choice",
@@ -1686,7 +1805,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "kind": "choice",
@@ -1699,7 +1819,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For position scales, The position of the axis. ‘left’ or ‘right’ for y axes, ‘top’ or ‘bottom’ for x axes."
         },
         {
           "kind": "exprchoice",
@@ -1712,7 +1833,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "‘dup_axis()’ is used to specify a secondary axis."
         },
         {
           "kind": "pair",
@@ -1721,7 +1843,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "breaks",
@@ -1734,7 +1857,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "limits",
@@ -1747,7 +1871,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale values"
         },
         {
           "name": "labels",
@@ -1760,7 +1885,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "na.translate",
@@ -1768,7 +1894,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Unlike continuous scales, discrete scales can easily show missing values, and do so by default. If you want to remove missing values from a discrete scale, specify ‘na.translate = FALSE’."
         }
       ],
       "category": "Discrete position scales",
@@ -1793,7 +1920,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "colour",
@@ -1802,7 +1930,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colours for low and high ends of the gradient."
         },
         {
           "kind": "colour",
@@ -1811,7 +1940,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colours for low and high ends of the gradient."
         },
         {
           "kind": "exprchoice",
@@ -1825,7 +1955,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour to use for missing values"
         },
         {
           "kind": "choice",
@@ -1840,7 +1971,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Type of legend. Use ‘\"colourbar\"’ for continuous colour bar, or ‘\"legend\"’ for discrete colour legend."
         },
         {
           "name": "breaks",
@@ -1853,7 +1985,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -1869,7 +2002,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -1880,7 +2014,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "n.breaks",
@@ -1891,7 +2026,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An integer guiding the number of major breaks. The algorithm may choose a slightly different number to ensure nice break labels. Will only have an effect if ‘breaks = waiver()’. Use ‘NULL’ to use the default number of breaks given by the transformation."
         },
         {
           "name": "transform",
@@ -1909,7 +2045,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         }
       ],
       "category": "Colour scales: continuous",
@@ -1934,7 +2071,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "colour",
@@ -1943,7 +2081,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colours for low and high ends of the gradient."
         },
         {
           "kind": "colour",
@@ -1952,7 +2091,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for mid point"
         },
         {
           "kind": "colour",
@@ -1961,7 +2101,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colours for low and high ends of the gradient."
         },
         {
           "kind": "number",
@@ -1970,7 +2111,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The midpoint (in data value) of the diverging scale. Defaults to 0."
         },
         {
           "kind": "exprchoice",
@@ -1984,7 +2126,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour to use for missing values"
         },
         {
           "kind": "string",
@@ -1996,7 +2139,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         },
         {
           "kind": "choice",
@@ -2011,7 +2155,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Type of legend. Use ‘\"colourbar\"’ for continuous colour bar, or ‘\"legend\"’ for discrete colour legend."
         },
         {
           "name": "breaks",
@@ -2024,7 +2169,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -2040,7 +2186,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -2051,7 +2198,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "n.breaks",
@@ -2062,7 +2210,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An integer guiding the number of major breaks. The algorithm may choose a slightly different number to ensure nice break labels. Will only have an effect if ‘breaks = waiver()’. Use ‘NULL’ to use the default number of breaks given by the transformation."
         }
       ],
       "category": "Colour scales: continuous",
@@ -2087,7 +2236,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -2105,7 +2255,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Vector of colours to use for n-colour gradient."
         },
         {
           "kind": "exprchoice",
@@ -2118,7 +2269,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "if colours should not be evenly positioned along the gradient this vector gives the position (between 0 and 1) for each colour in the ‘colours’ vector. See ‘rescale()’ for a convenience function to map an arbitrary range to between 0 and 1."
         },
         {
           "kind": "exprchoice",
@@ -2132,7 +2284,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour to use for missing values"
         },
         {
           "kind": "choice",
@@ -2147,7 +2300,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Type of legend. Use ‘\"colourbar\"’ for continuous colour bar, or ‘\"legend\"’ for discrete colour legend."
         },
         {
           "name": "breaks",
@@ -2160,7 +2314,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -2176,7 +2331,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -2187,7 +2343,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "n.breaks",
@@ -2198,7 +2355,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An integer guiding the number of major breaks. The algorithm may choose a slightly different number to ensure nice break labels. Will only have an effect if ‘breaks = waiver()’. Use ‘NULL’ to use the default number of breaks given by the transformation."
         },
         {
           "name": "transform",
@@ -2216,7 +2374,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         }
       ],
       "category": "Colour scales: continuous",
@@ -2241,7 +2400,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "number",
@@ -2250,7 +2410,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The alpha transparency, a number in [0,1], see argument alpha in ‘hsv’."
         },
         {
           "kind": "number",
@@ -2259,7 +2420,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The (corrected) hue in [0,1] at which the color map begins and ends."
         },
         {
           "kind": "number",
@@ -2268,7 +2430,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The (corrected) hue in [0,1] at which the color map begins and ends."
         },
         {
           "kind": "exprchoice",
@@ -2281,7 +2444,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Sets the order of colors in the scale. If 1, the default, colors are ordered from darkest to lightest. If -1, the order of colors is reversed."
         },
         {
           "kind": "choice",
@@ -2300,7 +2464,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating the color map option to use. Eight options are available: • ‘\"magma\"’ (or ‘\"A\"’)"
         },
         {
           "kind": "exprchoice",
@@ -2313,7 +2478,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "if colours should not be evenly positioned along the gradient this vector gives the position (between 0 and 1) for each colour in the ‘colours’ vector. See ‘rescale()’ for a convenience function to map an arbitrary range to between 0 and 1."
         },
         {
           "kind": "exprchoice",
@@ -2327,7 +2493,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Missing values will be replaced with this value."
         },
         {
           "kind": "choice",
@@ -2342,7 +2509,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "name": "breaks",
@@ -2355,7 +2523,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -2371,7 +2540,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -2382,7 +2552,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "n.breaks",
@@ -2393,7 +2564,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An integer guiding the number of major breaks. The algorithm may choose a slightly different number to ensure nice break labels. Will only have an effect if ‘breaks = waiver()’. Use ‘NULL’ to use the default number of breaks given by the transformation."
         },
         {
           "name": "transform",
@@ -2411,7 +2583,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         }
       ],
       "category": "Colour scales: continuous",
@@ -2436,7 +2609,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "choice",
@@ -2450,7 +2624,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of \"seq\" (sequential), \"div\" (diverging) or \"qual\" (qualitative)"
         },
         {
           "kind": "exprchoice",
@@ -2469,7 +2644,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If a string, will use that named palette. If a number, will index into the list of palettes of appropriate ‘type’. The list of available palettes can found in the Palettes section."
         },
         {
           "kind": "exprchoice",
@@ -2482,7 +2658,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Sets the order of colours in the scale. If 1, the default, colours are as output by ‘RColorBrewer::brewer.pal()’. If -1, the order of colours is reversed."
         },
         {
           "kind": "exprchoice",
@@ -2495,7 +2672,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "if colours should not be evenly positioned along the gradient this vector gives the position (between 0 and 1) for each colour in the ‘colours’ vector. See ‘rescale()’ for a convenience function to map an arbitrary range to between 0 and 1."
         },
         {
           "kind": "exprchoice",
@@ -2509,7 +2687,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour to use for missing values"
         },
         {
           "kind": "choice",
@@ -2524,7 +2703,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Type of legend. Use ‘\"colourbar\"’ for continuous colour bar, or ‘\"legend\"’ for discrete colour legend."
         },
         {
           "name": "breaks",
@@ -2537,7 +2717,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -2553,7 +2734,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -2564,7 +2746,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "n.breaks",
@@ -2575,7 +2758,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An integer guiding the number of major breaks. The algorithm may choose a slightly different number to ensure nice break labels. Will only have an effect if ‘breaks = waiver()’. Use ‘NULL’ to use the default number of breaks given by the transformation."
         },
         {
           "name": "transform",
@@ -2593,7 +2777,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         }
       ],
       "category": "Colour scales: continuous",
@@ -2618,7 +2803,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "colour",
@@ -2627,7 +2813,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colours for low and high ends of the gradient."
         },
         {
           "kind": "colour",
@@ -2636,7 +2823,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colours for low and high ends of the gradient."
         },
         {
           "kind": "exprchoice",
@@ -2650,7 +2838,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour to use for missing values"
         },
         {
           "kind": "choice",
@@ -2664,7 +2853,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Type of legend. Use ‘\"colourbar\"’ for continuous colour bar, or ‘\"legend\"’ for discrete colour legend."
         },
         {
           "name": "breaks",
@@ -2677,7 +2867,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -2693,7 +2884,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -2704,7 +2896,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "n.breaks",
@@ -2715,7 +2908,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of break points to create if breaks are not given directly."
         },
         {
           "name": "transform",
@@ -2733,7 +2927,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         }
       ],
       "category": "Colour scales: continuous",
@@ -2760,7 +2955,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         },
         {
           "kind": "exprchoice",
@@ -2774,7 +2970,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Missing values will be replaced with this value."
         },
         {
           "name": "breaks",
@@ -2787,7 +2984,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -2803,7 +3001,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -2814,7 +3013,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "n.breaks",
@@ -2825,7 +3025,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of break points to create if breaks are not given directly."
         },
         {
           "name": "transform",
@@ -2843,7 +3044,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         },
         {
           "name": "name",
@@ -2854,7 +3056,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         }
       ],
       "category": "Colour scales: continuous",
@@ -2879,7 +3082,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "choice",
@@ -2893,7 +3097,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of \"seq\" (sequential), \"div\" (diverging) or \"qual\" (qualitative)"
         },
         {
           "kind": "exprchoice",
@@ -2912,7 +3117,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If a string, will use that named palette. If a number, will index into the list of palettes of appropriate ‘type’. The list of available palettes can found in the Palettes section."
         },
         {
           "kind": "exprchoice",
@@ -2925,7 +3131,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Sets the order of colours in the scale. If 1, the default, colours are as output by ‘RColorBrewer::brewer.pal()’. If -1, the order of colours is reversed."
         },
         {
           "kind": "exprchoice",
@@ -2939,7 +3146,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour to use for missing values"
         },
         {
           "kind": "choice",
@@ -2953,7 +3161,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Type of legend. Use ‘\"colourbar\"’ for continuous colour bar, or ‘\"legend\"’ for discrete colour legend."
         },
         {
           "name": "breaks",
@@ -2966,7 +3175,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -2982,7 +3192,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -2993,7 +3204,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "name": "n.breaks",
@@ -3004,7 +3216,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of break points to create if breaks are not given directly."
         },
         {
           "name": "transform",
@@ -3022,7 +3235,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         }
       ],
       "category": "Colour scales: continuous",
@@ -3047,7 +3261,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "choice",
@@ -3061,7 +3276,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of \"seq\" (sequential), \"div\" (diverging) or \"qual\" (qualitative)"
         },
         {
           "kind": "exprchoice",
@@ -3080,7 +3296,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If a string, will use that named palette. If a number, will index into the list of palettes of appropriate ‘type’. The list of available palettes can found in the Palettes section."
         },
         {
           "kind": "exprchoice",
@@ -3093,7 +3310,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Sets the order of colours in the scale. If 1, the default, colours are as output by ‘RColorBrewer::brewer.pal()’. If -1, the order of colours is reversed."
         },
         {
           "name": "breaks",
@@ -3106,7 +3324,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -3119,7 +3338,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -3131,7 +3351,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale values"
         },
         {
           "name": "na.translate",
@@ -3139,7 +3360,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Unlike continuous scales, discrete scales can easily show missing values, and do so by default. If you want to remove missing values from a discrete scale, specify ‘na.translate = FALSE’."
         },
         {
           "name": "drop",
@@ -3147,7 +3369,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should unused factor levels be omitted from the scale? The default, ‘TRUE’, uses the levels that appear in the data; ‘FALSE’ includes the levels in the factor. Please note that to display every level in a legend, the layer should use ‘show.legend = TRUE’."
         }
       ],
       "category": "Colour scales: discrete",
@@ -3172,7 +3395,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "number",
@@ -3181,7 +3405,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The alpha transparency, a number in [0,1], see argument alpha in ‘hsv’."
         },
         {
           "kind": "number",
@@ -3190,7 +3415,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The (corrected) hue in [0,1] at which the color map begins and ends."
         },
         {
           "kind": "number",
@@ -3199,7 +3425,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The (corrected) hue in [0,1] at which the color map begins and ends."
         },
         {
           "kind": "exprchoice",
@@ -3212,7 +3439,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Sets the order of colors in the scale. If 1, the default, colors are ordered from darkest to lightest. If -1, the order of colors is reversed."
         },
         {
           "kind": "choice",
@@ -3231,7 +3459,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character string indicating the color map option to use. Eight options are available: • ‘\"magma\"’ (or ‘\"A\"’)"
         },
         {
           "name": "breaks",
@@ -3244,7 +3473,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -3257,7 +3487,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -3269,7 +3500,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale values"
         },
         {
           "name": "na.translate",
@@ -3277,7 +3509,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Unlike continuous scales, discrete scales can easily show missing values, and do so by default. If you want to remove missing values from a discrete scale, specify ‘na.translate = FALSE’."
         },
         {
           "name": "drop",
@@ -3285,7 +3518,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should unused factor levels be omitted from the scale? The default, ‘TRUE’, uses the levels that appear in the data; ‘FALSE’ includes the levels in the factor. Please note that to display every level in a legend, the layer should use ‘show.legend = TRUE’."
         }
       ],
       "category": "Colour scales: discrete",
@@ -3310,7 +3544,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "pair",
@@ -3319,7 +3554,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "range of hues to use, in [0, 360]"
         },
         {
           "kind": "number",
@@ -3328,7 +3564,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "chroma (intensity of colour), maximum value varies depending on combination of hue and luminance."
         },
         {
           "kind": "number",
@@ -3337,7 +3574,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "luminance (lightness), in [0, 100]"
         },
         {
           "kind": "number",
@@ -3346,7 +3584,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "hue to start at"
         },
         {
           "kind": "exprchoice",
@@ -3359,7 +3598,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "direction to travel around the colour wheel, 1 = clockwise, -1 = counter-clockwise"
         },
         {
           "kind": "exprchoice",
@@ -3373,7 +3613,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour to use for missing values"
         },
         {
           "name": "breaks",
@@ -3386,7 +3627,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -3399,7 +3641,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -3411,7 +3654,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale values"
         },
         {
           "name": "na.translate",
@@ -3419,7 +3663,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Unlike continuous scales, discrete scales can easily show missing values, and do so by default. If you want to remove missing values from a discrete scale, specify ‘na.translate = FALSE’."
         },
         {
           "name": "drop",
@@ -3427,7 +3672,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should unused factor levels be omitted from the scale? The default, ‘TRUE’, uses the levels that appear in the data; ‘FALSE’ includes the levels in the factor. Please note that to display every level in a legend, the layer should use ‘show.legend = TRUE’."
         }
       ],
       "category": "Colour scales: discrete",
@@ -3452,7 +3698,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "number",
@@ -3461,7 +3708,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "grey value at low end of palette"
         },
         {
           "kind": "number",
@@ -3470,7 +3718,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "grey value at high end of palette"
         },
         {
           "kind": "exprchoice",
@@ -3484,7 +3733,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour to use for missing values"
         },
         {
           "name": "breaks",
@@ -3497,7 +3747,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -3510,7 +3761,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -3522,7 +3774,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale values"
         },
         {
           "name": "na.translate",
@@ -3530,7 +3783,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Unlike continuous scales, discrete scales can easily show missing values, and do so by default. If you want to remove missing values from a discrete scale, specify ‘na.translate = FALSE’."
         },
         {
           "name": "drop",
@@ -3538,7 +3792,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should unused factor levels be omitted from the scale? The default, ‘TRUE’, uses the levels that appear in the data; ‘FALSE’ includes the levels in the factor. Please note that to display every level in a legend, the layer should use ‘show.legend = TRUE’."
         }
       ],
       "category": "Colour scales: discrete",
@@ -3568,7 +3823,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "a set of aesthetic values to map data values to. The values will be matched in order (usually alphabetical) with the limits of the scale, or with ‘breaks’ if provided. If this is a named vector, then the values will be matched based on the names instead. Data values that don't match will be given ‘na.value’."
         },
         {
           "kind": "exprchoice",
@@ -3582,7 +3838,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The aesthetic value to use for missing (‘NA’) values"
         },
         {
           "name": "labels",
@@ -3595,7 +3852,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "limits",
@@ -3607,7 +3865,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale values"
         },
         {
           "name": "na.translate",
@@ -3615,7 +3874,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Unlike continuous scales, discrete scales can easily show missing values, and do so by default. If you want to remove missing values from a discrete scale, specify ‘na.translate = FALSE’."
         },
         {
           "name": "drop",
@@ -3623,7 +3883,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should unused factor levels be omitted from the scale? The default, ‘TRUE’, uses the levels that appear in the data; ‘FALSE’ includes the levels in the factor. Please note that to display every level in a legend, the layer should use ‘show.legend = TRUE’."
         },
         {
           "name": "name",
@@ -3634,7 +3895,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "breaks",
@@ -3647,7 +3909,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         }
       ],
       "category": "Colour scales: discrete",
@@ -3672,7 +3935,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -3686,7 +3950,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "exprchoice",
@@ -3703,7 +3968,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "kind": "pair",
@@ -3715,7 +3981,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "kind": "pair",
@@ -3727,7 +3994,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "a numeric vector of length 2 that specifies the minimum and maximum size of the plotting symbol after transformation."
         },
         {
           "kind": "choice",
@@ -3746,7 +4014,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         },
         {
           "kind": "choice",
@@ -3760,7 +4029,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",
@@ -3785,7 +4055,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "number",
@@ -3794,7 +4065,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Size of largest points."
         },
         {
           "name": "breaks",
@@ -3807,7 +4079,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -3823,7 +4096,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "guide",
@@ -3835,7 +4109,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",
@@ -3860,7 +4135,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -3874,7 +4150,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "exprchoice",
@@ -3891,7 +4168,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "kind": "pair",
@@ -3903,7 +4181,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "kind": "pair",
@@ -3915,7 +4194,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "a numeric vector of length 2 that specifies the minimum and maximum size of the plotting symbol after transformation."
         },
         {
           "kind": "choice",
@@ -3934,7 +4214,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         },
         {
           "kind": "choice",
@@ -3948,7 +4229,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",
@@ -3973,7 +4255,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -3987,7 +4270,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "exprchoice",
@@ -4004,7 +4288,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "kind": "pair",
@@ -4016,7 +4301,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "kind": "pair",
@@ -4028,7 +4314,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "a numeric vector of length 2 that specifies the minimum and maximum size of the plotting symbol after transformation."
         },
         {
           "kind": "number",
@@ -4040,7 +4327,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An integer guiding the number of major breaks. The algorithm may choose a slightly different number to ensure nice break labels. Will only have an effect if ‘breaks = waiver()’. Use ‘NULL’ to use the default number of breaks given by the transformation."
         },
         {
           "kind": "logical",
@@ -4049,7 +4337,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Logical. Should breaks be attempted placed at nice values instead of exactly evenly spaced between the limits. If ‘TRUE’ (default) the scale will ask the transformation object to create breaks, and this may result in a different number of breaks than requested. Ignored if breaks are given explicitly."
         },
         {
           "kind": "choice",
@@ -4068,7 +4357,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         },
         {
           "kind": "choice",
@@ -4082,7 +4372,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",
@@ -4107,7 +4398,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "pair",
@@ -4119,7 +4411,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Output range of alpha values. Must lie between 0 and 1."
         },
         {
           "name": "breaks",
@@ -4132,7 +4425,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -4148,7 +4442,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "guide",
@@ -4160,7 +4455,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",
@@ -4185,7 +4481,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "logical",
@@ -4194,7 +4491,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should the shapes be solid, ‘TRUE’, or hollow, ‘FALSE’?"
         },
         {
           "name": "breaks",
@@ -4207,7 +4505,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -4219,7 +4518,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "guide",
@@ -4231,7 +4531,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",
@@ -4261,7 +4562,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "a set of aesthetic values to map data values to. The values will be matched in order (usually alphabetical) with the limits of the scale, or with ‘breaks’ if provided. If this is a named vector, then the values will be matched based on the names instead. Data values that don't match will be given ‘na.value’."
         },
         {
           "kind": "exprchoice",
@@ -4274,7 +4576,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "exprchoice",
@@ -4287,7 +4590,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The aesthetic value to use for missing (‘NA’) values"
         },
         {
           "name": "name",
@@ -4298,7 +4602,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "labels",
@@ -4310,7 +4615,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "guide",
@@ -4322,7 +4628,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",
@@ -4347,7 +4654,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "breaks",
@@ -4360,7 +4668,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "name": "labels",
@@ -4372,7 +4681,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "guide",
@@ -4384,7 +4694,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",
@@ -4413,7 +4724,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "a set of aesthetic values to map data values to. The values will be matched in order (usually alphabetical) with the limits of the scale, or with ‘breaks’ if provided. If this is a named vector, then the values will be matched based on the names instead. Data values that don't match will be given ‘na.value’."
         },
         {
           "kind": "exprchoice",
@@ -4426,7 +4738,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "exprchoice",
@@ -4439,7 +4752,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The aesthetic value to use for missing (‘NA’) values"
         },
         {
           "name": "name",
@@ -4450,7 +4764,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "name": "labels",
@@ -4462,7 +4777,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "name": "guide",
@@ -4474,7 +4790,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",
@@ -4499,7 +4816,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The name of the scale. Used as the axis or legend title. If ‘waiver()’, the default, the name of the scale is taken from the first mapping used for that aesthetic. If ‘NULL’, the legend title will be omitted."
         },
         {
           "kind": "exprchoice",
@@ -4512,7 +4830,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ for no breaks"
         },
         {
           "kind": "exprchoice",
@@ -4529,7 +4848,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the options below. Please note that when ‘labels’ is a vector, it is highly recommended to also set the ‘breaks’ argument as a vector to protect against unintended mismatches."
         },
         {
           "kind": "pair",
@@ -4541,7 +4861,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of: • ‘NULL’ to use the default scale range"
         },
         {
           "kind": "pair",
@@ -4553,7 +4874,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "a numeric vector of length 2 that specifies the minimum and maximum size of the plotting symbol after transformation."
         },
         {
           "kind": "choice",
@@ -4572,7 +4894,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For continuous scales, the name of a transformation object or the object itself. Built-in transformations include \"asn\", \"atanh\", \"boxcox\", \"date\", \"exp\", \"hms\", \"identity\", \"log\", \"log10\", \"log1p\", \"log2\", \"logit\", \"modulus\", \"probability\", \"probit\", \"pseudo_log\", \"reciprocal\", \"reverse\", \"sqrt\" and \"time\"."
         },
         {
           "kind": "choice",
@@ -4585,7 +4908,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A function used to create a guide or its name. See ‘guides()’ for more information."
         }
       ],
       "category": "Size, alpha, shape and line scales",

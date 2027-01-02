@@ -88,6 +88,13 @@ for (const id of ids) {
       ? ["Points and labels", "Lines and segments", "Bars and distributions", "Areas, ribbons and intervals", "2D and grids"]
       : ["Position scales", "Discrete position scales", "Colour scales: continuous", "Colour scales: discrete", "Size, alpha, shape and line scales"];
     const [fn, arg, value] = isGeoms ? ["geom_jitter", "width", "0.2"] : ["scale_y_continuous", "n.breaks", "5"];
+    if (isGeoms) {
+      const point = doc.querySelector('[data-fn="geom_point"]');
+      const fill = point.querySelector('[data-name="fill"]');
+      check(fill.querySelector(".gt-body").firstElementChild.matches(".gt-arg-help") &&
+        fill.querySelector(".gt-arg-help").textContent.includes("shapes 21-25"), where("layer-specific help appears above Use"));
+      check(point.querySelector('[data-name="position"] .gt-arg-help').textContent.includes("position adjustment"), where("formal argument help"));
+    }
     const options = () => [...picker.options].map((option) => option.value);
     const names = (fns) => fns.map((fn) => fn.name);
     check([...category.options].map((option) => option.textContent).join("|") === ["All " + id, ...categories].join("|"), where("category labels and order"));

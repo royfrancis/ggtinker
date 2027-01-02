@@ -7,6 +7,7 @@
 #   initial    {arg: {field: value}}            pre-filled value (needed for required arguments)
 #   groups     {"Group name": [args..]}         accordion groups (default group: "Arguments")
 #   extra      [arg specs]                      arguments that are not formals (e.g. labs(x = ))
+#   help       {arg: "Description"}             short documentation excerpts for controls missing local Rd help
 #   exclude    [args..]                         extra arguments to leave out
 #   aes        "auto" | false | [names]         aesthetics for layer functions (from the geom's default_aes)
 #   aes_from   "GeomHline"                      geom to read aesthetics from when the layer cannot be built bare
@@ -26,7 +27,7 @@
 #   preamble   ["library(ggrepel)", ...]        lines placed before the plot code
 #   assign     "p"                              name the plot recipe is assigned to
 #   after      [parts]                          parts (like plot) placed after the plot, one per line
-#   webr       ["ggrepel"]                      packages the page loads in webR (build_site.R writes them to its front matter)
+#   webr       ["ggrepel"]                      additional packages the playground installs on first use in webR
 #   text_aes   ["tooltip", "data_id"]           aesthetics that take a character string (the value box is text, not a number)
 #   site       {section, sectionBlurb, blurb, menu, order}
 #                                               makes the page an extension package: build_site.R adds a home-page section
@@ -37,6 +38,7 @@ suppressMessages({
   library(ggplot2)
   library(jsonlite)
 })
+source("scripts/argument_help.R")
 
 ids <- commandArgs(trailingOnly = TRUE)
 files <- list.files("topics/src", pattern = "\\.src\\.json$", full.names = TRUE)
@@ -109,7 +111,18 @@ as_kind <- function(k) if (is.character(k)) list(kind = k) else k
 build_function <- function(f, topic) {
   pkg <- pkg_of(f, topic)
   # ggiraph's *_interactive layers only take `...`; their arguments are the plain geom's (`formals_from`)
-  fm <- formals(find_obj(f[["formals_from"]] %||% f$name, pkg))
+  fun <- find_obj(f[["formals_from"]] %||% f$name, pkg)
+  fm <- formals(fun)
+  docs <- list(rd_help(f$name, pkg))
+  if (identical(pkg, "ggiraph") && startsWith(f$name, "geom_")) docs <- c(docs, list(rd_help("interactive_parameters", pkg)))
+  if (!is.null(f[["formals_from"]])) docs <- c(docs, list(rd_help(f[["formals_from"]])))
+  if (pkg != "ggplot2") docs <- c(docs, list(rd_help(f$name)))
+  # Some public wrappers take documented options through `...` and forward to a shared constructor.
+  delegates <- intersect(all.names(body(fun), functions = TRUE),
+                         c("continuous_scale", "discrete_scale", "binned_scale", "coord_cartesian"))
+  if (grepl("^scale_.*_manual$", f$name)) delegates <- "discrete_scale"
+  if (f$name %in% c("geom_density_2d", "geom_density_2d_filled")) delegates <- "geom_contour"
+  docs <- c(docs, lapply(delegates, rd_help))
   hints <- list(kinds = f[["kinds"]], choices = f[["choices"]], exprchoices = f[["exprchoices"]], samples = f[["samples"]], initial = f[["initial"]])
   # aesthetics of a layer count as known names too (a hint may pre-fill one)
   is_layer <- grepl("^(geom|stat)_", f$name)
@@ -209,6 +222,11 @@ build_function <- function(f, topic) {
     a$subgroup <- a$subgroup %||% ""
     a$inherits <- list()
     a$rel <- FALSE
+    a$help <- f$help[[a$name]] %||% topic$help[[a$name]] %||%
+      argument_help(a$name, docs, aesthetic = identical(a$kind, "aes") || f$name == "annotate")
+    if (is.null(a$help) && f$name %in% c("labs", "lims", "expand_limits", "xlim", "ylim", "wrap_plots")) {
+      a$help <- docs[[1]]$arguments[["..."]]
+    }
     a
   })
   # a name that is both an aesthetic and a parameter (e.g. width) is offered once, as the aesthetic
@@ -242,6 +260,7 @@ for (file in files) {
   topic$dataset <- NULL
   topic$site <- NULL  # navigation metadata for build_site.R, not part of the page
   topic$text_aes <- NULL  # build-time hint
+  topic$help <- NULL  # descriptions are copied to individual controls
   pending[[topic$id]] <- topic
   n <- vapply(topic$functions, function(f) length(f$args), 1L)
   cat(sprintf("%-16s %2d functions, %3d arguments\n", topic$id, length(n), sum(n)))

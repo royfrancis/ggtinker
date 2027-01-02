@@ -15,7 +15,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font size, given in pts."
         },
         {
           "kind": "choice",
@@ -29,7 +30,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font family"
         },
         {
           "kind": "choice",
@@ -43,7 +45,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "font family for titles and headers. The default, ‘NULL’, uses theme inheritance to set the font. This setting affects axis titles, legend titles, the plot title and tag text."
         },
         {
           "kind": "number",
@@ -52,7 +55,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for line elements"
         },
         {
           "kind": "number",
@@ -61,7 +65,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for rect elements"
         },
         {
           "kind": "colour",
@@ -70,7 +75,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -79,7 +85,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -88,7 +95,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         }
       ]
     },
@@ -103,7 +111,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font size, given in pts."
         },
         {
           "kind": "choice",
@@ -117,7 +126,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font family"
         },
         {
           "kind": "choice",
@@ -131,7 +141,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "font family for titles and headers. The default, ‘NULL’, uses theme inheritance to set the font. This setting affects axis titles, legend titles, the plot title and tag text."
         },
         {
           "kind": "number",
@@ -140,7 +151,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for line elements"
         },
         {
           "kind": "number",
@@ -149,7 +161,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for rect elements"
         },
         {
           "kind": "colour",
@@ -158,7 +171,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -167,7 +181,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -176,7 +191,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         }
       ]
     },
@@ -191,7 +207,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font size, given in pts."
         },
         {
           "kind": "choice",
@@ -205,7 +222,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font family"
         },
         {
           "kind": "choice",
@@ -219,7 +237,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "font family for titles and headers. The default, ‘NULL’, uses theme inheritance to set the font. This setting affects axis titles, legend titles, the plot title and tag text."
         },
         {
           "kind": "number",
@@ -228,7 +247,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for line elements"
         },
         {
           "kind": "number",
@@ -237,7 +257,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for rect elements"
         },
         {
           "kind": "colour",
@@ -246,7 +267,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -255,7 +277,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -264,7 +287,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         }
       ]
     },
@@ -279,7 +303,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font size, given in pts."
         },
         {
           "kind": "choice",
@@ -293,7 +318,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font family"
         },
         {
           "kind": "choice",
@@ -307,7 +333,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "font family for titles and headers. The default, ‘NULL’, uses theme inheritance to set the font. This setting affects axis titles, legend titles, the plot title and tag text."
         },
         {
           "kind": "number",
@@ -316,7 +343,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for line elements"
         },
         {
           "kind": "number",
@@ -325,7 +353,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for rect elements"
         },
         {
           "kind": "colour",
@@ -334,7 +363,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -343,7 +373,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -352,7 +383,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         }
       ]
     },
@@ -367,7 +399,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font size, given in pts."
         },
         {
           "kind": "choice",
@@ -381,7 +414,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font family"
         },
         {
           "kind": "choice",
@@ -395,7 +429,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "font family for titles and headers. The default, ‘NULL’, uses theme inheritance to set the font. This setting affects axis titles, legend titles, the plot title and tag text."
         },
         {
           "kind": "number",
@@ -404,7 +439,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for line elements"
         },
         {
           "kind": "number",
@@ -413,7 +449,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for rect elements"
         },
         {
           "kind": "colour",
@@ -422,7 +459,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -431,7 +469,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -440,7 +479,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         }
       ]
     },
@@ -455,7 +495,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font size, given in pts."
         },
         {
           "kind": "choice",
@@ -469,7 +510,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font family"
         },
         {
           "kind": "choice",
@@ -483,7 +525,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "font family for titles and headers. The default, ‘NULL’, uses theme inheritance to set the font. This setting affects axis titles, legend titles, the plot title and tag text."
         },
         {
           "kind": "number",
@@ -492,7 +535,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for line elements"
         },
         {
           "kind": "number",
@@ -501,7 +545,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for rect elements"
         },
         {
           "kind": "colour",
@@ -510,7 +555,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -519,7 +565,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -528,7 +575,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         }
       ]
     },
@@ -543,7 +591,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font size, given in pts."
         },
         {
           "kind": "choice",
@@ -557,7 +606,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font family"
         },
         {
           "kind": "choice",
@@ -571,7 +621,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "font family for titles and headers. The default, ‘NULL’, uses theme inheritance to set the font. This setting affects axis titles, legend titles, the plot title and tag text."
         },
         {
           "kind": "number",
@@ -580,7 +631,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for line elements"
         },
         {
           "kind": "number",
@@ -589,7 +641,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for rect elements"
         },
         {
           "kind": "colour",
@@ -598,7 +651,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -607,7 +661,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -616,7 +671,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         }
       ]
     },
@@ -631,7 +687,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font size, given in pts."
         },
         {
           "kind": "choice",
@@ -645,7 +702,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font family"
         },
         {
           "kind": "choice",
@@ -659,7 +717,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "font family for titles and headers. The default, ‘NULL’, uses theme inheritance to set the font. This setting affects axis titles, legend titles, the plot title and tag text."
         },
         {
           "kind": "number",
@@ -668,7 +727,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for line elements"
         },
         {
           "kind": "number",
@@ -677,7 +737,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for rect elements"
         },
         {
           "kind": "colour",
@@ -686,7 +747,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -695,7 +757,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -704,7 +767,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         }
       ]
     },
@@ -719,7 +783,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font size, given in pts."
         },
         {
           "kind": "choice",
@@ -733,7 +798,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base font family"
         },
         {
           "kind": "choice",
@@ -747,7 +813,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "font family for titles and headers. The default, ‘NULL’, uses theme inheritance to set the font. This setting affects axis titles, legend titles, the plot title and tag text."
         },
         {
           "kind": "number",
@@ -756,7 +823,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for line elements"
         },
         {
           "kind": "number",
@@ -765,7 +833,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "base size for rect elements"
         },
         {
           "kind": "colour",
@@ -774,7 +843,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -783,7 +853,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         },
         {
           "kind": "colour",
@@ -792,7 +863,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "colour for foreground, background, and accented elements respectively."
         }
       ]
     }

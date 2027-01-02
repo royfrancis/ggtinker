@@ -18,7 +18,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The text for the title."
         },
         {
           "kind": "string",
@@ -30,7 +31,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The text for the subtitle for the plot which will be displayed below the title."
         },
         {
           "kind": "string",
@@ -42,7 +44,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The text for the caption which will be displayed in the bottom-right of the plot by default."
         },
         {
           "kind": "string",
@@ -54,7 +57,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The text for the tag label which will be displayed at the top-left of the plot by default."
         },
         {
           "kind": "string",
@@ -66,7 +70,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Text used for the generation of alt-text for the plot. See get_alt_text for examples. ‘alt’ can also be a function that takes the plot as input and returns text as output. ‘alt’ also accepts rlang lambda function notation."
         },
         {
           "kind": "string",
@@ -78,7 +83,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Text used for the generation of alt-text for the plot. See get_alt_text for examples. ‘alt’ can also be a function that takes the plot as input and returns text as output. ‘alt’ also accepts rlang lambda function notation."
         },
         {
           "name": "x",
@@ -89,7 +95,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "New name-value pairs. The name should be an aesthetic. The values can be one of the following: • A string or expression to set a label verbatim."
         },
         {
           "name": "y",
@@ -100,7 +107,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "New name-value pairs. The name should be an aesthetic. The values can be one of the following: • A string or expression to set a label verbatim."
         },
         {
           "name": "colour",
@@ -111,7 +119,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "New name-value pairs. The name should be an aesthetic. The values can be one of the following: • A string or expression to set a label verbatim."
         },
         {
           "name": "fill",
@@ -122,7 +131,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "New name-value pairs. The name should be an aesthetic. The values can be one of the following: • A string or expression to set a label verbatim."
         },
         {
           "name": "size",
@@ -133,7 +143,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "New name-value pairs. The name should be an aesthetic. The values can be one of the following: • A string or expression to set a label verbatim."
         },
         {
           "name": "shape",
@@ -144,7 +155,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "New name-value pairs. The name should be an aesthetic. The values can be one of the following: • A string or expression to set a label verbatim."
         }
       ]
     },
@@ -166,7 +178,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The title of the respective axis (for ‘xlab()’ or ‘ylab()’) or of the plot (for ‘ggtitle()’)."
         },
         {
           "kind": "string",
@@ -178,7 +191,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The text for the subtitle for the plot which will be displayed below the title."
         }
       ]
     },
@@ -200,7 +214,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The title of the respective axis (for ‘xlab()’ or ‘ylab()’) or of the plot (for ‘ggtitle()’)."
         }
       ]
     },
@@ -222,7 +237,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The title of the respective axis (for ‘xlab()’ or ‘ylab()’) or of the plot (for ‘ggtitle()’)."
         }
       ]
     },
@@ -240,7 +256,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positioning aesthetics - you must specify at least one of these."
         },
         {
           "kind": "number",
@@ -252,7 +269,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positioning aesthetics - you must specify at least one of these."
         },
         {
           "kind": "number",
@@ -261,7 +279,8 @@
           "group": "Position",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positioning aesthetics - you must specify at least one of these."
         },
         {
           "kind": "number",
@@ -270,7 +289,8 @@
           "group": "Position",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positioning aesthetics - you must specify at least one of these."
         },
         {
           "kind": "number",
@@ -279,7 +299,8 @@
           "group": "Position",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positioning aesthetics - you must specify at least one of these."
         },
         {
           "kind": "number",
@@ -288,7 +309,8 @@
           "group": "Position",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positioning aesthetics - you must specify at least one of these."
         },
         {
           "kind": "number",
@@ -297,7 +319,8 @@
           "group": "Position",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positioning aesthetics - you must specify at least one of these."
         },
         {
           "kind": "number",
@@ -306,7 +329,8 @@
           "group": "Position",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "positioning aesthetics - you must specify at least one of these."
         },
         {
           "name": "label",
@@ -320,7 +344,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Text to display when the annotation uses a text or label geom."
         },
         {
           "name": "colour",
@@ -328,7 +353,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "fill",
@@ -336,7 +362,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "size",
@@ -344,7 +371,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘size’ aesthetic control the size of points and text, and can be specified with a numerical value (in millimetres) or via a mapping to a continuous variable."
         },
         {
           "name": "alpha",
@@ -352,7 +380,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "angle",
@@ -360,7 +389,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Angle (in [0, 360])"
         },
         {
           "name": "hjust",
@@ -368,7 +398,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "You can modify text alignment with the ‘vjust’ and ‘hjust’ aesthetics. These can either be a number between 0 (left/bottom) and 1 (right/top) or a character (‘\"left\"’, ‘\"middle\"’, ‘\"right\"’, ‘\"bottom\"’, ‘\"center\"’, ‘\"top\"’). There are two special alignments: ‘\"inward\"’ and ‘\"outward\"’. Inward always aligns text towards the center, and outward aligns it away from the center."
         },
         {
           "name": "vjust",
@@ -376,7 +407,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "You can modify text alignment with the ‘vjust’ and ‘hjust’ aesthetics. These can either be a number between 0 (left/bottom) and 1 (right/top) or a character (‘\"left\"’, ‘\"middle\"’, ‘\"right\"’, ‘\"bottom\"’, ‘\"center\"’, ‘\"top\"’). There are two special alignments: ‘\"inward\"’ and ‘\"outward\"’. Inward always aligns text towards the center, and outward aligns it away from the center."
         },
         {
           "name": "linewidth",
@@ -384,7 +416,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "fontface",
@@ -398,7 +431,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Font face (\"plain\", \"italic\", \"bold\", \"bold.italic\")"
         },
         {
           "name": "family",
@@ -411,7 +445,8 @@
           "group": "Appearance",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The typeface to use. The validity of this value will depend on the graphics device being used for rendering the plot. See the systemfonts vignette for guidance on the best way to access fonts installed on your computer. The values ‘\"sans\"’, ‘\"serif\"’, and ‘\"mono\"’ should always be valid and will select the default typeface for the respective styles. However, what is considered default is dependant on the graphics device and the operating system."
         },
         {
           "kind": "choice",
@@ -436,7 +471,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "name of geom to use for annotation"
         }
       ],
       "plot": [
@@ -459,7 +495,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For ‘xlim()’ and ‘ylim()’: Two numeric values, specifying the left/lower limit and the right/upper limit of the scale. If the larger value is given first, the scale will be reversed. You can leave one value as ‘NA’ if you want to compute the corresponding limit from the range of the data."
         },
         {
           "name": "y",
@@ -470,7 +507,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For ‘xlim()’ and ‘ylim()’: Two numeric values, specifying the left/lower limit and the right/upper limit of the scale. If the larger value is given first, the scale will be reversed. You can leave one value as ‘NA’ if you want to compute the corresponding limit from the range of the data."
         }
       ],
       "plot": [
@@ -490,7 +528,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "named list of aesthetics specifying the value (or values) that should be included in each scale."
         },
         {
           "name": "y",
@@ -498,7 +537,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "named list of aesthetics specifying the value (or values) that should be included in each scale."
         }
       ],
       "plot": [
@@ -523,7 +563,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For ‘xlim()’ and ‘ylim()’: Two numeric values, specifying the left/lower limit and the right/upper limit of the scale. If the larger value is given first, the scale will be reversed. You can leave one value as ‘NA’ if you want to compute the corresponding limit from the range of the data."
         }
       ],
       "plot": [
@@ -548,7 +589,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For ‘xlim()’ and ‘ylim()’: Two numeric values, specifying the left/lower limit and the right/upper limit of the scale. If the larger value is given first, the scale will be reversed. You can leave one value as ‘NA’ if you want to compute the corresponding limit from the range of the data."
         }
       ],
       "plot": [

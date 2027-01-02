@@ -8,6 +8,8 @@ test_builders <- function() {
   dir.create(file.path(dir, "topics", "src"), recursive = TRUE)
   on.exit({ setwd(old); unlink(dir, recursive = TRUE) }, add = TRUE)
   setwd(dir)
+  dir.create("scripts")
+  file.copy(file.path(root, "scripts", "argument_help.R"), "scripts")
   source_topic <- function(id, invalid = FALSE, aes = NULL) {
     fn <- list(name = "geom_point")
     fn$aes <- aes

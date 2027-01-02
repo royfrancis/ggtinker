@@ -32,7 +32,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The dimensions of the grid to create - if both are ‘NULL’ it will use the same logic as facet_wrap() to set the dimensions"
         },
         {
           "kind": "number",
@@ -46,7 +47,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The dimensions of the grid to create - if both are ‘NULL’ it will use the same logic as facet_wrap() to set the dimensions"
         },
         {
           "kind": "logical",
@@ -55,7 +57,8 @@
           "group": "Grid",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Analogous to ‘byrow’ in matrix(). If ‘FALSE’ the plots will be filled in in column-major order"
         },
         {
           "kind": "exprchoice",
@@ -71,7 +74,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Specification of the location of areas in the layout. Can either be specified as a text string or by concatenating calls to ‘area()’ together. See the examples for further information on use."
         },
         {
           "kind": "exprchoice",
@@ -85,7 +89,8 @@
           "group": "Sizes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The relative widths and heights of each column and row in the grid. Will get repeated to match the dimensions of the grid. The special value of ‘NA’/-1null will behave as 1null unless a fixed aspect plot is inserted in which case it will allow the dimension to expand or contract to match the aspect ratio of the content"
         },
         {
           "kind": "exprchoice",
@@ -99,7 +104,8 @@
           "group": "Sizes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The relative widths and heights of each column and row in the grid. Will get repeated to match the dimensions of the grid. The special value of ‘NA’/-1null will behave as 1null unless a fixed aspect plot is inserted in which case it will allow the dimension to expand or contract to match the aspect ratio of the content"
         },
         {
           "kind": "choice",
@@ -113,7 +119,8 @@
           "group": "Guides and axes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string specifying how guides should be treated in the layout. ‘'collect'’ will collect guides below to the given nesting level, removing duplicates. ‘'keep'’ will stop collection at this level and let guides be placed alongside their plot. ‘auto’ will allow guides to be collected if a upper level tries, but place them alongside the plot if not. If you modify default guide \"position\" with theme(legend.position=...) while also collecting guides you must apply that change to…"
         },
         {
           "kind": "choice",
@@ -128,7 +135,8 @@
           "group": "Guides and axes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string specifying how axes should be treated. ‘'keep'’ will retain all axes in individual plots. ‘'collect'’ will remove duplicated axes when placed in the same run of rows or columns of the layout. ‘'collect_x'’ and ‘'collect_y'’ will remove duplicated x-axes in the columns or duplicated y-axes in the rows respectively."
         },
         {
           "kind": "choice",
@@ -143,7 +151,8 @@
           "group": "Guides and axes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string specifying how axis titltes should be treated. ‘'keep'’ will retain all axis titles in individual plots. ‘'collect'’ will remove duplicated titles in one direction and merge titles in the opposite direction. ‘'collect_x'’ and ‘'collect_y'’ control this for x-axis titles and y-axis titles respectively."
         },
         {
           "kind": "choice",
@@ -156,7 +165,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string (‘'keep'’ or ‘'new'’) to indicate how auto-tagging should behave. See ‘plot_annotation()’."
         }
       ],
       "plot": [
@@ -178,7 +188,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Text strings to use for the various plot annotations."
         },
         {
           "kind": "string",
@@ -190,7 +201,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Text strings to use for the various plot annotations."
         },
         {
           "kind": "string",
@@ -202,7 +214,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Text strings to use for the various plot annotations."
         },
         {
           "kind": "choice",
@@ -218,7 +231,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character vector defining the enumeration format to use at each level. Possible values are ‘'a'’ for lowercase letters, ‘'A'’ for uppercase letters, ‘'1'’ for numbers, ‘'i'’ for lowercase Roman numerals, and ‘'I'’ for uppercase Roman numerals. It can also be a list containing character vectors defining arbitrary tag sequences. If any element in the list is a scalar and one of ‘'a'’, ‘'A'’, ‘'1'’, 'i, or ‘'I'’, this level will be expanded to the expected sequence."
         },
         {
           "kind": "string",
@@ -230,7 +244,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Strings that should appear before or after the tag."
         },
         {
           "kind": "string",
@@ -242,7 +257,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Strings that should appear before or after the tag."
         },
         {
           "kind": "string",
@@ -254,7 +270,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A separator between different tag levels"
         },
         {
           "kind": "exprchoice",
@@ -267,7 +284,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ggplot theme specification to use for the plot. Only elements related to the titles as well as plot margin and background is used."
         }
       ],
       "plot": [
@@ -293,7 +311,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "multiple ‘ggplot’s or a list containing ‘ggplot’ objects"
         },
         {
           "kind": "number",
@@ -307,7 +326,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The dimensions of the grid to create - if both are ‘NULL’ it will use the same logic as facet_wrap() to set the dimensions"
         },
         {
           "kind": "number",
@@ -321,7 +341,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The dimensions of the grid to create - if both are ‘NULL’ it will use the same logic as facet_wrap() to set the dimensions"
         },
         {
           "kind": "logical",
@@ -330,7 +351,8 @@
           "group": "Grid",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Analogous to ‘byrow’ in matrix(). If ‘FALSE’ the plots will be filled in in column-major order"
         },
         {
           "kind": "exprchoice",
@@ -346,7 +368,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Specification of the location of areas in the layout. Can either be specified as a text string or by concatenating calls to ‘area()’ together. See the examples for further information on use."
         },
         {
           "kind": "exprchoice",
@@ -360,7 +383,8 @@
           "group": "Sizes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The relative widths and heights of each column and row in the grid. Will get repeated to match the dimensions of the grid. The special value of ‘NA’/-1null will behave as 1null unless a fixed aspect plot is inserted in which case it will allow the dimension to expand or contract to match the aspect ratio of the content"
         },
         {
           "kind": "exprchoice",
@@ -374,7 +398,8 @@
           "group": "Sizes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The relative widths and heights of each column and row in the grid. Will get repeated to match the dimensions of the grid. The special value of ‘NA’/-1null will behave as 1null unless a fixed aspect plot is inserted in which case it will allow the dimension to expand or contract to match the aspect ratio of the content"
         },
         {
           "kind": "choice",
@@ -388,7 +413,8 @@
           "group": "Guides and axes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string specifying how guides should be treated in the layout. ‘'collect'’ will collect guides below to the given nesting level, removing duplicates. ‘'keep'’ will stop collection at this level and let guides be placed alongside their plot. ‘auto’ will allow guides to be collected if a upper level tries, but place them alongside the plot if not. If you modify default guide \"position\" with theme(legend.position=...) while also collecting guides you must apply that change to…"
         },
         {
           "kind": "choice",
@@ -403,7 +429,8 @@
           "group": "Guides and axes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string specifying how axes should be treated. ‘'keep'’ will retain all axes in individual plots. ‘'collect'’ will remove duplicated axes when placed in the same run of rows or columns of the layout. ‘'collect_x'’ and ‘'collect_y'’ will remove duplicated x-axes in the columns or duplicated y-axes in the rows respectively."
         },
         {
           "kind": "choice",
@@ -418,7 +445,8 @@
           "group": "Guides and axes",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string specifying how axis titltes should be treated. ‘'keep'’ will retain all axis titles in individual plots. ‘'collect'’ will remove duplicated titles in one direction and merge titles in the opposite direction. ‘'collect_x'’ and ‘'collect_y'’ control this for x-axis titles and y-axis titles respectively."
         },
         {
           "kind": "choice",
@@ -431,7 +459,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string (‘'keep'’ or ‘'new'’) to indicate how auto-tagging should behave. See ‘plot_annotation()’."
         }
       ],
       "plot": [
@@ -456,7 +485,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A grob, ggplot, patchwork, formula, raster, nativeRaster, or gt object to add as an inset"
         },
         {
           "kind": "number",
@@ -468,7 +498,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "numerics or units giving the location of the outer bounds. If given as numerics they will be converted to ‘npc’ units."
         },
         {
           "kind": "number",
@@ -480,7 +511,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "numerics or units giving the location of the outer bounds. If given as numerics they will be converted to ‘npc’ units."
         },
         {
           "kind": "number",
@@ -492,7 +524,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "numerics or units giving the location of the outer bounds. If given as numerics they will be converted to ‘npc’ units."
         },
         {
           "kind": "number",
@@ -504,7 +537,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "numerics or units giving the location of the outer bounds. If given as numerics they will be converted to ‘npc’ units."
         },
         {
           "kind": "choice",
@@ -518,7 +552,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Specifies what ‘left’, ‘bottom’, etc should be relative to. Either ‘'panel'’ (default), ‘'plot'’, or ‘'full'’."
         },
         {
           "kind": "logical",
@@ -527,7 +562,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Logical. Should the inset be placed on top of the other plot or below (but above the background)?"
         },
         {
           "kind": "logical",
@@ -536,7 +572,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Logical. Should clipping be performed on the inset?"
         },
         {
           "kind": "logical",
@@ -545,7 +582,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Logical. Should autotagging ignore the inset?"
         }
       ],
       "plot": [

@@ -38,7 +38,8 @@
           "suggest": "drv",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘shape’ aesthetic controls the symbols of points, and can be specified with an integer (between 0 and 25), a single character (which uses that character as the plotting symbol), a ‘.’ to draw the smallest rectangle that is visible (i.e., about one pixel), an ‘NA’ to draw nothing, or a mapping to a discrete variable. Symbols and filled shapes are described in the examples below."
         },
         {
           "name": "colour",
@@ -62,7 +63,8 @@
           "suggest": "drv",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "fill",
@@ -86,7 +88,8 @@
           "suggest": "drv",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘fill’ aesthetic only applies to shapes 21-25."
         },
         {
           "name": "size",
@@ -110,7 +113,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘size’ aesthetic control the size of points and text, and can be specified with a numerical value (in millimetres) or via a mapping to a continuous variable."
         },
         {
           "name": "alpha",
@@ -134,7 +138,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "stroke",
@@ -158,7 +163,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "data_id",
@@ -186,7 +192,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Identifier to associate with one or more elements. This is mandatory parameter if hover and selection interactivity is desired. Identifiers are available as reactive input values in Shiny applications."
         },
         {
           "name": "tooltip",
@@ -214,7 +221,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Tooltip text to associate with one or more elements. If this is supplied a tooltip is shown when the element is hovered. Plain text or html is supported."
         },
         {
           "name": "onclick",
@@ -238,7 +246,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Javascript code to associate with one or more elements. This code will be executed when the element is clicked."
         },
         {
           "name": "hover_css",
@@ -263,7 +272,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Individual css style associate with one or more elements. This css style is applied when the element is hovered and overrides the default style, set via ‘opts_hover()’, ‘opts_hover_key()’ or ‘opts_hover_theme()’. It can also be constructed with ‘girafe_css()’, to give more control over the css for different element types (see ‘opts_hover()’ note)."
         },
         {
           "name": "selected_css",
@@ -288,7 +298,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Individual css style associate with one or more elements. This css style is applied when the element is selected and overrides the default style, set via ‘opts_selection()’, ‘opts_selection_key()’ or ‘opts_selection_theme()’. It can also be constructed with ‘girafe_css()’, to give more control over the css for different element types (see ‘opts_selection()’ note)."
         },
         {
           "name": "tooltip_fill",
@@ -312,7 +323,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Color to use for tooltip background when ‘opts_tooltip()’ ‘use_fill’ is TRUE. Useful for setting the tooltip background color in ‘geom_text_interactive()’ or ‘geom_label_interactive()’, when the geom text color may be the same as the tooltip text color."
         },
         {
           "kind": "choice",
@@ -331,7 +343,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A position adjustment to use on the data for this layer. This can be used in various ways, including to prevent overplotting and improving the display. The ‘position’ argument accepts the following: • The result of calling a position function, such as ‘position_jitter()’. This method allows for passing extra arguments to the position."
         },
         {
           "kind": "logical",
@@ -340,7 +353,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display. To include legend keys for all levels, even when no data exists, use ‘TRUE’. If ‘NA’, all levels are shown in legend, but unobserved levels are omitted."
         }
       ],
       "plot": [
@@ -369,7 +383,8 @@
           "valueKind": "colour",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "fill",
@@ -383,7 +398,8 @@
           "valueKind": "colour",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "linewidth",
@@ -398,7 +414,8 @@
           "suggest": "Freq",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "linetype",
@@ -421,7 +438,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "alpha",
@@ -436,7 +454,8 @@
           "suggest": "Freq",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "width",
@@ -451,7 +470,8 @@
           "suggest": "Freq",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the element along the x dimension."
         },
         {
           "name": "data_id",
@@ -470,7 +490,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Identifier to associate with one or more elements. This is mandatory parameter if hover and selection interactivity is desired. Identifiers are available as reactive input values in Shiny applications."
         },
         {
           "name": "tooltip",
@@ -489,7 +510,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Tooltip text to associate with one or more elements. If this is supplied a tooltip is shown when the element is hovered. Plain text or html is supported."
         },
         {
           "name": "onclick",
@@ -504,7 +526,8 @@
           "suggest": "Freq",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Javascript code to associate with one or more elements. This code will be executed when the element is clicked."
         },
         {
           "name": "hover_css",
@@ -520,7 +543,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Individual css style associate with one or more elements. This css style is applied when the element is hovered and overrides the default style, set via ‘opts_hover()’, ‘opts_hover_key()’ or ‘opts_hover_theme()’. It can also be constructed with ‘girafe_css()’, to give more control over the css for different element types (see ‘opts_hover()’ note)."
         },
         {
           "name": "selected_css",
@@ -536,7 +560,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Individual css style associate with one or more elements. This css style is applied when the element is selected and overrides the default style, set via ‘opts_selection()’, ‘opts_selection_key()’ or ‘opts_selection_theme()’. It can also be constructed with ‘girafe_css()’, to give more control over the css for different element types (see ‘opts_selection()’ note)."
         },
         {
           "name": "tooltip_fill",
@@ -551,7 +576,8 @@
           "suggest": "Freq",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Color to use for tooltip background when ‘opts_tooltip()’ ‘use_fill’ is TRUE. Useful for setting the tooltip background color in ‘geom_text_interactive()’ or ‘geom_label_interactive()’, when the geom text color may be the same as the tooltip text color."
         },
         {
           "kind": "choice",
@@ -566,7 +592,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A position adjustment to use on the data for this layer. This can be used in various ways, including to prevent overplotting and improving the display. The ‘position’ argument accepts the following: • The result of calling a position function, such as ‘position_jitter()’. This method allows for passing extra arguments to the position."
         },
         {
           "kind": "number",
@@ -575,7 +602,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Adjustment for column placement. Set to ‘0.5’ by default, meaning that columns will be centered about axis breaks. Set to ‘0’ or ‘1’ to place columns to the left/right of axis breaks. Note that this argument may have unintended behaviour when used with alternative positions, e.g. ‘position_dodge()’."
         },
         {
           "kind": "string",
@@ -587,7 +615,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line end style (round, butt, square)."
         },
         {
           "kind": "string",
@@ -599,7 +628,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line join style (round, mitre, bevel)."
         },
         {
           "kind": "logical",
@@ -608,7 +638,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display. To include legend keys for all levels, even when no data exists, use ‘TRUE’. If ‘NA’, all levels are shown in legend, but unobserved levels are omitted."
         }
       ],
       "plot": [
@@ -652,7 +683,8 @@
           "suggest": "drv",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "fill",
@@ -676,7 +708,8 @@
           "suggest": "drv",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "size",
@@ -701,7 +734,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘size’ aesthetic control the size of points and text, and can be specified with a numerical value (in millimetres) or via a mapping to a continuous variable."
         },
         {
           "name": "alpha",
@@ -726,7 +760,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "shape",
@@ -751,7 +786,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘shape’ aesthetic controls the symbols of points, and can be specified with an integer (between 0 and 25), a single character (which uses that character as the plotting symbol), a ‘.’ to draw the smallest rectangle that is visible (i.e., about one pixel), an ‘NA’ to draw nothing, or a mapping to a discrete variable. Symbols and filled shapes are described in the examples below."
         },
         {
           "name": "linetype",
@@ -785,7 +821,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "linewidth",
@@ -810,7 +847,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "width",
@@ -835,7 +873,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the element along the x dimension."
         },
         {
           "name": "data_id",
@@ -863,7 +902,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Identifier to associate with one or more elements. This is mandatory parameter if hover and selection interactivity is desired. Identifiers are available as reactive input values in Shiny applications."
         },
         {
           "name": "tooltip",
@@ -891,7 +931,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Tooltip text to associate with one or more elements. If this is supplied a tooltip is shown when the element is hovered. Plain text or html is supported."
         },
         {
           "name": "onclick",
@@ -915,7 +956,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Javascript code to associate with one or more elements. This code will be executed when the element is clicked."
         },
         {
           "name": "hover_css",
@@ -940,7 +982,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Individual css style associate with one or more elements. This css style is applied when the element is hovered and overrides the default style, set via ‘opts_hover()’, ‘opts_hover_key()’ or ‘opts_hover_theme()’. It can also be constructed with ‘girafe_css()’, to give more control over the css for different element types (see ‘opts_hover()’ note)."
         },
         {
           "name": "selected_css",
@@ -965,7 +1008,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Individual css style associate with one or more elements. This css style is applied when the element is selected and overrides the default style, set via ‘opts_selection()’, ‘opts_selection_key()’ or ‘opts_selection_theme()’. It can also be constructed with ‘girafe_css()’, to give more control over the css for different element types (see ‘opts_selection()’ note)."
         },
         {
           "name": "tooltip_fill",
@@ -989,7 +1033,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Color to use for tooltip background when ‘opts_tooltip()’ ‘use_fill’ is TRUE. Useful for setting the tooltip background color in ‘geom_text_interactive()’ or ‘geom_label_interactive()’, when the geom text color may be the same as the tooltip text color."
         },
         {
           "kind": "logical",
@@ -998,7 +1043,8 @@
           "group": "Outliers",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Whether to display (‘TRUE’) or discard (‘FALSE’) outliers from the plot. Hiding or discarding outliers can be useful when, for example, raw data points need to be displayed on top of the boxplot. By discarding outliers, the axis limits will adapt to the box and whiskers only, not the full data range. If outliers need to be hidden and the axes needs to show the full data range, please use ‘outlier.shape = NA’ instead."
         },
         {
           "kind": "colour",
@@ -1007,7 +1053,8 @@
           "group": "Outliers",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for outliers. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "colour",
@@ -1016,7 +1063,8 @@
           "group": "Outliers",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for outliers. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "number",
@@ -1025,7 +1073,8 @@
           "group": "Outliers",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for outliers. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "number",
@@ -1034,7 +1083,8 @@
           "group": "Outliers",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for outliers. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "number",
@@ -1043,7 +1093,8 @@
           "group": "Outliers",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for outliers. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "number",
@@ -1052,7 +1103,8 @@
           "group": "Outliers",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for outliers. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "colour",
@@ -1061,7 +1113,8 @@
           "group": "Whiskers and staples",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the whiskers. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "choice",
@@ -1078,7 +1131,8 @@
           "group": "Whiskers and staples",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the whiskers. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "number",
@@ -1087,7 +1141,8 @@
           "group": "Whiskers and staples",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the whiskers. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "colour",
@@ -1096,7 +1151,8 @@
           "group": "Whiskers and staples",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the staples. Set to ‘NULL’ to inherit from the data's aesthetics. Note that staples don't appear unless the ‘staplewidth’ argument is set to a non-zero size."
         },
         {
           "kind": "choice",
@@ -1113,7 +1169,8 @@
           "group": "Whiskers and staples",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the staples. Set to ‘NULL’ to inherit from the data's aesthetics. Note that staples don't appear unless the ‘staplewidth’ argument is set to a non-zero size."
         },
         {
           "kind": "number",
@@ -1122,7 +1179,8 @@
           "group": "Whiskers and staples",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the staples. Set to ‘NULL’ to inherit from the data's aesthetics. Note that staples don't appear unless the ‘staplewidth’ argument is set to a non-zero size."
         },
         {
           "kind": "number",
@@ -1131,7 +1189,8 @@
           "group": "Whiskers and staples",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The relative width of staples to the width of the box. Staples mark the ends of the whiskers with a line."
         },
         {
           "kind": "colour",
@@ -1140,7 +1199,8 @@
           "group": "Median line",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the median line. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "choice",
@@ -1157,7 +1217,8 @@
           "group": "Median line",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the median line. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "number",
@@ -1166,7 +1227,8 @@
           "group": "Median line",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the median line. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "colour",
@@ -1175,7 +1237,8 @@
           "group": "Box",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the boxes. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "choice",
@@ -1192,7 +1255,8 @@
           "group": "Box",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the boxes. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "number",
@@ -1201,7 +1265,8 @@
           "group": "Box",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Default aesthetics for the boxes. Set to ‘NULL’ to inherit from the data's aesthetics."
         },
         {
           "kind": "choice",
@@ -1215,7 +1280,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A position adjustment to use on the data for this layer. This can be used in various ways, including to prevent overplotting and improving the display. The ‘position’ argument accepts the following: • The result of calling a position function, such as ‘position_jitter()’. This method allows for passing extra arguments to the position."
         },
         {
           "kind": "logical",
@@ -1224,7 +1290,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘FALSE’ (default) make a standard box plot. If ‘TRUE’, make a notched box plot. Notches are used to compare groups; if the notches of two boxes do not overlap, this suggests that the medians are significantly different."
         },
         {
           "kind": "number",
@@ -1233,7 +1300,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "For a notched box plot, width of the notch relative to the body (defaults to ‘notchwidth = 0.5’)."
         },
         {
           "kind": "logical",
@@ -1242,7 +1310,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘FALSE’ (default) make a standard box plot. If ‘TRUE’, boxes are drawn with widths proportional to the square-roots of the number of observations in the groups (possibly weighted, using the ‘weight’ aesthetic)."
         },
         {
           "kind": "choice",
@@ -1255,7 +1324,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The orientation of the layer. The default (‘NA’) automatically determines the orientation from the aesthetic mapping. In the rare event that this fails it can be given explicitly by setting ‘orientation’ to either ‘\"x\"’ or ‘\"y\"’. See the _Orientation_ section for more detail."
         },
         {
           "kind": "logical",
@@ -1264,7 +1334,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display. To include legend keys for all levels, even when no data exists, use ‘TRUE’. If ‘NA’, all levels are shown in legend, but unobserved levels are omitted."
         }
       ],
       "plot": [
@@ -1294,7 +1365,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "ggplot object to print. Argument ‘code’ will be ignored if this argument is supplied."
         },
         {
           "kind": "number",
@@ -1303,7 +1375,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "the default pointsize of plotted text in pixels, default to 12."
         },
         {
           "kind": "number",
@@ -1312,7 +1385,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The width and height of the graphics region in inches. The default values are 6 and 5 inches. This will define the aspect ratio of the graphic as it will be used to define viewbox attribute of the SVG result."
         },
         {
           "kind": "number",
@@ -1321,7 +1395,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The width and height of the graphics region in inches. The default values are 6 and 5 inches. This will define the aspect ratio of the graphic as it will be used to define viewbox attribute of the SVG result."
         },
         {
           "kind": "exprchoice",
@@ -1339,7 +1414,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "a list of options for girafe rendering, see ‘opts_tooltip()’, ‘opts_hover()’, ‘opts_selection()’, ..."
         },
         {
           "kind": "logical",
@@ -1348,7 +1424,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "whether to check if fonts families found in the ggplot are registered with 'systemfonts'."
         },
         {
           "kind": "logical",
@@ -1357,7 +1434,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "whether to check if fonts families found in the ggplot are found in the ‘dependencies’ list."
         }
       ],
       "plot": [
@@ -1389,7 +1467,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "css to associate with elements when they are hovered. It must be a scalar character. It can also be constructed with ‘girafe_css()’, to give more control over the css for different element types."
         },
         {
           "kind": "logical",
@@ -1398,7 +1477,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "if TRUE, in Shiny context, hovering will set Shiny input values."
         },
         {
           "kind": "number",
@@ -1407,7 +1487,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "a scalar positive number defining the maximum distance to use when using the ‘hover_nearest’ interactive parameter feature. By default (‘NULL’) it's set to ‘Infinity’ which means that there is no distance limit. Setting it to 50, for example, it will hover the nearest element that has at maximum 50 SVG units (pixels) distance from the mouse cursor."
         },
         {
           "kind": "logical",
@@ -1416,7 +1497,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "if TRUE, hovering a legend/guide element (‘key-id’) will also highlight the corresponding geometry elements (‘data-id’) and vice versa."
         }
       ],
       "plot": [
@@ -1444,7 +1526,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "extra css (added to ‘position: absolute;pointer-events: none;’) used to customize tooltip area."
         },
         {
           "kind": "number",
@@ -1453,7 +1536,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "tooltip x and y offset"
         },
         {
           "kind": "number",
@@ -1462,7 +1546,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "tooltip x and y offset"
         },
         {
           "kind": "logical",
@@ -1471,7 +1556,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "should the cursor position be used to position tooltip (in addition to offx and offy). Setting to TRUE will have no effect in the RStudio browser windows."
         },
         {
           "kind": "number",
@@ -1480,7 +1566,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "tooltip background opacity"
         },
         {
           "kind": "logical",
@@ -1489,7 +1576,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical, use fill and stroke properties to color tooltip."
         },
         {
           "kind": "logical",
@@ -1498,7 +1586,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical, use fill and stroke properties to color tooltip."
         },
         {
           "kind": "number",
@@ -1507,7 +1596,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The duration in milliseconds of the transition associated with tooltip display."
         },
         {
           "kind": "number",
@@ -1516,7 +1606,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The duration in milliseconds of the transition associated with tooltip end of display."
         },
         {
           "kind": "choice",
@@ -1530,7 +1621,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Defines the container used for the tooltip element. It can be one of \"auto\" (default), \"doc\" or \"container\"."
         },
         {
           "kind": "number",
@@ -1539,7 +1631,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "tooltip css z-index, default to 999."
         }
       ],
       "plot": [
@@ -1567,7 +1660,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "css to associate with elements when they are selected. It must be a scalar character. It can also be constructed with ‘girafe_css()’, to give more control over the css for different element types."
         },
         {
           "kind": "choice",
@@ -1581,7 +1675,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "selection mode (\"single\", \"multiple\", \"none\") when widget is in a Shiny application."
         },
         {
           "kind": "logical",
@@ -1593,7 +1688,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "disable selections when not running within a Shiny application. Defaults to ‘TRUE’ because selection is primarily designed for Shiny interactivity, where selected elements can be captured as reactive values. Set to ‘FALSE’ only to demonstrate the selection/lasso feature in standalone HTML pages (e.g. in documentation examples or R Markdown output)."
         },
         {
           "kind": "expr",
@@ -1606,7 +1702,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "character vector, id to be selected when the graph will be initialized."
         },
         {
           "kind": "logical",
@@ -1615,7 +1712,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "if TRUE, selecting a legend/guide element (‘key-id’) will also select the corresponding geometry elements (‘data-id’) and vice versa."
         }
       ],
       "plot": [
@@ -1647,7 +1745,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Position of the toolbar relative to the plot. One of 'top', 'bottom', 'topleft', 'topright', 'bottomleft', 'bottomright'"
         },
         {
           "kind": "logical",
@@ -1656,7 +1755,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Show (TRUE) or hide (FALSE) the 'download png' button."
         },
         {
           "kind": "string",
@@ -1668,7 +1768,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The default basename (without .png extension) to use for the png file."
         },
         {
           "kind": "expr",
@@ -1680,7 +1781,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A character vector with the names of the buttons or button groups to be hidden from the toolbar. This allows full customization of which buttons appear."
         },
         {
           "kind": "logical",
@@ -1689,7 +1791,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "if FALSE (default), the toolbar will float above the graphic, if TRUE, the toolbar will be fixed and always visible."
         },
         {
           "kind": "number",
@@ -1698,7 +1801,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The duration in milliseconds of the transition associated with toolbar display."
         },
         {
           "kind": "number",
@@ -1707,7 +1811,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The duration in milliseconds of the transition associated with toolbar end of display."
         }
       ],
       "plot": [
@@ -1731,7 +1836,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If FALSE, graphic will not be resized and the dimensions are exactly those of the svg. If TRUE the graphic will be resize to fit its container"
         },
         {
           "kind": "number",
@@ -1740,7 +1846,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "widget width ratio (0 < width <= 1)."
         }
       ],
       "plot": [

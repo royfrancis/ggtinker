@@ -319,6 +319,7 @@
     const kind = spec.kind;
     let blank = null;
 
+    if (spec.help) body.append(h(doc, "p", { class: "gt-arg-help", text: spec.help }));
     if (spec.inherits && spec.inherits.length) {
       body.append(h(doc, "div", { class: "gt-inherit", text: "inherits from: " + spec.inherits.join(", ") }));
     }
@@ -449,13 +450,9 @@
     const doc = (opts && opts.document) || root.document;
     const dispatch = () => rootEl.dispatchEvent(new doc.defaultView.Event("input", { bubbles: true }));
     const onChange = () => commit();
-    const GROUP_NAME = "gt-groups";
-    const groupEls = [];
-    const mkGroup = (title, content, open, extra) => {
-      const d = h(doc, "details", { class: "gt-group", name: GROUP_NAME, open }, h(doc, "summary", {}, h(doc, "span", { class: "gt-gtitle", text: title }), extra || null), content);
-      groupEls.push(d);
-      return d;
-    };
+    const mkGroup = (title, content, open, extra) =>
+      h(doc, "details", { class: "gt-group", open },
+        h(doc, "summary", {}, h(doc, "span", { class: "gt-gtitle", text: title }), extra || null), content);
 
     // --- plot setup group: function picker (if several functions) and the topic's own controls
     const setupCtl = {}; // id -> control
@@ -618,13 +615,10 @@
         for (const g of b.groupInfo) {
           const any = g.rows.some(hit);
           g.el.hidden = !any;
-          if (text) g.el.removeAttribute("name"); else g.el.setAttribute("name", GROUP_NAME);
           if (text && any && name === activeFn()) g.el.open = true;
         }
-        if (!text) for (const g of b.groupInfo) g.el.open = false;
       }
       setupGroup.hidden = text !== "";
-      if (!text) setupGroup.open = true;
     }
     search.addEventListener("input", applyFilter);
 

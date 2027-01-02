@@ -36,7 +36,8 @@
           "valueKind": "colour",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "size",
@@ -60,7 +61,8 @@
           "suggest": "mpg",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘size’ aesthetic control the size of points and text, and can be specified with a numerical value (in millimetres) or via a mapping to a continuous variable."
         },
         {
           "name": "angle",
@@ -85,7 +87,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Angle (in [0, 360])"
         },
         {
           "name": "alpha",
@@ -109,7 +112,8 @@
           "suggest": "mpg",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "family",
@@ -138,7 +142,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The typeface to use. The validity of this value will depend on the graphics device being used for rendering the plot. See the systemfonts vignette for guidance on the best way to access fonts installed on your computer. The values ‘\"sans\"’, ‘\"serif\"’, and ‘\"mono\"’ should always be valid and will select the default typeface for the respective styles. However, what is considered default is dependant on the graphics device and the operating system."
         },
         {
           "name": "fontface",
@@ -168,7 +173,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Font face (\"plain\", \"italic\", \"bold\", \"bold.italic\")"
         },
         {
           "name": "lineheight",
@@ -192,7 +198,8 @@
           "suggest": "mpg",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line height"
         },
         {
           "name": "hjust",
@@ -217,7 +224,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The arguments ‘hjust’ and ‘vjust’ are supported, but they only control the initial positioning, so repulsive forces may disrupt alignment. Alignment with ‘hjust’ will be preserved if labels only move up and down by using ‘direction=\"y\"’. For ‘vjust’, use ‘direction=\"x\"’."
         },
         {
           "name": "vjust",
@@ -242,7 +250,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The arguments ‘hjust’ and ‘vjust’ are supported, but they only control the initial positioning, so repulsive forces may disrupt alignment. Alignment with ‘hjust’ will be preserved if labels only move up and down by using ‘direction=\"y\"’. For ‘vjust’, use ‘direction=\"x\"’."
         },
         {
           "name": "point.size",
@@ -267,7 +276,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Size of the data point that repels the label."
         },
         {
           "name": "segment.linetype",
@@ -301,7 +311,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Pattern of the connector between the label and the point."
         },
         {
           "name": "segment.colour",
@@ -326,7 +337,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour of the connector from the text label to its point."
         },
         {
           "name": "segment.size",
@@ -351,7 +363,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Thickness of the label connector."
         },
         {
           "name": "segment.alpha",
@@ -376,7 +389,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Opacity of the label connector."
         },
         {
           "name": "segment.curvature",
@@ -401,7 +415,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Use zero for a straight connector, a negative value to bend left, or a positive value to bend right."
         },
         {
           "name": "segment.angle",
@@ -426,7 +441,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Angle from 0 to 180 degrees. Below 90, the control points shift toward the start of the connector."
         },
         {
           "name": "segment.ncp",
@@ -451,7 +467,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Number of control points in the connector curve. More points give a smoother curve."
         },
         {
           "name": "bg.colour",
@@ -476,7 +493,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour of the shadow behind the text."
         },
         {
           "name": "bg.r",
@@ -501,7 +519,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Radius of the text shadow."
         },
         {
           "kind": "choice",
@@ -521,7 +540,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Position adjustment, either as a string, or the result of a call to a position adjustment function."
         },
         {
           "kind": "number",
@@ -530,7 +550,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Horizontal and vertical adjustments to nudge the starting position of each text label. The units for ‘nudge_x’ and ‘nudge_y’ are the same as for the data units on the x-axis and y-axis."
         },
         {
           "kind": "number",
@@ -539,7 +560,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Horizontal and vertical adjustments to nudge the starting position of each text label. The units for ‘nudge_x’ and ‘nudge_y’ are the same as for the data units on the x-axis and y-axis."
         },
         {
           "kind": "exprchoice",
@@ -553,7 +575,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes. Text labels will be constrained to these limits. By default, text labels are constrained to the entire plot area."
         },
         {
           "kind": "exprchoice",
@@ -567,7 +590,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes. Text labels will be constrained to these limits. By default, text labels are constrained to the entire plot area."
         },
         {
           "kind": "choice",
@@ -581,7 +605,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "\"both\", \"x\", or \"y\" - direction in which to adjust position of labels"
         },
         {
           "kind": "number",
@@ -597,7 +622,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Random seed passed to ‘set.seed’. Defaults to ‘NA’, which means that ‘set.seed’ will not be called."
         },
         {
           "kind": "number",
@@ -606,7 +632,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Amount of padding around bounding box, as unit or number. Defaults to 0.25. (Default unit is lines, but other units can be specified by passing ‘unit(x, \"units\")’)."
         },
         {
           "kind": "number",
@@ -615,7 +642,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Amount of padding around labeled point, as unit or number. Defaults to 0. (Default unit is lines, but other units can be specified by passing ‘unit(x, \"units\")’)."
         },
         {
           "kind": "number",
@@ -624,7 +652,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Force of repulsion between overlapping text labels. Defaults to 1."
         },
         {
           "kind": "number",
@@ -633,7 +662,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Force of attraction between a text label and its corresponding data point. Defaults to 1."
         },
         {
           "kind": "number",
@@ -642,7 +672,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Maximum number of seconds to try to resolve overlaps. Defaults to 0.5."
         },
         {
           "kind": "number",
@@ -651,7 +682,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Maximum number of iterations to try to resolve overlaps. Defaults to 10000."
         },
         {
           "kind": "number",
@@ -664,7 +696,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Exclude text labels when they overlap too many other things. For each text label, we count how many other text labels or other data points it overlaps, and exclude the text label if it has too many overlaps. Defaults to 10."
         },
         {
           "kind": "number",
@@ -673,7 +706,8 @@
           "group": "Segments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Skip drawing segments shorter than this, as unit or number. Defaults to 0.5. (Default unit is lines, but other units can be specified by passing ‘unit(x, \"units\")’)."
         },
         {
           "kind": "exprchoice",
@@ -686,7 +720,8 @@
           "group": "Segments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "specification for arrow heads, as created by ‘arrow’"
         },
         {
           "kind": "logical",
@@ -698,7 +733,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If TRUE, the labels will be parsed into expressions and displayed as described in ?plotmath"
         },
         {
           "kind": "logical",
@@ -707,7 +743,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes."
         },
         {
           "kind": "logical",
@@ -716,7 +753,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, some diagnostics of the repel algorithm are printed"
         }
       ],
       "plot": [
@@ -751,7 +789,8 @@
           "valueKind": "colour",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "fill",
@@ -774,7 +813,8 @@
           "valueKind": "colour",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Currently ‘geom_label_repel’ does not support the ‘rot’ argument and is considerably slower than ‘geom_text_repel’. The ‘fill’ aesthetic controls the background colour of the label."
         },
         {
           "name": "size",
@@ -798,7 +838,8 @@
           "suggest": "mpg",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘size’ aesthetic control the size of points and text, and can be specified with a numerical value (in millimetres) or via a mapping to a continuous variable."
         },
         {
           "name": "angle",
@@ -823,7 +864,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Angle (in [0, 360])"
         },
         {
           "name": "alpha",
@@ -847,7 +889,8 @@
           "suggest": "mpg",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "family",
@@ -876,7 +919,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The typeface to use. The validity of this value will depend on the graphics device being used for rendering the plot. See the systemfonts vignette for guidance on the best way to access fonts installed on your computer. The values ‘\"sans\"’, ‘\"serif\"’, and ‘\"mono\"’ should always be valid and will select the default typeface for the respective styles. However, what is considered default is dependant on the graphics device and the operating system."
         },
         {
           "name": "fontface",
@@ -906,7 +950,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Font face (\"plain\", \"italic\", \"bold\", \"bold.italic\")"
         },
         {
           "name": "lineheight",
@@ -930,7 +975,8 @@
           "suggest": "mpg",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line height"
         },
         {
           "name": "hjust",
@@ -955,7 +1001,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The arguments ‘hjust’ and ‘vjust’ are supported, but they only control the initial positioning, so repulsive forces may disrupt alignment. Alignment with ‘hjust’ will be preserved if labels only move up and down by using ‘direction=\"y\"’. For ‘vjust’, use ‘direction=\"x\"’."
         },
         {
           "name": "vjust",
@@ -980,7 +1027,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The arguments ‘hjust’ and ‘vjust’ are supported, but they only control the initial positioning, so repulsive forces may disrupt alignment. Alignment with ‘hjust’ will be preserved if labels only move up and down by using ‘direction=\"y\"’. For ‘vjust’, use ‘direction=\"x\"’."
         },
         {
           "name": "point.size",
@@ -1005,7 +1053,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Size of the data point that repels the label."
         },
         {
           "name": "segment.linetype",
@@ -1039,7 +1088,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Pattern of the connector between the label and the point."
         },
         {
           "name": "segment.colour",
@@ -1064,7 +1114,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Colour of the connector from the text label to its point."
         },
         {
           "name": "segment.size",
@@ -1089,7 +1140,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Thickness of the label connector."
         },
         {
           "name": "segment.alpha",
@@ -1114,7 +1166,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Opacity of the label connector."
         },
         {
           "name": "segment.curvature",
@@ -1139,7 +1192,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Use zero for a straight connector, a negative value to bend left, or a positive value to bend right."
         },
         {
           "name": "segment.angle",
@@ -1164,7 +1218,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Angle from 0 to 180 degrees. Below 90, the control points shift toward the start of the connector."
         },
         {
           "name": "segment.ncp",
@@ -1189,7 +1244,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Number of control points in the connector curve. More points give a smoother curve."
         },
         {
           "kind": "choice",
@@ -1209,7 +1265,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Position adjustment, either as a string, or the result of a call to a position adjustment function."
         },
         {
           "kind": "number",
@@ -1218,7 +1275,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Horizontal and vertical adjustments to nudge the starting position of each text label. The units for ‘nudge_x’ and ‘nudge_y’ are the same as for the data units on the x-axis and y-axis."
         },
         {
           "kind": "number",
@@ -1227,7 +1285,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Horizontal and vertical adjustments to nudge the starting position of each text label. The units for ‘nudge_x’ and ‘nudge_y’ are the same as for the data units on the x-axis and y-axis."
         },
         {
           "kind": "exprchoice",
@@ -1241,7 +1300,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes. Text labels will be constrained to these limits. By default, text labels are constrained to the entire plot area."
         },
         {
           "kind": "exprchoice",
@@ -1255,7 +1315,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes. Text labels will be constrained to these limits. By default, text labels are constrained to the entire plot area."
         },
         {
           "kind": "choice",
@@ -1269,7 +1330,8 @@
           "group": "Placement",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "\"both\", \"x\", or \"y\" - direction in which to adjust position of labels"
         },
         {
           "kind": "number",
@@ -1285,7 +1347,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Random seed passed to ‘set.seed’. Defaults to ‘NA’, which means that ‘set.seed’ will not be called."
         },
         {
           "kind": "number",
@@ -1294,7 +1357,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Amount of padding around bounding box, as unit or number. Defaults to 0.25. (Default unit is lines, but other units can be specified by passing ‘unit(x, \"units\")’)."
         },
         {
           "kind": "number",
@@ -1303,7 +1367,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Amount of padding around label, as unit or number. Defaults to 0.25. (Default unit is lines, but other units can be specified by passing ‘unit(x, \"units\")’)."
         },
         {
           "kind": "number",
@@ -1312,7 +1377,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Amount of padding around labeled point, as unit or number. Defaults to 0. (Default unit is lines, but other units can be specified by passing ‘unit(x, \"units\")’)."
         },
         {
           "kind": "number",
@@ -1321,7 +1387,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Force of repulsion between overlapping text labels. Defaults to 1."
         },
         {
           "kind": "number",
@@ -1330,7 +1397,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Force of attraction between a text label and its corresponding data point. Defaults to 1."
         },
         {
           "kind": "number",
@@ -1339,7 +1407,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Maximum number of seconds to try to resolve overlaps. Defaults to 0.5."
         },
         {
           "kind": "number",
@@ -1348,7 +1417,8 @@
           "group": "Repulsion",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Maximum number of iterations to try to resolve overlaps. Defaults to 10000."
         },
         {
           "kind": "number",
@@ -1361,7 +1431,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Exclude text labels when they overlap too many other things. For each text label, we count how many other text labels or other data points it overlaps, and exclude the text label if it has too many overlaps. Defaults to 10."
         },
         {
           "kind": "number",
@@ -1370,7 +1441,8 @@
           "group": "Label box",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Radius of rounded corners, as unit or number. Defaults to 0.15. (Default unit is lines, but other units can be specified by passing ‘unit(x, \"units\")’)."
         },
         {
           "kind": "number",
@@ -1379,7 +1451,8 @@
           "group": "Label box",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Size of label border, in mm."
         },
         {
           "kind": "number",
@@ -1388,7 +1461,8 @@
           "group": "Segments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Skip drawing segments shorter than this, as unit or number. Defaults to 0.5. (Default unit is lines, but other units can be specified by passing ‘unit(x, \"units\")’)."
         },
         {
           "kind": "exprchoice",
@@ -1401,7 +1475,8 @@
           "group": "Segments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "specification for arrow heads, as created by ‘arrow’"
         },
         {
           "kind": "logical",
@@ -1413,7 +1488,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If TRUE, the labels will be parsed into expressions and displayed as described in ?plotmath"
         },
         {
           "kind": "logical",
@@ -1422,7 +1498,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes."
         },
         {
           "kind": "logical",
@@ -1431,7 +1508,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, some diagnostics of the repel algorithm are printed"
         }
       ],
       "plot": [

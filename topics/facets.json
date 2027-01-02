@@ -33,6 +33,7 @@
           },
           "suggest": "class",
           "desc": "required",
+          "help": "A set of variables or expressions quoted by ‘vars()’ and defining faceting groups on the rows or columns dimension. The variables can be named (the names are passed to ‘labeller’).",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -45,6 +46,7 @@
             "4"
           ],
           "desc": "default: NULL",
+          "help": "Number of rows and columns.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -57,6 +59,7 @@
             "4"
           ],
           "desc": "default: NULL",
+          "help": "Number of rows and columns.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -78,6 +81,7 @@
             "br"
           ],
           "desc": "default: \"h\"",
+          "help": "Direction: either ‘\"h\"’ for horizontal, the default, or ‘\"v\"’, for vertical. When ‘\"h\"’ or ‘\"v\"’ will be combined with ‘as.table’ to set final layout. Alternatively, a combination of ‘\"t\"’ (top) or ‘\"b\"’ (bottom) with ‘\"l\"’ (left) or ‘\"r\"’ (right) to set a layout directly. These two letters give the starting position and the first letter gives the growing direction. For example ‘\"rt\"’ will place the first panel in the top-right and starts filling in panels right-to-left.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -87,6 +91,7 @@
           "kind": "logical",
           "group": "Layout",
           "desc": "default: TRUE",
+          "help": "*[Superseded]* The ‘as.table’ argument is now absorbed into the ‘dir’ argument via the two letter options. If ‘TRUE’, the facets are laid out like a table with highest values at the bottom-right. If ‘FALSE’, the facets are laid out like a plot with the highest value at the top-right.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -102,6 +107,7 @@
             "right"
           ],
           "desc": "default: \"top\"",
+          "help": "By default, the labels are displayed on the top of the plot. Using ‘strip.position’ it is possible to place the labels on either of the four sides by setting ‘strip.position = c(\"top\", \"bottom\", \"left\", \"right\")’",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -117,6 +123,7 @@
             "free_y"
           ],
           "desc": "default: \"fixed\"",
+          "help": "Should scales be fixed (‘\"fixed\"’, the default), free (‘\"free\"’), or free in one dimension (‘\"free_x\"’, ‘\"free_y\"’)?",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -131,6 +138,7 @@
             "free_y"
           ],
           "desc": "default: \"fixed\"",
+          "help": "If ‘\"fixed\"’ (default), all panels have the same size and the number of rows and columns in the layout can be arbitrary. If ‘\"free_x\"’, panels have widths proportional to the length of the x-scale, but the layout is constrained to one row. If ‘\"free_y\"’, panels have heights proportional to the length of the y-scale, but the layout is constrained to one column.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -140,6 +148,7 @@
           "kind": "logical",
           "group": "Scales and space",
           "desc": "default: TRUE",
+          "help": "If ‘TRUE’, will shrink scales to fit output of statistics, not raw data. If ‘FALSE’, will be range of raw data before statistical summary.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -149,6 +158,7 @@
           "kind": "logical",
           "group": "Scales and space",
           "desc": "default: TRUE",
+          "help": "If ‘TRUE’, the default, all factor levels not used in the data will automatically be dropped. If ‘FALSE’, all factor levels will be shown, regardless of whether or not they appear in the data.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -167,6 +177,7 @@
             "label_parsed"
           ],
           "desc": "default: \"label_value\"",
+          "help": "A function that takes one data frame of labels and returns a list or data frame of character vectors. Each input column corresponds to one factor. Thus there will be more than one with ‘vars(cyl, am)’. Each output column gets displayed as one separate line in the strip label. This function should inherit from the \"labeller\" S3 class for compatibility with ‘labeller()’. You can use different labeling functions for different kind of labels, for example use ‘label_parsed()’ for…",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -182,6 +193,7 @@
             "all_y"
           ],
           "desc": "default: \"margins\"",
+          "help": "Determines which axes will be drawn in case of fixed scales. When ‘\"margins\"’ (default), axes will be drawn at the exterior margins. ‘\"all_x\"’ and ‘\"all_y\"’ will draw the respective axes at the interior panels too, whereas ‘\"all\"’ will draw all axes at all panels.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -197,6 +209,7 @@
             "all_y"
           ],
           "desc": "default: \"all\"",
+          "help": "Determines whether to draw labels for interior axes when the scale is fixed and the ‘axis’ argument is not ‘\"margins\"’. When ‘\"all\"’ (default), all interior axes get labels. When ‘\"margins\"’, only the exterior axes get labels, and the interior axes get none. When ‘\"all_x\"’ or ‘\"all_y\"’, only draws the labels at the interior axes in the x- or y-direction respectively.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -231,6 +244,7 @@
           },
           "suggest": "drv",
           "desc": "default: NULL",
+          "help": "A set of variables or expressions quoted by ‘vars()’ and defining faceting groups on the rows or columns dimension. The variables can be named (the names are passed to ‘labeller’).",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -254,6 +268,7 @@
           ],
           "suggest": "cyl",
           "desc": "default: NULL",
+          "help": "A set of variables or expressions quoted by ‘vars()’ and defining faceting groups on the rows or columns dimension. The variables can be named (the names are passed to ‘labeller’).",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -263,6 +278,7 @@
           "kind": "logical",
           "group": "Layout",
           "desc": "default: TRUE",
+          "help": "If ‘TRUE’, the default, the facets are laid out like a table with highest values at the bottom-right. If ‘FALSE’, the facets are laid out like a plot with the highest value at the top-right.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -277,6 +293,7 @@
             "both"
           ],
           "desc": "default: NULL",
+          "help": "By default, the labels are displayed on the top and right of the plot. If ‘\"x\"’, the top labels will be displayed to the bottom. If ‘\"y\"’, the right-hand side labels will be displayed to the left. Can also be set to ‘\"both\"’.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -292,6 +309,7 @@
             "free_y"
           ],
           "desc": "default: \"fixed\"",
+          "help": "Are scales shared across all facets (the default, ‘\"fixed\"’), or do they vary across rows (‘\"free_x\"’), columns (‘\"free_y\"’), or both rows and columns (‘\"free\"’)?",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -307,6 +325,7 @@
             "free_y"
           ],
           "desc": "default: \"fixed\"",
+          "help": "If ‘\"fixed\"’, the default, all panels have the same size. If ‘\"free_y\"’ their height will be proportional to the length of the y scale; if ‘\"free_x\"’ their width will be proportional to the length of the x scale; or if ‘\"free\"’ both height and width will vary. This setting has no effect unless the appropriate scales also vary.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -316,6 +335,7 @@
           "kind": "logical",
           "group": "Scales and space",
           "desc": "default: TRUE",
+          "help": "If ‘TRUE’, will shrink scales to fit output of statistics, not raw data. If ‘FALSE’, will be range of raw data before statistical summary.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -325,6 +345,7 @@
           "kind": "logical",
           "group": "Scales and space",
           "desc": "default: TRUE",
+          "help": "If ‘TRUE’, the default, all factor levels not used in the data will automatically be dropped. If ‘FALSE’, all factor levels will be shown, regardless of whether or not they appear in the data.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -334,6 +355,7 @@
           "kind": "logical",
           "group": "Scales and space",
           "desc": "default: FALSE",
+          "help": "Either a logical value or a character vector. Margins are additional facets which contain all the data for each of the possible values of the faceting variables. If ‘FALSE’, no additional facets are included (the default). If ‘TRUE’, margins are included for all faceting variables. If specified as a character vector, it is the names of variables for which margins are to be created.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -352,6 +374,7 @@
             "label_parsed"
           ],
           "desc": "default: \"label_value\"",
+          "help": "A function that takes one data frame of labels and returns a list or data frame of character vectors. Each input column corresponds to one factor. Thus there will be more than one with ‘vars(cyl, am)’. Each output column gets displayed as one separate line in the strip label. This function should inherit from the \"labeller\" S3 class for compatibility with ‘labeller()’. You can use different labeling functions for different kind of labels, for example use ‘label_parsed()’ for…",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -367,6 +390,7 @@
             "all_y"
           ],
           "desc": "default: \"margins\"",
+          "help": "Determines which axes will be drawn. When ‘\"margins\"’ (default), axes will be drawn at the exterior margins. ‘\"all_x\"’ and ‘\"all_y\"’ will draw the respective axes at the interior panels too, whereas ‘\"all\"’ will draw all axes at all panels.",
           "subgroup": "",
           "inherits": [],
           "rel": false
@@ -382,6 +406,7 @@
             "all_y"
           ],
           "desc": "default: \"all\"",
+          "help": "Determines whether to draw labels for interior axes when the ‘axes’ argument is not ‘\"margins\"’. When ‘\"all\"’ (default), all interior axes get labels. When ‘\"margins\"’, only the exterior axes get labels and the interior axes get none. When ‘\"all_x\"’ or ‘\"all_y\"’, only draws the labels at the interior axes in the x- or y-direction respectively.",
           "subgroup": "",
           "inherits": [],
           "rel": false

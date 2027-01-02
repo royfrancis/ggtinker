@@ -32,7 +32,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "linetype",
@@ -60,7 +61,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "colour",
@@ -78,7 +80,8 @@
           "suggest": "Species",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "alpha",
@@ -97,7 +100,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "description",
@@ -115,7 +119,8 @@
           "suggest": "Sepal.Length",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "All geom_mark_* allow you to put descriptive textboxes connected to the mark on the plot, using the ‘label’ and ‘description’ aesthetics. The textboxes are automatically placed close to the mark, but without obscuring any of the datapoints in the layer. The placement is dynamic so if you resize the plot you'll see that the annotation might move around as areas become big enough or too small to fit the annotation. If there's not enough space for the annotation without…"
         },
         {
           "kind": "exprchoice",
@@ -129,7 +134,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A numeric or unit vector of length one, specifying the expansion amount. Negative values will result in contraction instead. If the value is given as a numeric it will be understood as a proportion of the plot area width."
         },
         {
           "kind": "exprchoice",
@@ -143,7 +149,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "As ‘expand’ but specifying the corner radius."
         },
         {
           "kind": "number",
@@ -152,7 +159,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of points used to draw each ellipse. Defaults to ‘100’."
         },
         {
           "kind": "number",
@@ -161,7 +169,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The tolerance cutoff. Lower values will result in ellipses closer to the optimal solution. Defaults to ‘0.01’."
         },
         {
           "kind": "exprchoice",
@@ -175,7 +184,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The margin around the annotation boxes, given by a call to ‘ggplot2::margin()’."
         },
         {
           "kind": "exprchoice",
@@ -188,7 +198,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A fixed width for the label. Set to ‘NULL’ to let the text or ‘label.minwidth’ decide."
         },
         {
           "kind": "exprchoice",
@@ -201,7 +212,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The minimum width to provide for the description. If the size of the label exceeds this, the description is allowed to fill as much as the label."
         },
         {
           "kind": "number",
@@ -210,7 +222,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The horizontal justification for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "number",
@@ -219,7 +232,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the text for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "string",
@@ -231,7 +245,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The font family used for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "number",
@@ -240,7 +255,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The height of a line as a multipler of the fontsize. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "choice",
@@ -255,7 +271,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The font face used for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "colour",
@@ -264,7 +281,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The fill colour for the annotation box. Use ‘\"inherit\"’ to use the fill from the enclosure or ‘\"inherit_col\"’ to use the border colour of the enclosure."
         },
         {
           "kind": "colour",
@@ -273,7 +291,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The text colour for the annotation. If it contains two elements the first will be used for the label and the second for the description. Use ‘\"inherit\"’ to use the border colour of the enclosure or ‘\"inherit_fill\"’ to use the fill colour from the enclosure."
         },
         {
           "kind": "exprchoice",
@@ -287,7 +306,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the region around the mark where labels cannot be placed."
         },
         {
           "kind": "colour",
@@ -296,7 +316,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The colour for the line connecting the annotation to the mark. Use ‘\"inherit\"’ to use the border colour of the enclosure or ‘\"inherit_fill\"’ to use the fill colour from the enclosure."
         },
         {
           "kind": "number",
@@ -305,7 +326,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The width of the connector. Use ‘\"inherit\"’ to use the border width of the enclosure."
         },
         {
           "kind": "choice",
@@ -319,7 +341,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The type of the connector. Either ‘\"elbow\"’, ‘\"straight\"’, or ‘\"none\"’."
         },
         {
           "kind": "choice",
@@ -336,7 +359,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The linetype of the connector. Use ‘\"inherit\"’ to use the border linetype of the enclosure."
         },
         {
           "kind": "choice",
@@ -350,7 +374,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The bordertype of the connector. Either ‘\"one\"’ (to draw a line on the horizontal side closest to the mark), ‘\"all\"’ (to draw a border on all sides), or ‘\"none\"’ (not going to explain that one)."
         },
         {
           "kind": "exprchoice",
@@ -364,7 +389,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The distance before the mark that the line should stop at."
         },
         {
           "kind": "exprchoice",
@@ -377,7 +403,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An arrow specification for the connection using ‘grid::arrow()’ for the end pointing towards the mark."
         },
         {
           "kind": "logical",
@@ -386,7 +413,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display."
         }
       ],
       "plot": [
@@ -417,7 +445,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "linetype",
@@ -445,7 +474,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "colour",
@@ -463,7 +493,8 @@
           "suggest": "Species",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "alpha",
@@ -482,7 +513,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "description",
@@ -500,7 +532,8 @@
           "suggest": "Sepal.Length",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "All geom_mark_* allow you to put descriptive textboxes connected to the mark on the plot, using the ‘label’ and ‘description’ aesthetics. The textboxes are automatically placed close to the mark, but without obscuring any of the datapoints in the layer. The placement is dynamic so if you resize the plot you'll see that the annotation might move around as areas become big enough or too small to fit the annotation. If there's not enough space for the annotation without…"
         },
         {
           "kind": "exprchoice",
@@ -514,7 +547,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A numeric or unit vector of length one, specifying the expansion amount. Negative values will result in contraction instead. If the value is given as a numeric it will be understood as a proportion of the plot area width."
         },
         {
           "kind": "exprchoice",
@@ -528,7 +562,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "As ‘expand’ but specifying the corner radius."
         },
         {
           "kind": "number",
@@ -537,7 +572,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of points used to draw each circle. Defaults to ‘100’."
         },
         {
           "kind": "exprchoice",
@@ -551,7 +587,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The margin around the annotation boxes, given by a call to ‘ggplot2::margin()’."
         },
         {
           "kind": "exprchoice",
@@ -564,7 +601,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A fixed width for the label. Set to ‘NULL’ to let the text or ‘label.minwidth’ decide."
         },
         {
           "kind": "exprchoice",
@@ -577,7 +615,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The minimum width to provide for the description. If the size of the label exceeds this, the description is allowed to fill as much as the label."
         },
         {
           "kind": "number",
@@ -586,7 +625,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The horizontal justification for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "number",
@@ -595,7 +635,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the text for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "string",
@@ -607,7 +648,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The font family used for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "number",
@@ -616,7 +658,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The height of a line as a multipler of the fontsize. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "choice",
@@ -631,7 +674,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The font face used for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "colour",
@@ -640,7 +684,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The fill colour for the annotation box. Use ‘\"inherit\"’ to use the fill from the enclosure or ‘\"inherit_col\"’ to use the border colour of the enclosure."
         },
         {
           "kind": "colour",
@@ -649,7 +694,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The text colour for the annotation. If it contains two elements the first will be used for the label and the second for the description. Use ‘\"inherit\"’ to use the border colour of the enclosure or ‘\"inherit_fill\"’ to use the fill colour from the enclosure."
         },
         {
           "kind": "exprchoice",
@@ -663,7 +709,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the region around the mark where labels cannot be placed."
         },
         {
           "kind": "colour",
@@ -672,7 +719,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The colour for the line connecting the annotation to the mark. Use ‘\"inherit\"’ to use the border colour of the enclosure or ‘\"inherit_fill\"’ to use the fill colour from the enclosure."
         },
         {
           "kind": "number",
@@ -681,7 +729,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The width of the connector. Use ‘\"inherit\"’ to use the border width of the enclosure."
         },
         {
           "kind": "choice",
@@ -695,7 +744,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The type of the connector. Either ‘\"elbow\"’, ‘\"straight\"’, or ‘\"none\"’."
         },
         {
           "kind": "choice",
@@ -712,7 +762,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The linetype of the connector. Use ‘\"inherit\"’ to use the border linetype of the enclosure."
         },
         {
           "kind": "choice",
@@ -726,7 +777,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The bordertype of the connector. Either ‘\"one\"’ (to draw a line on the horizontal side closest to the mark), ‘\"all\"’ (to draw a border on all sides), or ‘\"none\"’ (not going to explain that one)."
         },
         {
           "kind": "exprchoice",
@@ -740,7 +792,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The distance before the mark that the line should stop at."
         },
         {
           "kind": "exprchoice",
@@ -753,7 +806,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An arrow specification for the connection using ‘grid::arrow()’ for the end pointing towards the mark."
         },
         {
           "kind": "logical",
@@ -762,7 +816,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display."
         }
       ],
       "plot": [
@@ -793,7 +848,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "linetype",
@@ -821,7 +877,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "colour",
@@ -839,7 +896,8 @@
           "suggest": "Species",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "alpha",
@@ -858,7 +916,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "description",
@@ -876,7 +935,8 @@
           "suggest": "Sepal.Length",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "All geom_mark_* allow you to put descriptive textboxes connected to the mark on the plot, using the ‘label’ and ‘description’ aesthetics. The textboxes are automatically placed close to the mark, but without obscuring any of the datapoints in the layer. The placement is dynamic so if you resize the plot you'll see that the annotation might move around as areas become big enough or too small to fit the annotation. If there's not enough space for the annotation without…"
         },
         {
           "kind": "exprchoice",
@@ -890,7 +950,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A numeric or unit vector of length one, specifying the expansion amount. Negative values will result in contraction instead. If the value is given as a numeric it will be understood as a proportion of the plot area width."
         },
         {
           "kind": "exprchoice",
@@ -904,7 +965,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "As ‘expand’ but specifying the corner radius."
         },
         {
           "kind": "number",
@@ -913,7 +975,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A measure of the concavity of the hull. ‘1’ is very concave while it approaches convex as it grows. Defaults to ‘2’."
         },
         {
           "kind": "exprchoice",
@@ -927,7 +990,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The margin around the annotation boxes, given by a call to ‘ggplot2::margin()’."
         },
         {
           "kind": "exprchoice",
@@ -940,7 +1004,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A fixed width for the label. Set to ‘NULL’ to let the text or ‘label.minwidth’ decide."
         },
         {
           "kind": "exprchoice",
@@ -953,7 +1018,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The minimum width to provide for the description. If the size of the label exceeds this, the description is allowed to fill as much as the label."
         },
         {
           "kind": "number",
@@ -962,7 +1028,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The horizontal justification for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "number",
@@ -971,7 +1038,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the text for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "string",
@@ -983,7 +1051,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The font family used for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "number",
@@ -992,7 +1061,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The height of a line as a multipler of the fontsize. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "choice",
@@ -1007,7 +1077,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The font face used for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "colour",
@@ -1016,7 +1087,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The fill colour for the annotation box. Use ‘\"inherit\"’ to use the fill from the enclosure or ‘\"inherit_col\"’ to use the border colour of the enclosure."
         },
         {
           "kind": "colour",
@@ -1025,7 +1097,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The text colour for the annotation. If it contains two elements the first will be used for the label and the second for the description. Use ‘\"inherit\"’ to use the border colour of the enclosure or ‘\"inherit_fill\"’ to use the fill colour from the enclosure."
         },
         {
           "kind": "exprchoice",
@@ -1039,7 +1112,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the region around the mark where labels cannot be placed."
         },
         {
           "kind": "colour",
@@ -1048,7 +1122,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The colour for the line connecting the annotation to the mark. Use ‘\"inherit\"’ to use the border colour of the enclosure or ‘\"inherit_fill\"’ to use the fill colour from the enclosure."
         },
         {
           "kind": "number",
@@ -1057,7 +1132,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The width of the connector. Use ‘\"inherit\"’ to use the border width of the enclosure."
         },
         {
           "kind": "choice",
@@ -1071,7 +1147,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The type of the connector. Either ‘\"elbow\"’, ‘\"straight\"’, or ‘\"none\"’."
         },
         {
           "kind": "choice",
@@ -1088,7 +1165,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The linetype of the connector. Use ‘\"inherit\"’ to use the border linetype of the enclosure."
         },
         {
           "kind": "choice",
@@ -1102,7 +1180,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The bordertype of the connector. Either ‘\"one\"’ (to draw a line on the horizontal side closest to the mark), ‘\"all\"’ (to draw a border on all sides), or ‘\"none\"’ (not going to explain that one)."
         },
         {
           "kind": "exprchoice",
@@ -1116,7 +1195,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The distance before the mark that the line should stop at."
         },
         {
           "kind": "exprchoice",
@@ -1129,7 +1209,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An arrow specification for the connection using ‘grid::arrow()’ for the end pointing towards the mark."
         },
         {
           "kind": "logical",
@@ -1138,7 +1219,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display."
         }
       ],
       "plot": [
@@ -1169,7 +1251,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "linetype",
@@ -1197,7 +1280,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "colour",
@@ -1215,7 +1299,8 @@
           "suggest": "Species",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "alpha",
@@ -1234,7 +1319,8 @@
           "mapOK": false,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "description",
@@ -1252,7 +1338,8 @@
           "suggest": "Sepal.Length",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "All geom_mark_* allow you to put descriptive textboxes connected to the mark on the plot, using the ‘label’ and ‘description’ aesthetics. The textboxes are automatically placed close to the mark, but without obscuring any of the datapoints in the layer. The placement is dynamic so if you resize the plot you'll see that the annotation might move around as areas become big enough or too small to fit the annotation. If there's not enough space for the annotation without…"
         },
         {
           "kind": "exprchoice",
@@ -1266,7 +1353,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A numeric or unit vector of length one, specifying the expansion amount. Negative values will result in contraction instead. If the value is given as a numeric it will be understood as a proportion of the plot area width."
         },
         {
           "kind": "exprchoice",
@@ -1280,7 +1368,8 @@
           "group": "Shape",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "As ‘expand’ but specifying the corner radius."
         },
         {
           "kind": "exprchoice",
@@ -1294,7 +1383,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The margin around the annotation boxes, given by a call to ‘ggplot2::margin()’."
         },
         {
           "kind": "exprchoice",
@@ -1307,7 +1397,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A fixed width for the label. Set to ‘NULL’ to let the text or ‘label.minwidth’ decide."
         },
         {
           "kind": "exprchoice",
@@ -1320,7 +1411,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The minimum width to provide for the description. If the size of the label exceeds this, the description is allowed to fill as much as the label."
         },
         {
           "kind": "number",
@@ -1329,7 +1421,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The horizontal justification for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "number",
@@ -1338,7 +1431,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the text for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "string",
@@ -1350,7 +1444,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The font family used for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "number",
@@ -1359,7 +1454,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The height of a line as a multipler of the fontsize. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "choice",
@@ -1374,7 +1470,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The font face used for the annotation. If it contains two elements the first will be used for the label and the second for the description."
         },
         {
           "kind": "colour",
@@ -1383,7 +1480,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The fill colour for the annotation box. Use ‘\"inherit\"’ to use the fill from the enclosure or ‘\"inherit_col\"’ to use the border colour of the enclosure."
         },
         {
           "kind": "colour",
@@ -1392,7 +1490,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The text colour for the annotation. If it contains two elements the first will be used for the label and the second for the description. Use ‘\"inherit\"’ to use the border colour of the enclosure or ‘\"inherit_fill\"’ to use the fill colour from the enclosure."
         },
         {
           "kind": "exprchoice",
@@ -1406,7 +1505,8 @@
           "group": "Label",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The size of the region around the mark where labels cannot be placed."
         },
         {
           "kind": "colour",
@@ -1415,7 +1515,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The colour for the line connecting the annotation to the mark. Use ‘\"inherit\"’ to use the border colour of the enclosure or ‘\"inherit_fill\"’ to use the fill colour from the enclosure."
         },
         {
           "kind": "number",
@@ -1424,7 +1525,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The width of the connector. Use ‘\"inherit\"’ to use the border width of the enclosure."
         },
         {
           "kind": "choice",
@@ -1438,7 +1540,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The type of the connector. Either ‘\"elbow\"’, ‘\"straight\"’, or ‘\"none\"’."
         },
         {
           "kind": "choice",
@@ -1455,7 +1558,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The linetype of the connector. Use ‘\"inherit\"’ to use the border linetype of the enclosure."
         },
         {
           "kind": "choice",
@@ -1469,7 +1573,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The bordertype of the connector. Either ‘\"one\"’ (to draw a line on the horizontal side closest to the mark), ‘\"all\"’ (to draw a border on all sides), or ‘\"none\"’ (not going to explain that one)."
         },
         {
           "kind": "exprchoice",
@@ -1483,7 +1588,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The distance before the mark that the line should stop at."
         },
         {
           "kind": "exprchoice",
@@ -1496,7 +1602,8 @@
           "group": "Connector",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An arrow specification for the connection using ‘grid::arrow()’ for the end pointing towards the mark."
         },
         {
           "kind": "logical",
@@ -1505,7 +1612,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display."
         }
       ],
       "plot": [
@@ -1533,7 +1641,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "linetype",
@@ -1558,7 +1667,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "alpha",
@@ -1574,7 +1684,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "subgroup",
@@ -1590,7 +1701,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Polygons are very similar to paths (as drawn by ‘geom_path()’) except that the start and end points are connected and the inside is coloured by ‘fill’. The ‘group’ aesthetic determines which cases are connected together into a polygon. From R 3.6 and onwards it is possible to draw polygons with holes by providing a subgroup aesthetic that differentiates the outer ring points from those describing holes in the polygon."
         },
         {
           "name": "colour",
@@ -1606,7 +1718,8 @@
           "valueKind": "colour",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "kind": "number",
@@ -1615,7 +1728,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of points on the generated path per full circle."
         },
         {
           "kind": "exprchoice",
@@ -1628,7 +1742,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A numeric or unit vector of length one, specifying the expansion amount. Negative values will result in contraction instead. If the value is given as a numeric it will be understood as a proportion of the plot area width."
         },
         {
           "kind": "exprchoice",
@@ -1641,7 +1756,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "As ‘expand’ but specifying the corner radius."
         },
         {
           "kind": "logical",
@@ -1650,7 +1766,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display."
         }
       ],
       "plot": [
@@ -1685,7 +1802,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "linetype",
@@ -1709,7 +1827,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "alpha",
@@ -1724,7 +1843,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "subgroup",
@@ -1739,7 +1859,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Polygons are very similar to paths (as drawn by ‘geom_path()’) except that the start and end points are connected and the inside is coloured by ‘fill’. The ‘group’ aesthetic determines which cases are connected together into a polygon. From R 3.6 and onwards it is possible to draw polygons with holes by providing a subgroup aesthetic that differentiates the outer ring points from those describing holes in the polygon."
         },
         {
           "name": "colour",
@@ -1754,7 +1875,8 @@
           "valueKind": "colour",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "kind": "number",
@@ -1763,7 +1885,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of points used to draw a full circle. The number of points on each arc will then be calculated as n / span-of-arc"
         },
         {
           "kind": "exprchoice",
@@ -1776,7 +1899,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A numeric or unit vector of length one, specifying the expansion amount. Negative values will result in contraction instead. If the value is given as a numeric it will be understood as a proportion of the plot area width."
         },
         {
           "kind": "exprchoice",
@@ -1789,7 +1913,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "As ‘expand’ but specifying the corner radius."
         },
         {
           "kind": "logical",
@@ -1798,7 +1923,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display."
         }
       ],
       "plot": [
@@ -1832,7 +1958,8 @@
           "valueKind": "colour",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "linewidth",
@@ -1846,7 +1973,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "linetype",
@@ -1869,7 +1997,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "alpha",
@@ -1883,7 +2012,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "kind": "exprchoice",
@@ -1896,7 +2026,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Arrow specification, as created by ‘grid::arrow()’."
         },
         {
           "kind": "number",
@@ -1905,7 +2036,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of points generated for each spline"
         },
         {
           "kind": "choice",
@@ -1919,7 +2051,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Either ‘'clamped'’ (default) or ‘'open'’. The former creates a knot sequence that ensures the splines starts and ends at the terminal control points."
         },
         {
           "kind": "choice",
@@ -1933,7 +2066,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line end style (round, butt, square)."
         },
         {
           "kind": "logical",
@@ -1942,7 +2076,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display."
         }
       ],
       "plot": [
@@ -1977,7 +2112,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "linetype",
@@ -2004,7 +2140,8 @@
           ],
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linetype’ aesthetic can be specified with either an integer (0-6), a name (0 = blank, 1 = solid, 2 = dashed, 3 = dotted, 4 = dotdash, 5 = longdash, 6 = twodash), a mapping to a discrete variable, or a string of an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string. See examples for a hex string demonstration."
         },
         {
           "name": "alpha",
@@ -2022,7 +2159,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "subgroup",
@@ -2040,7 +2178,8 @@
           "valueKind": "num",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Polygons are very similar to paths (as drawn by ‘geom_path()’) except that the start and end points are connected and the inside is coloured by ‘fill’. The ‘group’ aesthetic determines which cases are connected together into a polygon. From R 3.6 and onwards it is possible to draw polygons with holes by providing a subgroup aesthetic that differentiates the outer ring points from those describing holes in the polygon."
         },
         {
           "name": "colour",
@@ -2058,7 +2197,8 @@
           "valueKind": "colour",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "kind": "number",
@@ -2067,7 +2207,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The number of points to sample along the ellipse."
         },
         {
           "kind": "logical",
@@ -2076,7 +2217,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display."
         }
       ],
       "plot": [
@@ -2120,7 +2262,8 @@
           "suggest": "drv",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘shape’ aesthetic controls the symbols of points, and can be specified with an integer (between 0 and 25), a single character (which uses that character as the plotting symbol), a ‘.’ to draw the smallest rectangle that is visible (i.e., about one pixel), an ‘NA’ to draw nothing, or a mapping to a discrete variable. Symbols and filled shapes are described in the examples below."
         },
         {
           "name": "colour",
@@ -2144,7 +2287,8 @@
           "suggest": "drv",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "fill",
@@ -2168,7 +2312,8 @@
           "suggest": "drv",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘colour’ aesthetic is used to draw lines and strokes, such as in ‘geom_point()’ and ‘geom_line()’, but also the line contours of ‘geom_rect()’ and ‘geom_polygon()’. The ‘fill’ aesthetic is used to colour the inside areas of geoms, such as ‘geom_rect()’ and ‘geom_polygon()’, but also the insides of shapes 21-25 of ‘geom_point()’."
         },
         {
           "name": "size",
@@ -2192,7 +2337,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘size’ aesthetic control the size of points and text, and can be specified with a numerical value (in millimetres) or via a mapping to a continuous variable."
         },
         {
           "name": "alpha",
@@ -2216,7 +2362,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Alpha refers to the opacity of a geom. Values of ‘alpha’ range from 0 to 1, with lower values corresponding to more transparent colors."
         },
         {
           "name": "stroke",
@@ -2240,7 +2387,8 @@
           "suggest": "displ",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The ‘linewidth’ aesthetic sets the widths of lines, and can be specified with a numeric value (for historical reasons, these units are about 0.75 millimetres). Alternatively, they can also be set via mapping to a continuous variable. The ‘stroke’ aesthetic serves the same role for points, but is distinct for discriminating points from lines in geoms such as ‘geom_pointrange()’."
         },
         {
           "name": "scale",
@@ -2253,7 +2401,8 @@
           "group": "Spread",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "How should each sina be scaled. Corresponds to the ‘scale’ parameter in ‘ggplot2::geom_violin()’? Available are: • ‘'area'’ for scaling by the largest density/bin among the different sinas"
         },
         {
           "name": "method",
@@ -2265,7 +2414,8 @@
           "group": "Spread",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Choose the method to spread the samples within the same bin along the x-axis. Available methods: \"density\", \"counts\" (can be abbreviated, e.g. \"d\"). See ‘Details’."
         },
         {
           "name": "maxwidth",
@@ -2273,7 +2423,8 @@
           "group": "Spread",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Control the maximum width the points can spread into. Values between 0 and 1."
         },
         {
           "name": "adjust",
@@ -2281,7 +2432,8 @@
           "group": "Spread",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A multiplicate bandwidth adjustment. This makes it possible to adjust the bandwidth while still using the a bandwidth estimator. For example, ‘adjust = 1/2’ means use half of the default bandwidth."
         },
         {
           "name": "bin_limit",
@@ -2289,7 +2441,8 @@
           "group": "Spread",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If the samples within the same y-axis bin are more than ‘bin_limit’, the samples's X coordinates will be adjusted."
         },
         {
           "name": "seed",
@@ -2297,7 +2450,8 @@
           "group": "Spread",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A seed to set for the jitter to ensure a reproducible plot"
         },
         {
           "name": "jitter_y",
@@ -2305,7 +2459,8 @@
           "group": "Spread",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If y is integerish banding can occur and the default is to jitter the values slightly to make them better distributed. Setting ‘jitter_y = FALSE’ turns off this behaviour"
         },
         {
           "kind": "choice",
@@ -2318,7 +2473,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The orientation of the layer. The default (‘NA’) automatically determines the orientation from the aesthetic mapping. In the rare event that this fails it can be given explicitly by setting ‘orientation’ to either ‘\"x\"’ or ‘\"y\"’. See the _Orientation_ section for more detail."
         },
         {
           "kind": "logical",
@@ -2327,7 +2483,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "logical. Should this layer be included in the legends? ‘NA’, the default, includes if any aesthetics are mapped. ‘FALSE’ never includes, and ‘TRUE’ always includes. It can also be a named logical vector to finely select the aesthetics to display."
         }
       ],
       "plot": [
@@ -2353,7 +2510,8 @@
           },
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An expression evaluating to a logical vector that determines the subset of data to zoom in on"
         },
         {
           "kind": "expr",
@@ -2366,7 +2524,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An expression evaluating to a logical vector that determines the subset of data to zoom in on"
         },
         {
           "kind": "expr",
@@ -2379,7 +2538,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An expression evaluating to a logical vector that determines the subset of data to zoom in on"
         },
         {
           "kind": "expr",
@@ -2392,7 +2552,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "An expression evaluating to a logical vector. If ‘TRUE’ the data only shows in the zoom panels. If ‘FALSE’ the data only show in the context panel. If ‘NA’ the data will show in all panels."
         },
         {
           "kind": "pair",
@@ -2402,7 +2563,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Specific zoom ranges for each axis. If present they will override ‘x’, ‘y’, and/or ‘xy’."
         },
         {
           "kind": "pair",
@@ -2412,7 +2574,8 @@
           "allSkip": true,
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Specific zoom ranges for each axis. If present they will override ‘x’, ‘y’, and/or ‘xy’."
         },
         {
           "kind": "logical",
@@ -2421,7 +2584,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If both ‘x’ and ‘y’ is given, should each axis zoom be shown separately as well? Defaults to ‘FALSE’"
         },
         {
           "kind": "logical",
@@ -2430,7 +2594,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If both ‘x’ and ‘y’ is given and ‘split = FALSE’ How should the zoom panel be positioned relative to the full data panel? Defaults to ‘TRUE’"
         },
         {
           "kind": "number",
@@ -2439,7 +2604,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Sets the relative size of the zoom panel to the full data panel. The default (‘2’) makes the zoom panel twice the size of the full data panel."
         },
         {
           "kind": "logical",
@@ -2448,7 +2614,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should the zoom area be drawn below the data points on the full data panel? Defaults to ‘TRUE’."
         },
         {
           "kind": "logical",
@@ -2457,7 +2624,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, will shrink scales to fit output of statistics, not raw data. If ‘FALSE’, will be range of raw data before statistical summary."
         }
       ],
       "plot": [

@@ -147,6 +147,7 @@ body.gt-app footer.footer { position: fixed; bottom: 0; left: 0; right: 0; z-ind
 .gt-check { font-size: 0.85rem; margin: 0; }
 .gt-sub { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--bs-secondary-color, #6c757d); }
 .gt-inherit, .gt-hint { font-size: 0.75rem; color: var(--bs-secondary-color, #6c757d); }
+.gt-arg-help { margin: 0; font-size: 0.75rem; line-height: 1.4; }
 .gt-reset { justify-self: start; }
 
 /* Main area */

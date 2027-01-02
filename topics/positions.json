@@ -15,7 +15,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Dodging width, when different to the width of the individual elements. This is useful when you want to align narrow geoms with wider geoms. See the examples."
         },
         {
           "kind": "choice",
@@ -28,7 +29,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should dodging preserve the ‘\"total\"’ width of all elements at a position, or the width of a ‘\"single\"’ element?"
         },
         {
           "kind": "choice",
@@ -41,7 +43,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Fallback orientation when the layer or the data does not indicate an explicit orientation, like ‘geom_point()’. Can be ‘\"x\"’ (default) or ‘\"y\"’."
         },
         {
           "kind": "logical",
@@ -50,7 +53,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, will reverse the default stacking order. This is useful if you're rotating both the plot and legend."
         }
       ],
       "plot": [
@@ -70,7 +74,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Dodging width, when different to the width of the individual elements. This is useful when you want to align narrow geoms with wider geoms. See the examples."
         },
         {
           "kind": "choice",
@@ -83,7 +88,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should dodging preserve the ‘\"total\"’ width of all elements at a position, or the width of a ‘\"single\"’ element?"
         },
         {
           "kind": "number",
@@ -92,7 +98,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Padding between elements at the same position. Elements are shrunk by this proportion to allow space between them. Defaults to 0.1."
         },
         {
           "kind": "logical",
@@ -101,7 +108,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, will reverse the default stacking order. This is useful if you're rotating both the plot and legend."
         }
       ],
       "plot": [
@@ -121,7 +129,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Vertical adjustment for geoms that have a position (like points or lines), not a dimension (like bars or areas). Set to ‘0’ to align with the bottom, ‘0.5’ for the middle, and ‘1’ (the default) for the top."
         },
         {
           "kind": "logical",
@@ -130,7 +139,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, will reverse the default stacking order. This is useful if you're rotating both the plot and legend."
         }
       ],
       "plot": [
@@ -150,7 +160,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Vertical adjustment for geoms that have a position (like points or lines), not a dimension (like bars or areas). Set to ‘0’ to align with the bottom, ‘0.5’ for the middle, and ‘1’ (the default) for the top."
         },
         {
           "kind": "logical",
@@ -159,7 +170,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, will reverse the default stacking order. This is useful if you're rotating both the plot and legend."
         }
       ],
       "plot": [
@@ -179,7 +191,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Amount of vertical and horizontal jitter. The jitter is added in both positive and negative directions, so the total spread is twice the value specified here."
         },
         {
           "kind": "number",
@@ -188,7 +201,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Amount of vertical and horizontal jitter. The jitter is added in both positive and negative directions, so the total spread is twice the value specified here."
         },
         {
           "kind": "number",
@@ -197,7 +211,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A random seed to make the jitter reproducible. Useful if you need to apply the same jitter twice, e.g., for a point and a corresponding label. The random seed is reset after jittering. If ‘NA’ (the default value), the seed is initialised with a random value; this makes sure that two subsequent calls start with a different seed. Use ‘NULL’ to use the current random seed and also avoid resetting (the behaviour of ‘ggplot’ 2.2.1 and earlier)."
         }
       ],
       "plot": [
@@ -217,7 +232,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "degree of jitter in x direction. Defaults to 40% of the resolution of the data."
         },
         {
           "kind": "number",
@@ -226,7 +242,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "degree of jitter in y direction. Defaults to 0."
         },
         {
           "kind": "number",
@@ -235,7 +252,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "the amount to dodge in the x direction. Defaults to 0.75, the default ‘position_dodge()’ width."
         },
         {
           "kind": "logical",
@@ -244,7 +262,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, will reverse the default stacking order. This is useful if you're rotating both the plot and legend."
         },
         {
           "kind": "number",
@@ -253,7 +272,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A random seed to make the jitter reproducible. Useful if you need to apply the same jitter twice, e.g., for a point and a corresponding label. The random seed is reset after jittering. If ‘NA’ (the default value), the seed is initialised with a random value; this makes sure that two subsequent calls start with a different seed. Use ‘NULL’ to use the current random seed and also avoid resetting (the behaviour of ‘ggplot’ 2.2.1 and earlier)."
         }
       ],
       "plot": [
@@ -273,7 +293,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Amount of vertical and horizontal distance to move."
         },
         {
           "kind": "number",
@@ -282,7 +303,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Amount of vertical and horizontal distance to move."
         }
       ],
       "plot": [

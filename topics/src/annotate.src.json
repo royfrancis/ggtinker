@@ -113,6 +113,9 @@
     },
     {
       "name": "annotate",
+      "help": {
+        "label": "Text to display when the annotation uses a text or label geom."
+      },
       "kinds": {
         "x": "number",
         "y": "number",

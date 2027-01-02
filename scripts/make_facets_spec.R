@@ -6,6 +6,7 @@ suppressMessages({
   library(ggplot2)
   library(jsonlite)
 })
+source("scripts/argument_help.R")
 
 cols <- names(mpg)
 GROUPS <- c(vars = "Which variables", layout = "Layout", scales = "Scales and space", labels = "Labels and axes")
@@ -56,6 +57,7 @@ is_deprecated <- function(x) is.call(x) && identical(x[[1]], as.name("deprecated
 
 build_args <- function(fn) {
   fm <- formals(get(fn))
+  doc <- rd_help(fn)
   live <- names(fm)[!vapply(fm, is_deprecated, NA)]
   live <- setdiff(live, "...")
   covered <- vapply(overlay[[fn]], `[[`, "", "name")
@@ -66,6 +68,7 @@ build_args <- function(fn) {
   lapply(overlay[[fn]], function(a) {
     d <- fm[[a$name]]
     a$desc <- if (missing(d) || identical(d, quote(expr = ))) "required" else paste("default:", paste(deparse(d), collapse = ""))
+    a$help <- doc$arguments[[a$name]]
     a$subgroup <- ""
     a$inherits <- list()
     a$rel <- FALSE

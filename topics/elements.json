@@ -20,7 +20,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "The typeface to use. The validity of this value will depend on the graphics device being used for rendering the plot. See the systemfonts vignette for guidance on the best way to access fonts installed on your computer. The values ‘\"sans\"’, ‘\"serif\"’, and ‘\"mono\"’ should always be valid and will select the default typeface for the respective styles. However, what is considered default is dependant on the graphics device and the operating system."
         },
         {
           "kind": "choice",
@@ -35,7 +36,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Font face (\"plain\", \"italic\", \"bold\", \"bold.italic\")"
         },
         {
           "kind": "colour",
@@ -44,7 +46,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line/border colour. Color is an alias for colour. ‘alpha()’ can be used to set the transparency of the colour."
         },
         {
           "kind": "number",
@@ -53,7 +56,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "text size in pts, point size in mm."
         },
         {
           "kind": "number",
@@ -62,7 +66,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Horizontal justification (in [0, 1])"
         },
         {
           "kind": "number",
@@ -71,7 +76,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Vertical justification (in [0, 1])"
         },
         {
           "kind": "number",
@@ -80,7 +86,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Angle (in [0, 360])"
         },
         {
           "kind": "number",
@@ -89,7 +96,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line height"
         },
         {
           "kind": "exprchoice",
@@ -104,7 +112,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Margins around the text. See ‘margin()’ for more details. When creating a theme, the margins should be placed on the side of the text facing towards the center of the plot."
         },
         {
           "kind": "logical",
@@ -113,7 +122,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should this element inherit the existence of an ‘element_blank’ among its parents? If ‘TRUE’ the existence of a blank element among its parents will cause this element to be blank as well. If ‘FALSE’ any blank parent element will be ignored when calculating final element state."
         }
       ]
     },
@@ -128,7 +138,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line/border colour. Color is an alias for colour. ‘alpha()’ can be used to set the transparency of the colour."
         },
         {
           "kind": "number",
@@ -137,7 +148,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line/border size in mm."
         },
         {
           "kind": "choice",
@@ -154,7 +166,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line type for lines and borders respectively. An integer (0:8), a name (blank, solid, dashed, dotted, dotdash, longdash, twodash), or a string with an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string."
         },
         {
           "kind": "choice",
@@ -168,7 +181,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line end style, one of ‘\"round\"’, ‘\"butt\"’ or ‘\"square\"’."
         },
         {
           "kind": "choice",
@@ -182,7 +196,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line join style, one of ‘\"round\"’, ‘\"mitre\"’ or ‘\"bevel\"’."
         },
         {
           "kind": "exprchoice",
@@ -196,7 +211,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Arrow specification, as created by ‘grid::arrow()’"
         },
         {
           "kind": "colour",
@@ -205,7 +221,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Fill colour for arrows."
         },
         {
           "kind": "logical",
@@ -214,7 +231,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should this element inherit the existence of an ‘element_blank’ among its parents? If ‘TRUE’ the existence of a blank element among its parents will cause this element to be blank as well. If ‘FALSE’ any blank parent element will be ignored when calculating final element state."
         }
       ]
     },
@@ -229,7 +247,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Fill colour. ‘fill_alpha()’ can be used to set the transparency of the fill."
         },
         {
           "kind": "colour",
@@ -238,7 +257,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line/border colour. Color is an alias for colour. ‘alpha()’ can be used to set the transparency of the colour."
         },
         {
           "kind": "number",
@@ -247,7 +267,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line/border size in mm."
         },
         {
           "kind": "choice",
@@ -264,7 +285,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line type for lines and borders respectively. An integer (0:8), a name (blank, solid, dashed, dotted, dotdash, longdash, twodash), or a string with an even number (up to eight) of hexadecimal digits which give the lengths in consecutive positions in the string."
         },
         {
           "kind": "choice",
@@ -278,7 +300,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Line join style, one of ‘\"round\"’, ‘\"mitre\"’ or ‘\"bevel\"’."
         },
         {
           "kind": "logical",
@@ -287,7 +310,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should this element inherit the existence of an ‘element_blank’ among its parents? If ‘TRUE’ the existence of a blank element among its parents will cause this element to be blank as well. If ‘FALSE’ any blank parent element will be ignored when calculating final element state."
         }
       ]
     }

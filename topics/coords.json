@@ -15,7 +15,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes."
         },
         {
           "kind": "pair",
@@ -24,7 +25,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes."
         },
         {
           "kind": "logical",
@@ -33,7 +35,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, the default, adds a small expansion factor to the limits to ensure that data and axes don't overlap. If ‘FALSE’, limits are taken exactly from the data or ‘xlim’/‘ylim’. Giving a logical vector will separately control the expansion for the four directions (top, left, bottom and right). The ‘expand’ argument will be recycled to length 4 if necessary. Alternatively, can be a named logical vector to control a single direction, e.g. ‘expand = c(bottom = FALSE)’."
         },
         {
           "kind": "logical",
@@ -42,7 +45,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Is this the default coordinate system? If ‘FALSE’ (the default), then replacing this coordinate system with another one creates a message alerting the user that the coordinate system is being replaced. If ‘TRUE’, that warning is suppressed."
         },
         {
           "kind": "choice",
@@ -55,7 +59,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should drawing be clipped to the extent of the plot panel? A setting of ‘\"on\"’ (the default) means yes, and a setting of ‘\"off\"’ means no. In most cases, the default of ‘\"on\"’ should not be changed, as setting ‘clip = \"off\"’ can cause unexpected results. It allows drawing of data points anywhere on the plot, including in the plot margins. If limits are set via ‘xlim’ and ‘ylim’ and some data points fall outside those limits, then those data points may show up in places such…"
         },
         {
           "kind": "choice",
@@ -70,7 +75,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string giving which directions to reverse. ‘\"none\"’ (default) keeps directions as is. ‘\"x\"’ and ‘\"y\"’ can be used to reverse their respective directions. ‘\"xy\"’ can be used to reverse both directions."
         },
         {
           "kind": "number",
@@ -79,7 +85,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "aspect ratio, expressed as ‘y / x’. Can be ‘NULL’ (default) to not use an aspect ratio. Using ‘1’ ensures that one unit on the x-axis is the same length as one unit on the y-axis. Ratios higher than one make units on the y-axis longer than units on the x-axis, and vice versa."
         }
       ],
       "plot": [
@@ -100,7 +107,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes."
         },
         {
           "kind": "pair",
@@ -109,7 +117,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes."
         },
         {
           "kind": "logical",
@@ -118,7 +127,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, the default, adds a small expansion factor to the limits to ensure that data and axes don't overlap. If ‘FALSE’, limits are taken exactly from the data or ‘xlim’/‘ylim’. Giving a logical vector will separately control the expansion for the four directions (top, left, bottom and right). The ‘expand’ argument will be recycled to length 4 if necessary. Alternatively, can be a named logical vector to control a single direction, e.g. ‘expand = c(bottom = FALSE)’."
         },
         {
           "kind": "choice",
@@ -131,7 +141,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should drawing be clipped to the extent of the plot panel? A setting of ‘\"on\"’ (the default) means yes, and a setting of ‘\"off\"’ means no. In most cases, the default of ‘\"on\"’ should not be changed, as setting ‘clip = \"off\"’ can cause unexpected results. It allows drawing of data points anywhere on the plot, including in the plot margins. If limits are set via ‘xlim’ and ‘ylim’ and some data points fall outside those limits, then those data points may show up in places such…"
         }
       ],
       "plot": [
@@ -152,7 +163,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "aspect ratio, expressed as ‘y / x’. Can be ‘NULL’ (default) to not use an aspect ratio. Using ‘1’ ensures that one unit on the x-axis is the same length as one unit on the y-axis. Ratios higher than one make units on the y-axis longer than units on the x-axis, and vice versa."
         },
         {
           "name": "xlim",
@@ -160,7 +172,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes."
         },
         {
           "name": "ylim",
@@ -168,7 +181,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes."
         },
         {
           "name": "expand",
@@ -176,7 +190,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, the default, adds a small expansion factor to the limits to ensure that data and axes don't overlap. If ‘FALSE’, limits are taken exactly from the data or ‘xlim’/‘ylim’. Giving a logical vector will separately control the expansion for the four directions (top, left, bottom and right). The ‘expand’ argument will be recycled to length 4 if necessary. Alternatively, can be a named logical vector to control a single direction, e.g. ‘expand = c(bottom = FALSE)’."
         },
         {
           "name": "clip",
@@ -188,7 +203,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should drawing be clipped to the extent of the plot panel? A setting of ‘\"on\"’ (the default) means yes, and a setting of ‘\"off\"’ means no. In most cases, the default of ‘\"on\"’ should not be changed, as setting ‘clip = \"off\"’ can cause unexpected results. It allows drawing of data points anywhere on the plot, including in the plot margins. If limits are set via ‘xlim’ and ‘ylim’ and some data points fall outside those limits, then those data points may show up in places such…"
         }
       ],
       "plot": [
@@ -213,7 +229,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "variable to map angle to (‘x’ or ‘y’)"
         },
         {
           "kind": "number",
@@ -222,7 +239,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Offset of starting point from 12 o'clock in radians. Offset is applied clockwise or anticlockwise depending on value of ‘direction’."
         },
         {
           "kind": "number",
@@ -231,7 +249,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "1, clockwise; -1, anticlockwise"
         },
         {
           "kind": "choice",
@@ -244,7 +263,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should drawing be clipped to the extent of the plot panel? A setting of ‘\"on\"’ (the default) means yes, and a setting of ‘\"off\"’ means no. For details, please see ‘coord_cartesian()’."
         }
       ],
       "plot": [
@@ -269,7 +289,8 @@
           "group": "Angle",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "variable to map angle to (‘x’ or ‘y’)"
         },
         {
           "kind": "number",
@@ -278,7 +299,8 @@
           "group": "Angle",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Offset of starting point from 12 o'clock in radians. Offset is applied clockwise or anticlockwise depending on value of ‘direction’."
         },
         {
           "kind": "number",
@@ -287,7 +309,8 @@
           "group": "Angle",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Position from 12 o'clock in radians where plot ends, to allow for partial polar coordinates. The default, ‘NULL’, is set to ‘start + 2 * pi’."
         },
         {
           "kind": "pair",
@@ -296,7 +319,8 @@
           "group": "Angle",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the theta and r axes."
         },
         {
           "kind": "pair",
@@ -305,7 +329,8 @@
           "group": "Radius",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the theta and r axes."
         },
         {
           "kind": "logical",
@@ -314,7 +339,8 @@
           "group": "Radius",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, the default, adds a small expansion factor to the limits to prevent overlap between data and axes. If ‘FALSE’, limits are taken directly from the scale."
         },
         {
           "kind": "number",
@@ -323,7 +349,8 @@
           "group": "Radius",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A ‘numeric’ between 0 and 1 setting the size of a inner radius hole."
         },
         {
           "kind": "choice",
@@ -336,7 +363,8 @@
           "group": "Axes and clipping",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should drawing be clipped to the extent of the plot panel? A setting of ‘\"on\"’ (the default) means yes, and a setting of ‘\"off\"’ means no. For details, please see ‘coord_cartesian()’."
         },
         {
           "kind": "logical",
@@ -345,7 +373,8 @@
           "group": "Axes and clipping",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "One of the following: • ‘NULL’ (default) places the axis next to the panel if ‘start’ and ‘end’ arguments form a full circle and inside the panel otherwise."
         },
         {
           "kind": "logical",
@@ -354,7 +383,8 @@
           "group": "Axes and clipping",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, transforms the ‘angle’ aesthetic in data in accordance with the computed ‘theta’ position. If ‘FALSE’ (default), no such transformation is performed. Can be useful to rotate text geoms in alignment with the coordinates."
         },
         {
           "kind": "choice",
@@ -369,7 +399,8 @@
           "group": "Axes and clipping",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string giving which directions to reverse. ‘\"none\"’ (default) keep directions as is. ‘\"theta\"’ reverses the angle and ‘\"r\"’ reverses the radius. ‘\"thetar\"’ reverses both the angle and the radius."
         }
       ],
       "plot": [
@@ -425,7 +456,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Transformers for x and y axes or their names."
         },
         {
           "kind": "choice",
@@ -441,7 +473,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Transformers for x and y axes or their names."
         },
         {
           "kind": "pair",
@@ -450,7 +483,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes."
         },
         {
           "kind": "pair",
@@ -459,7 +493,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Limits for the x and y axes."
         },
         {
           "kind": "choice",
@@ -472,7 +507,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "Should drawing be clipped to the extent of the plot panel? A setting of ‘\"on\"’ (the default) means yes, and a setting of ‘\"off\"’ means no. In most cases, the default of ‘\"on\"’ should not be changed, as setting ‘clip = \"off\"’ can cause unexpected results. It allows drawing of data points anywhere on the plot, including in the plot margins. If limits are set via ‘xlim’ and ‘ylim’ and some data points fall outside those limits, then those data points may show up in places such…"
         },
         {
           "kind": "logical",
@@ -481,7 +517,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "If ‘TRUE’, the default, adds a small expansion factor to the limits to ensure that data and axes don't overlap. If ‘FALSE’, limits are taken exactly from the data or ‘xlim’/‘ylim’. Giving a logical vector will separately control the expansion for the four directions (top, left, bottom and right). The ‘expand’ argument will be recycled to length 4 if necessary. Alternatively, can be a named logical vector to control a single direction, e.g. ‘expand = c(bottom = FALSE)’."
         },
         {
           "kind": "choice",
@@ -496,7 +533,8 @@
           "group": "Arguments",
           "subgroup": "",
           "inherits": [],
-          "rel": false
+          "rel": false,
+          "help": "A string giving which directions to reverse. ‘\"none\"’ (default) keeps directions as is. ‘\"x\"’ and ‘\"y\"’ can be used to reverse their respective directions. ‘\"xy\"’ can be used to reverse both directions."
         }
       ],
       "plot": [

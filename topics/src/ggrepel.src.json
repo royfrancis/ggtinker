@@ -13,6 +13,18 @@
   "setupTitle": "Function",
   "unsetLabel": "default",
   "dataset": "mtcars",
+  "help": {
+    "point.size": "Size of the data point that repels the label.",
+    "segment.linetype": "Pattern of the connector between the label and the point.",
+    "segment.colour": "Colour of the connector from the text label to its point.",
+    "segment.size": "Thickness of the label connector.",
+    "segment.alpha": "Opacity of the label connector.",
+    "segment.curvature": "Use zero for a straight connector, a negative value to bend left, or a positive value to bend right.",
+    "segment.angle": "Angle from 0 to 180 degrees. Below 90, the control points shift toward the start of the connector.",
+    "segment.ncp": "Number of control points in the connector curve. More points give a smoother curve.",
+    "bg.colour": "Colour of the shadow behind the text.",
+    "bg.r": "Radius of the text shadow."
+  },
   "webr": [
     "ggrepel"
   ],
